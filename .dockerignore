@@ -1,0 +1,7 @@
+__pycache__
+.git
+.venv
+.env*
+results/screens
+Walkthrough.mp4
+Cover.jpg

@@ -1,0 +1,1426 @@
+{
+  "model": "nano",
+  "frames": 39,
+  "seconds": 6.673,
+  "fps_processed": 5.84,
+  "accepted": {
+    "1": 31,
+    "2": 34
+  },
+  "highlights": {
+    "1": {
+      "start": 2.25,
+      "end": 5.25,
+      "frames": 12,
+      "motion": 0.1535,
+      "file": "1.mp4"
+    },
+    "2": {
+      "start": 8.0,
+      "end": 11.0,
+      "frames": 12,
+      "motion": 0.0938,
+      "file": "2.mp4"
+    }
+  },
+  "events": [
+    {
+      "time": 2.25,
+      "detections": [
+        {
+          "box": [
+            492,
+            7,
+            898,
+            269
+          ],
+          "id": "2",
+          "baseline": "2",
+          "distance": 0.089,
+          "margin": 0.3884,
+          "status": "accepted",
+          "score": 0.4432
+        },
+        {
+          "box": [
+            20,
+            0,
+            281,
+            228
+          ],
+          "id": "1",
+          "baseline": "1",
+          "distance": 0.0742,
+          "margin": 0.3763,
+          "status": "accepted",
+          "score": 0.4343
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 2.5,
+      "detections": [
+        {
+          "box": [
+            61,
+            0,
+            295,
+            234
+          ],
+          "id": "1",
+          "baseline": "1",
+          "distance": 0.1206,
+          "margin": 0.361,
+          "status": "accepted",
+          "score": 0.571
+        },
+        {
+          "box": [
+            498,
+            6,
+            897,
+            268
+          ],
+          "id": "2",
+          "baseline": "2",
+          "distance": 0.083,
+          "margin": 0.4088,
+          "status": "accepted",
+          "score": 0.4367
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 2.75,
+      "detections": [
+        {
+          "box": [
+            68,
+            9,
+            311,
+            246
+          ],
+          "id": "1",
+          "baseline": "1",
+          "distance": 0.1351,
+          "margin": 0.366,
+          "status": "accepted",
+          "score": 0.6823
+        },
+        {
+          "box": [
+            493,
+            1,
+            884,
+            269
+          ],
+          "id": "2",
+          "baseline": "2",
+          "distance": 0.0839,
+          "margin": 0.4037,
+          "status": "accepted",
+          "score": 0.4756
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 3.0,
+      "detections": [
+        {
+          "box": [
+            90,
+            8,
+            332,
+            259
+          ],
+          "id": "1",
+          "baseline": "1",
+          "distance": 0.1516,
+          "margin": 0.3604,
+          "status": "accepted",
+          "score": 0.6031
+        },
+        {
+          "box": [
+            492,
+            0,
+            884,
+            267
+          ],
+          "id": "2",
+          "baseline": "2",
+          "distance": 0.1111,
+          "margin": 0.3739,
+          "status": "another detected subject intersects crop",
+          "score": 0.4775
+        }
+      ],
+      "persons": 1,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 3.25,
+      "detections": [
+        {
+          "box": [
+            81,
+            55,
+            361,
+            252
+          ],
+          "id": "1",
+          "baseline": "1",
+          "distance": 0.1308,
+          "margin": 0.35,
+          "status": "accepted",
+          "score": 0.5886
+        },
+        {
+          "box": [
+            496,
+            0,
+            896,
+            269
+          ],
+          "id": "2",
+          "baseline": "2",
+          "distance": 0.0896,
+          "margin": 0.395,
+          "status": "accepted",
+          "score": 0.5417
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 3.5,
+      "detections": [
+        {
+          "box": [
+            109,
+            48,
+            365,
+            262
+          ],
+          "id": "1",
+          "baseline": "1",
+          "distance": 0.1277,
+          "margin": 0.3571,
+          "status": "accepted",
+          "score": 0.5803
+        },
+        {
+          "box": [
+            492,
+            0,
+            881,
+            266
+          ],
+          "id": "2",
+          "baseline": "2",
+          "distance": 0.1115,
+          "margin": 0.3732,
+          "status": "accepted",
+          "score": 0.4942
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 3.75,
+      "detections": [
+        {
+          "box": [
+            118,
+            37,
+            355,
+            264
+          ],
+          "id": "1",
+          "baseline": "1",
+          "distance": 0.1136,
+          "margin": 0.367,
+          "status": "accepted",
+          "score": 0.6574
+        },
+        {
+          "box": [
+            497,
+            0,
+            874,
+            268
+          ],
+          "id": "2",
+          "baseline": "2",
+          "distance": 0.0842,
+          "margin": 0.3995,
+          "status": "accepted",
+          "score": 0.539
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 4.0,
+      "detections": [
+        {
+          "box": [
+            488,
+            0,
+            860,
+            269
+          ],
+          "id": "2",
+          "baseline": "2",
+          "distance": 0.1273,
+          "margin": 0.368,
+          "status": "accepted",
+          "score": 0.627
+        },
+        {
+          "box": [
+            148,
+            29,
+            338,
+            269
+          ],
+          "id": "1",
+          "baseline": "1",
+          "distance": 0.1211,
+          "margin": 0.3697,
+          "status": "accepted",
+          "score": 0.5232
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 4.25,
+      "detections": [
+        {
+          "box": [
+            494,
+            1,
+            889,
+            272
+          ],
+          "id": "2",
+          "baseline": "2",
+          "distance": 0.1043,
+          "margin": 0.3819,
+          "status": "accepted",
+          "score": 0.6028
+        },
+        {
+          "box": [
+            149,
+            35,
+            311,
+            265
+          ],
+          "id": "1",
+          "baseline": "1",
+          "distance": 0.1122,
+          "margin": 0.3712,
+          "status": "accepted",
+          "score": 0.4906
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 4.5,
+      "detections": [
+        {
+          "box": [
+            100,
+            39,
+            309,
+            266
+          ],
+          "id": "1",
+          "baseline": "1",
+          "distance": 0.1282,
+          "margin": 0.3648,
+          "status": "accepted",
+          "score": 0.6324
+        },
+        {
+          "box": [
+            501,
+            0,
+            878,
+            267
+          ],
+          "id": "2",
+          "baseline": "2",
+          "distance": 0.1301,
+          "margin": 0.3466,
+          "status": "accepted",
+          "score": 0.4245
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 4.75,
+      "detections": [
+        {
+          "box": [
+            78,
+            51,
+            311,
+            266
+          ],
+          "id": "1",
+          "baseline": "1",
+          "distance": 0.1461,
+          "margin": 0.3426,
+          "status": "accepted",
+          "score": 0.5729
+        },
+        {
+          "box": [
+            500,
+            3,
+            883,
+            269
+          ],
+          "id": "2",
+          "baseline": "2",
+          "distance": 0.134,
+          "margin": 0.3375,
+          "status": "accepted",
+          "score": 0.4455
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 5.0,
+      "detections": [
+        {
+          "box": [
+            88,
+            59,
+            316,
+            261
+          ],
+          "id": "1",
+          "baseline": "1",
+          "distance": 0.1461,
+          "margin": 0.3441,
+          "status": "accepted",
+          "score": 0.4928
+        },
+        {
+          "box": [
+            500,
+            1,
+            857,
+            268
+          ],
+          "id": "2",
+          "baseline": "2",
+          "distance": 0.1473,
+          "margin": 0.3283,
+          "status": "accepted",
+          "score": 0.49
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 5.25,
+      "detections": [
+        {
+          "box": [
+            88,
+            62,
+            326,
+            262
+          ],
+          "id": "1",
+          "baseline": "1",
+          "distance": 0.1614,
+          "margin": 0.321,
+          "status": "accepted",
+          "score": 0.5666
+        },
+        {
+          "box": [
+            491,
+            1,
+            912,
+            268
+          ],
+          "id": "2",
+          "baseline": "2",
+          "distance": 0.1436,
+          "margin": 0.3308,
+          "status": "accepted",
+          "score": 0.5235
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 5.5,
+      "detections": [
+        {
+          "box": [
+            127,
+            28,
+            332,
+            260
+          ],
+          "id": "1",
+          "baseline": "1",
+          "distance": 0.1362,
+          "margin": 0.3485,
+          "status": "accepted",
+          "score": 0.5787
+        },
+        {
+          "box": [
+            498,
+            5,
+            925,
+            275
+          ],
+          "id": "2",
+          "baseline": "2",
+          "distance": 0.1223,
+          "margin": 0.3562,
+          "status": "accepted",
+          "score": 0.4337
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 5.75,
+      "detections": [
+        {
+          "box": [
+            495,
+            0,
+            880,
+            269
+          ],
+          "id": "2",
+          "baseline": "2",
+          "distance": 0.1469,
+          "margin": 0.3431,
+          "status": "accepted",
+          "score": 0.5191
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 6.0,
+      "detections": [
+        {
+          "box": [
+            17,
+            2,
+            429,
+            267
+          ],
+          "id": "2",
+          "baseline": "1",
+          "distance": 0.1984,
+          "margin": 0.2935,
+          "status": "discontinuous track",
+          "score": 0.6858
+        },
+        {
+          "box": [
+            545,
+            81,
+            824,
+            251
+          ],
+          "id": "1",
+          "baseline": "2",
+          "distance": 0.2106,
+          "margin": 0.2867,
+          "status": "accepted",
+          "score": 0.4783
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 6.25,
+      "detections": [
+        {
+          "box": [
+            24,
+            0,
+            454,
+            256
+          ],
+          "id": "2",
+          "baseline": "1",
+          "distance": 0.1911,
+          "margin": 0.2801,
+          "status": "accepted",
+          "score": 0.6258
+        },
+        {
+          "box": [
+            565,
+            16,
+            844,
+            268
+          ],
+          "id": "1",
+          "baseline": "2",
+          "distance": 0.1742,
+          "margin": 0.3125,
+          "status": "accepted",
+          "score": 0.4619
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 6.5,
+      "detections": [
+        {
+          "box": [
+            33,
+            0,
+            446,
+            264
+          ],
+          "id": "2",
+          "baseline": "1",
+          "distance": 0.1526,
+          "margin": 0.3377,
+          "status": "accepted",
+          "score": 0.5678
+        }
+      ],
+      "persons": 2,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 6.75,
+      "detections": [
+        {
+          "box": [
+            26,
+            3,
+            421,
+            261
+          ],
+          "id": "2",
+          "baseline": "1",
+          "distance": 0.1933,
+          "margin": 0.3207,
+          "status": "accepted",
+          "score": 0.6056
+        }
+      ],
+      "persons": 1,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 7.0,
+      "detections": [
+        {
+          "box": [
+            43,
+            3,
+            427,
+            260
+          ],
+          "id": "2",
+          "baseline": "1",
+          "distance": 0.1831,
+          "margin": 0.3263,
+          "status": "accepted",
+          "score": 0.6111
+        },
+        {
+          "box": [
+            670,
+            1,
+            952,
+            273
+          ],
+          "id": "1",
+          "baseline": "2",
+          "distance": 0.1819,
+          "margin": 0.3198,
+          "status": "accepted",
+          "score": 0.4445
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 7.25,
+      "detections": [
+        {
+          "box": [
+            52,
+            3,
+            459,
+            252
+          ],
+          "id": "2",
+          "baseline": "1",
+          "distance": 0.1548,
+          "margin": 0.3241,
+          "status": "accepted",
+          "score": 0.6213
+        },
+        {
+          "box": [
+            636,
+            5,
+            946,
+            269
+          ],
+          "id": "1",
+          "baseline": "2",
+          "distance": 0.1316,
+          "margin": 0.3564,
+          "status": "accepted",
+          "score": 0.4915
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 7.5,
+      "detections": [
+        {
+          "box": [
+            35,
+            2,
+            444,
+            259
+          ],
+          "id": "2",
+          "baseline": "1",
+          "distance": 0.1804,
+          "margin": 0.2906,
+          "status": "another detected subject intersects crop",
+          "score": 0.6588
+        },
+        {
+          "box": [
+            602,
+            5,
+            901,
+            270
+          ],
+          "id": "1",
+          "baseline": "2",
+          "distance": 0.1038,
+          "margin": 0.3518,
+          "status": "another detected subject intersects crop",
+          "score": 0.5674
+        }
+      ],
+      "persons": 1,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 7.75,
+      "detections": [
+        {
+          "box": [
+            60,
+            2,
+            437,
+            260
+          ],
+          "id": "2",
+          "baseline": "1",
+          "distance": 0.233,
+          "margin": 0.2374,
+          "status": "accepted",
+          "score": 0.7001
+        }
+      ],
+      "persons": 1,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 8.0,
+      "detections": [
+        {
+          "box": [
+            61,
+            4,
+            423,
+            248
+          ],
+          "id": "2",
+          "baseline": "1",
+          "distance": 0.2515,
+          "margin": 0.248,
+          "status": "accepted",
+          "score": 0.5094
+        },
+        {
+          "box": [
+            564,
+            4,
+            759,
+            231
+          ],
+          "id": "1",
+          "baseline": "2",
+          "distance": 0.131,
+          "margin": 0.2729,
+          "status": "accepted",
+          "score": 0.4872
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 8.25,
+      "detections": [
+        {
+          "box": [
+            47,
+            2,
+            422,
+            271
+          ],
+          "id": "2",
+          "baseline": "1",
+          "distance": 0.2184,
+          "margin": 0.2845,
+          "status": "accepted",
+          "score": 0.6434
+        },
+        {
+          "box": [
+            571,
+            7,
+            754,
+            222
+          ],
+          "id": "1",
+          "baseline": "2",
+          "distance": 0.14,
+          "margin": 0.2768,
+          "status": "accepted",
+          "score": 0.522
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 8.5,
+      "detections": [
+        {
+          "box": [
+            598,
+            11,
+            765,
+            220
+          ],
+          "id": "1",
+          "baseline": "2",
+          "distance": 0.1623,
+          "margin": 0.2653,
+          "status": "accepted",
+          "score": 0.5639
+        },
+        {
+          "box": [
+            65,
+            3,
+            417,
+            269
+          ],
+          "id": "2",
+          "baseline": "1",
+          "distance": 0.2005,
+          "margin": 0.3248,
+          "status": "accepted",
+          "score": 0.4756
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 8.75,
+      "detections": [
+        {
+          "box": [
+            65,
+            3,
+            459,
+            266
+          ],
+          "id": "2",
+          "baseline": "1",
+          "distance": 0.1765,
+          "margin": 0.2728,
+          "status": "accepted",
+          "score": 0.6528
+        },
+        {
+          "box": [
+            611,
+            0,
+            776,
+            216
+          ],
+          "id": "1",
+          "baseline": "2",
+          "distance": 0.1064,
+          "margin": 0.3272,
+          "status": "accepted",
+          "score": 0.6111
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 9.0,
+      "detections": [
+        {
+          "box": [
+            54,
+            5,
+            423,
+            260
+          ],
+          "id": "2",
+          "baseline": "1",
+          "distance": 0.2384,
+          "margin": 0.2473,
+          "status": "accepted",
+          "score": 0.6826
+        },
+        {
+          "box": [
+            616,
+            0,
+            762,
+            217
+          ],
+          "id": "1",
+          "baseline": "2",
+          "distance": 0.1088,
+          "margin": 0.3555,
+          "status": "accepted",
+          "score": 0.5238
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 9.25,
+      "detections": [
+        {
+          "box": [
+            619,
+            0,
+            777,
+            226
+          ],
+          "id": "1",
+          "baseline": "2",
+          "distance": 0.1254,
+          "margin": 0.3649,
+          "status": "accepted",
+          "score": 0.6621
+        },
+        {
+          "box": [
+            55,
+            1,
+            422,
+            266
+          ],
+          "id": "2",
+          "baseline": "1",
+          "distance": 0.2585,
+          "margin": 0.218,
+          "status": "accepted",
+          "score": 0.6503
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 9.5,
+      "detections": [
+        {
+          "box": [
+            44,
+            3,
+            455,
+            258
+          ],
+          "id": "2",
+          "baseline": "1",
+          "distance": 0.1979,
+          "margin": 0.2818,
+          "status": "accepted",
+          "score": 0.6797
+        },
+        {
+          "box": [
+            624,
+            34,
+            803,
+            238
+          ],
+          "id": "1",
+          "baseline": "2",
+          "distance": 0.1538,
+          "margin": 0.3538,
+          "status": "accepted",
+          "score": 0.5945
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 9.75,
+      "detections": [
+        {
+          "box": [
+            56,
+            3,
+            448,
+            255
+          ],
+          "id": "2",
+          "baseline": "1",
+          "distance": 0.1775,
+          "margin": 0.3031,
+          "status": "accepted",
+          "score": 0.7285
+        },
+        {
+          "box": [
+            610,
+            2,
+            810,
+            259
+          ],
+          "id": "1",
+          "baseline": "2",
+          "distance": 0.1712,
+          "margin": 0.3488,
+          "status": "another detected subject intersects crop",
+          "score": 0.6392
+        }
+      ],
+      "persons": 1,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 10.0,
+      "detections": [
+        {
+          "box": [
+            594,
+            21,
+            802,
+            265
+          ],
+          "id": "1",
+          "baseline": "2",
+          "distance": 0.1597,
+          "margin": 0.3641,
+          "status": "accepted",
+          "score": 0.7014
+        },
+        {
+          "box": [
+            35,
+            2,
+            438,
+            257
+          ],
+          "id": "2",
+          "baseline": "1",
+          "distance": 0.1463,
+          "margin": 0.3154,
+          "status": "accepted",
+          "score": 0.6611
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 10.25,
+      "detections": [
+        {
+          "box": [
+            44,
+            5,
+            437,
+            269
+          ],
+          "id": "2",
+          "baseline": "1",
+          "distance": 0.1721,
+          "margin": 0.2978,
+          "status": "accepted",
+          "score": 0.6492
+        },
+        {
+          "box": [
+            577,
+            7,
+            798,
+            267
+          ],
+          "id": "1",
+          "baseline": "2",
+          "distance": 0.1679,
+          "margin": 0.3286,
+          "status": "accepted",
+          "score": 0.6421
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 10.5,
+      "detections": [
+        {
+          "box": [
+            609,
+            8,
+            789,
+            266
+          ],
+          "id": "1",
+          "baseline": "2",
+          "distance": 0.1594,
+          "margin": 0.3336,
+          "status": "accepted",
+          "score": 0.6723
+        },
+        {
+          "box": [
+            54,
+            3,
+            415,
+            256
+          ],
+          "id": "2",
+          "baseline": "1",
+          "distance": 0.202,
+          "margin": 0.2876,
+          "status": "accepted",
+          "score": 0.5646
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 10.75,
+      "detections": [
+        {
+          "box": [
+            34,
+            2,
+            426,
+            261
+          ],
+          "id": "2",
+          "baseline": "1",
+          "distance": 0.1682,
+          "margin": 0.3288,
+          "status": "accepted",
+          "score": 0.6017
+        },
+        {
+          "box": [
+            634,
+            9,
+            771,
+            269
+          ],
+          "id": "1",
+          "baseline": "2",
+          "distance": 0.1303,
+          "margin": 0.3668,
+          "status": "accepted",
+          "score": 0.3819
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 11.0,
+      "detections": [
+        {
+          "box": [
+            48,
+            2,
+            422,
+            254
+          ],
+          "id": "2",
+          "baseline": "1",
+          "distance": 0.2147,
+          "margin": 0.2879,
+          "status": "another detected subject intersects crop",
+          "score": 0.6321
+        },
+        {
+          "box": [
+            122,
+            4,
+            757,
+            295
+          ],
+          "id": null,
+          "baseline": "1",
+          "distance": 0.3003,
+          "margin": 0.0559,
+          "status": "low detector confidence",
+          "score": 0.2006
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 11.25,
+      "detections": [
+        {
+          "box": [
+            42,
+            2,
+            439,
+            259
+          ],
+          "id": "2",
+          "baseline": "1",
+          "distance": 0.1613,
+          "margin": 0.34,
+          "status": "accepted",
+          "score": 0.513
+        }
+      ],
+      "persons": 2,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 11.5,
+      "detections": [
+        {
+          "box": [
+            42,
+            2,
+            459,
+            264
+          ],
+          "id": "2",
+          "baseline": "1",
+          "distance": 0.1674,
+          "margin": 0.3062,
+          "status": "accepted",
+          "score": 0.5269
+        },
+        {
+          "box": [
+            666,
+            5,
+            868,
+            266
+          ],
+          "id": "1",
+          "baseline": "2",
+          "distance": 0.122,
+          "margin": 0.3577,
+          "status": "accepted",
+          "score": 0.4257
+        }
+      ],
+      "persons": 0,
+      "tags": [
+        2,
+        1
+      ]
+    },
+    {
+      "time": 11.75,
+      "detections": [
+        {
+          "box": [
+            667,
+            2,
+            875,
+            267
+          ],
+          "id": "1",
+          "baseline": "2",
+          "distance": 0.0849,
+          "margin": 0.379,
+          "status": "accepted",
+          "score": 0.5219
+        }
+      ],
+      "persons": 2,
+      "tags": [
+        2,
+        1
+      ]
+    }
+  ]
+}

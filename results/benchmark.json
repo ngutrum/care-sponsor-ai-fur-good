@@ -1,0 +1,85 @@
+{
+  "room": {
+    "frames": 39,
+    "expected_pet_frames": 78,
+    "tray_predictions": 72,
+    "tray_wrong": 43,
+    "accepted": 65,
+    "accepted_correct": 65,
+    "accepted_wrong": 0,
+    "held_detections": 7,
+    "coverage_proxy": 0.833,
+    "processing_fps": 5.84,
+    "elapsed_s": 6.673,
+    "highlights": {
+      "1": {
+        "start": 2.25,
+        "end": 5.25,
+        "frames": 12,
+        "motion": 0.1535,
+        "file": "1.mp4"
+      },
+      "2": {
+        "start": 8.0,
+        "end": 11.0,
+        "frames": 12,
+        "motion": 0.0938,
+        "file": "2.mp4"
+      }
+    }
+  },
+  "holdout": {
+    "frames": 20,
+    "expected_pet_frames": 40,
+    "tray_predictions": 31,
+    "tray_wrong": 11,
+    "accepted": 28,
+    "accepted_correct": 28,
+    "accepted_wrong": 0,
+    "held_detections": 3,
+    "coverage_proxy": 0.7,
+    "processing_fps": 5.08,
+    "elapsed_s": 3.94,
+    "highlights": {
+      "1": {
+        "start": 2.5,
+        "end": 4.0,
+        "frames": 6,
+        "motion": 0.0667,
+        "file": "1.mp4"
+      },
+      "2": {
+        "start": 0.0,
+        "end": 2.25,
+        "frames": 9,
+        "motion": 0.0623,
+        "file": "2.mp4"
+      }
+    }
+  },
+  "unknown_challenges": {
+    "cats": {
+      "sampled_frames": 48,
+      "false_accepted_candidates": 0,
+      "selected_highlights": 0
+    },
+    "puppies": {
+      "sampled_frames": 48,
+      "false_accepted_candidates": 0,
+      "selected_highlights": 0
+    }
+  },
+  "environment": {
+    "python": "3.12.16",
+    "opencv": "4.10.0",
+    "cpu_threads": 2,
+    "numpy": "2.3.5",
+    "output_fps": 4,
+    "thresholds": {
+      "confidence": 0.27,
+      "distance": 0.52,
+      "margin": 0.07
+    }
+  },
+  "limitations": "Position-derived truth on synthetic side-by-side room only. Counts are correlated frame-level proxies, not independent real animal events. Detector misses and background bias remain. No behavioral class labels."
+}

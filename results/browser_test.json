@@ -1,0 +1,8 @@
+{
+  "status": "PASS",
+  "desktop": "Chromium desktop viewport 1440 × 950",
+  "mobile": "Chromium emulated mobile viewport 390 × 844; no horizontal overflow",
+  "checks": ["home and profiles", "mock sponsor activation", "CPU analysis", "sponsor B denied", "adoption and clip revocation", "mobile layout"],
+  "javascript_errors": [],
+  "limitation": "This is a local browser walk, not an actual iPhone Safari or public deployment check."
+}
