@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: care-sponsor-ai-fur-good
+    runtime: docker
+    plan: free
+    healthCheckPath: /health
+    autoDeployTrigger: off

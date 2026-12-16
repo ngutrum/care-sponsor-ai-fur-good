@@ -1,0 +1,18 @@
+{
+  "status": "PASS",
+  "scope": "local deployment-mode regression only; security not certified",
+  "checks": [
+    "health",
+    "secure cookie",
+    "oversize body rejected",
+    "non-MP4 refused",
+    "invalid MP4 refused",
+    "valid upload and fresh inference",
+    "parallel analysis blocked",
+    "input file deleted after analysis",
+    "diagnostic clip isolated",
+    "reset preserves abuse counters",
+    "expired session removed with storage"
+  ],
+  "max_rss_mib": 170.95
+}
