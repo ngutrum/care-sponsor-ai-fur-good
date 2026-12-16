@@ -1,0 +1,5 @@
+Local CPU only; Python Python 3.12.16; ffmpeg ffmpeg version 7.1.6-0+deb13u1 Copyright (c) 2000-2026 the FFmpeg developers
+Browser: chromium from @sparticuz/chromium 158.0.1, onnxruntime web 1.22.0
+NumPy / OpenCV: 2.3.5 4.10.0
+Date label: 2026-12-16 America/Chicago, host logs raw.
+No API keys or paid hosting/compute.

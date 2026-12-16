@@ -1,0 +1,56 @@
+/opt/codex/runtimes/codex-primary-runtime/dependencies/python/lib/python3.12/site-packages/fastapi/testclient.py:1: StarletteDeprecationWarning: Using `httpx` with `starlette.testclient` is deprecated; install `httpx2` instead.
+  from starlette.testclient import TestClient as TestClient  # noqa
+[mov,mp4,m4a,3gp,3g2,mj2 @ 0x7fae5c04ee80] moov atom not found
+{
+  "status": "PASS",
+  "scope": "local sandbox; role simulation, not production auth",
+  "checks": [
+    "sessions open",
+    "failed payment no entitlement",
+    "sponsor Luna",
+    "idempotency",
+    "multi-pet price",
+    "analysis accepted",
+    "real room inference",
+    "Noor held under species guard",
+    "pending clip denied",
+    "sponsor cannot review",
+    "sponsor cannot access staff candidate",
+    "sponsor cannot adopt",
+    "staff role",
+    "staff preview",
+    "staff gets no sponsor playback",
+    "attestation required",
+    "approve candidate",
+    "no clip for held pet",
+    "staff logs care",
+    "staff unsuitable alternative",
+    "approved and subscribed",
+    "other session denied",
+    "sponsor cannot record care",
+    "unsubscribed denied",
+    "same pet shared clip",
+    "staff revoke",
+    "hold revokes both",
+    "staff adopts",
+    "stale approval denied",
+    "remaining price preserved",
+    "old clip revoked",
+    "all subscriptions ended",
+    "new arrival cannot inherit old clip",
+    "cancel support",
+    "valid fresh file inspected",
+    "fresh input analysis starts",
+    "actual fresh diagnostics",
+    "fresh not sponsor playback",
+    "fresh cannot be approved for sponsor",
+    "invalid video rejected"
+  ],
+  "count": 40,
+  "room_frames": 39,
+  "room_candidates": [
+    "2"
+  ],
+  "fresh_frames": 19,
+  "fresh_diagnostic_highlights": 2
+}

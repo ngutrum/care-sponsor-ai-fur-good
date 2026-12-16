@@ -1,0 +1,302 @@
+{
+  "model": "nano",
+  "policy": "guarded",
+  "frames": 48,
+  "seconds": 4.246,
+  "fps_processed": 11.31,
+  "accepted": {
+    "1": 0,
+    "2": 0
+  },
+  "highlights": {},
+  "events": [
+    {
+      "time": 0.0,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 0.254,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 0.508,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 0.763,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 1.017,
+      "detections": [],
+      "persons": 2,
+      "tags": []
+    },
+    {
+      "time": 1.271,
+      "detections": [],
+      "persons": 2,
+      "tags": []
+    },
+    {
+      "time": 1.525,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 1.78,
+      "detections": [],
+      "persons": 2,
+      "tags": []
+    },
+    {
+      "time": 2.034,
+      "detections": [],
+      "persons": 2,
+      "tags": []
+    },
+    {
+      "time": 2.288,
+      "detections": [],
+      "persons": 2,
+      "tags": []
+    },
+    {
+      "time": 2.542,
+      "detections": [],
+      "persons": 3,
+      "tags": []
+    },
+    {
+      "time": 2.797,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 3.051,
+      "detections": [],
+      "persons": 2,
+      "tags": []
+    },
+    {
+      "time": 3.305,
+      "detections": [],
+      "persons": 2,
+      "tags": []
+    },
+    {
+      "time": 3.559,
+      "detections": [],
+      "persons": 3,
+      "tags": []
+    },
+    {
+      "time": 3.814,
+      "detections": [],
+      "persons": 3,
+      "tags": []
+    },
+    {
+      "time": 4.068,
+      "detections": [],
+      "persons": 3,
+      "tags": []
+    },
+    {
+      "time": 4.322,
+      "detections": [],
+      "persons": 3,
+      "tags": []
+    },
+    {
+      "time": 4.576,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 4.831,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 5.085,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 5.339,
+      "detections": [],
+      "persons": 2,
+      "tags": []
+    },
+    {
+      "time": 5.593,
+      "detections": [],
+      "persons": 2,
+      "tags": []
+    },
+    {
+      "time": 5.847,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 6.102,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 6.356,
+      "detections": [],
+      "persons": 2,
+      "tags": []
+    },
+    {
+      "time": 6.61,
+      "detections": [],
+      "persons": 2,
+      "tags": []
+    },
+    {
+      "time": 6.864,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 7.119,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 7.373,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 7.627,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 7.881,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 8.136,
+      "detections": [],
+      "persons": 3,
+      "tags": []
+    },
+    {
+      "time": 8.39,
+      "detections": [],
+      "persons": 3,
+      "tags": []
+    },
+    {
+      "time": 8.644,
+      "detections": [],
+      "persons": 3,
+      "tags": []
+    },
+    {
+      "time": 8.898,
+      "detections": [],
+      "persons": 3,
+      "tags": []
+    },
+    {
+      "time": 9.153,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 9.407,
+      "detections": [],
+      "persons": 2,
+      "tags": []
+    },
+    {
+      "time": 9.661,
+      "detections": [],
+      "persons": 3,
+      "tags": []
+    },
+    {
+      "time": 9.915,
+      "detections": [],
+      "persons": 2,
+      "tags": []
+    },
+    {
+      "time": 10.169,
+      "detections": [],
+      "persons": 2,
+      "tags": []
+    },
+    {
+      "time": 10.424,
+      "detections": [],
+      "persons": 2,
+      "tags": []
+    },
+    {
+      "time": 10.678,
+      "detections": [],
+      "persons": 2,
+      "tags": []
+    },
+    {
+      "time": 10.932,
+      "detections": [],
+      "persons": 3,
+      "tags": []
+    },
+    {
+      "time": 11.186,
+      "detections": [],
+      "persons": 3,
+      "tags": []
+    },
+    {
+      "time": 11.441,
+      "detections": [],
+      "persons": 4,
+      "tags": []
+    },
+    {
+      "time": 11.695,
+      "detections": [],
+      "persons": 4,
+      "tags": []
+    },
+    {
+      "time": 11.949,
+      "detections": [],
+      "persons": 4,
+      "tags": []
+    }
+  ]
+}

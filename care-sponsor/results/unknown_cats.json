@@ -1,0 +1,302 @@
+{
+  "model": "nano",
+  "policy": "guarded",
+  "frames": 48,
+  "seconds": 3.577,
+  "fps_processed": 13.42,
+  "accepted": {
+    "1": 0,
+    "2": 0
+  },
+  "highlights": {},
+  "events": [
+    {
+      "time": 0.0,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 0.25,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 0.5,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 0.75,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 1.0,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 1.25,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 1.5,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 1.75,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 2.0,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 2.25,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 2.5,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 2.75,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 3.0,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 3.25,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 3.5,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 3.75,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 4.0,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 4.25,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 4.5,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 4.75,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 5.0,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 5.25,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 5.5,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 5.75,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 6.0,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 6.25,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 6.5,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 6.75,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 7.0,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 7.25,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 7.5,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 7.75,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 8.0,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 8.25,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 8.5,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 8.75,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 9.0,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 9.25,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 9.5,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 9.75,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 10.0,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 10.25,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 10.5,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 10.75,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 11.0,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 11.25,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 11.5,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 11.75,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    }
+  ]
+}

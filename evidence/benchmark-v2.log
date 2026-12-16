@@ -1,0 +1,93 @@
+{
+  "room": {
+    "frames": 39,
+    "expected_pet_frames": 78,
+    "tray_predictions": 72,
+    "tray_wrong": 43,
+    "appearance_candidates": 71,
+    "appearance_wrong": 0,
+    "accepted": 20,
+    "accepted_correct": 20,
+    "accepted_wrong": 0,
+    "held_detections": 52,
+    "coverage_proxy": 0.256,
+    "processing_fps": 12.26,
+    "elapsed_s": 3.181,
+    "highlights": {
+      "2": {
+        "start": 6.0,
+        "end": 7.5,
+        "frames": 6,
+        "motion": 0.0438,
+        "file": "2.mp4"
+      }
+    }
+  },
+  "holdout": {
+    "frames": 20,
+    "expected_pet_frames": 40,
+    "tray_predictions": 31,
+    "tray_wrong": 11,
+    "appearance_candidates": 31,
+    "appearance_wrong": 0,
+    "accepted": 11,
+    "accepted_correct": 11,
+    "accepted_wrong": 0,
+    "held_detections": 20,
+    "coverage_proxy": 0.275,
+    "processing_fps": 12.13,
+    "elapsed_s": 1.649,
+    "highlights": {
+      "2": {
+        "start": 0.5,
+        "end": 2.25,
+        "frames": 7,
+        "motion": 0.0397,
+        "file": "2.mp4"
+      }
+    }
+  },
+  "unknown_challenges": {
+    "cats": {
+      "sampled_frames": 48,
+      "frames_with_animal_candidates": 0,
+      "frames_without_animal_candidates": 48,
+      "animal_candidates": 0,
+      "held_candidates": 0,
+      "false_accepted_candidates": 0,
+      "candidate_statuses": {},
+      "selected_highlights": 0,
+      "interpretation": "No detected animal candidates; rejection not tested."
+    },
+    "puppies": {
+      "sampled_frames": 48,
+      "frames_with_animal_candidates": 19,
+      "frames_without_animal_candidates": 29,
+      "animal_candidates": 22,
+      "held_candidates": 22,
+      "false_accepted_candidates": 0,
+      "candidate_statuses": {
+        "low detector confidence": 6,
+        "appearance uncertain": 9,
+        "another detected subject intersects crop": 7
+      },
+      "selected_highlights": 0,
+      "interpretation": "Guard outcomes conditional on detected candidates; not an independent event estimate."
+    }
+  },
+  "environment": {
+    "python": "3.12.16",
+    "opencv": "4.10.0",
+    "cpu_threads": 2,
+    "numpy": "2.3.5",
+    "output_fps": 4,
+    "thresholds": {
+      "confidence": 0.27,
+      "legacy_distance": 0.52,
+      "legacy_margin": 0.07,
+      "strict_distance": 0.22,
+      "strict_margin": 0.2
+    }
+  },
+  "limitations": "Position-derived truth on synthetic side-by-side room only. Counts are correlated frame-level proxies, not independent real animal events. Detector misses and background bias remain. No behavioral class labels."
+}

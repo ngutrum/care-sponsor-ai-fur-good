@@ -1,0 +1,71 @@
+{
+  "scope": "Four separately published unfamiliar source clips, assumed unrelated to two enrolled fixture identities. Previously inspected development sources; strict thresholds tuned on G0/G1 diagnostics. Not untouched. Counts are frame-level diagnostics, not independent identity events. No release or export of generated clips. No manual annotations or independent ground truth.",
+  "rows": [
+    {
+      "name": "tuxedo",
+      "frames": 52,
+      "frames_with_candidates": 52,
+      "frames_without_candidates": 0,
+      "animal_candidates": 105,
+      "accepted_to_existing_profiles": 0,
+      "held_candidates": 105,
+      "status_counts": {
+        "another detected subject intersects crop": 102,
+        "low detector confidence": 3
+      },
+      "person_proposals": 0,
+      "diagnostic_highlights": 0,
+      "processing_fps": 13.75
+    },
+    {
+      "name": "larry",
+      "frames": 48,
+      "frames_with_candidates": 0,
+      "frames_without_candidates": 48,
+      "animal_candidates": 0,
+      "accepted_to_existing_profiles": 0,
+      "held_candidates": 0,
+      "status_counts": {},
+      "person_proposals": 97,
+      "diagnostic_highlights": 0,
+      "processing_fps": 14.5
+    },
+    {
+      "name": "batumi",
+      "frames": 48,
+      "frames_with_candidates": 13,
+      "frames_without_candidates": 35,
+      "animal_candidates": 14,
+      "accepted_to_existing_profiles": 0,
+      "held_candidates": 14,
+      "status_counts": {
+        "strict open-set hold": 5,
+        "duplicate identity candidate": 2,
+        "low detector confidence": 6,
+        "species mismatch or unknown": 1
+      },
+      "person_proposals": 45,
+      "diagnostic_highlights": 0,
+      "processing_fps": 13.07
+    },
+    {
+      "name": "tonkinese",
+      "frames": 45,
+      "frames_with_candidates": 43,
+      "frames_without_candidates": 2,
+      "animal_candidates": 66,
+      "accepted_to_existing_profiles": 0,
+      "held_candidates": 66,
+      "status_counts": {
+        "strict open-set hold": 12,
+        "another detected subject intersects crop": 7,
+        "species mismatch or unknown": 8,
+        "duplicate identity candidate": 37,
+        "low detector confidence": 2
+      },
+      "person_proposals": 39,
+      "diagnostic_highlights": 0,
+      "processing_fps": 12.53
+    }
+  ]
+}

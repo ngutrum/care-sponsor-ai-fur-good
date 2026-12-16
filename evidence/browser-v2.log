@@ -1,0 +1,68 @@
+127.0.0.1 - - [16/Dec/2026 17:38:32] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 17:38:32] "GET /media-black.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 17:38:32] "GET /ort.wasm.min.js HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 17:38:32] "GET /browser-vision.js HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 17:38:32] "GET /browser-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 17:38:32] "GET /media-room.webm HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 17:38:32] "GET /media-groom.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 17:38:33] "GET /ort-wasm-simd-threaded.mjs HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 17:38:33] "GET /ort-wasm-simd-threaded.wasm HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 17:38:33] "GET /nanodet.onnx HTTP/1.1" 200 -
+Room browser: {'1': 1, '2': 18} ['2']
+127.0.0.1 - - [16/Dec/2026 17:38:50] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 17:38:50] "GET /media-black.jpg HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 17:38:50] "GET /media-room.webm HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 17:38:50] "GET /browser-api.js HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 17:38:50] "GET /ort.wasm.min.js HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 17:38:50] "GET /browser-vision.js HTTP/1.1" 200 -
+127.0.0.1 - - [16/Dec/2026 17:38:50] "GET /media-groom.jpg HTTP/1.1" 200 -
+{
+  "status": "PASS",
+  "checks": [
+    "sponsor monthly authorization",
+    "actual 39 sampled frames",
+    "Luna candidate",
+    "Noor held",
+    "no pending sponsor replay",
+    "staff preview displayed",
+    "approve requires attestations",
+    "staff care recorded",
+    "approved sponsor replay appears",
+    "unsubscribed B denied",
+    "shared pet replay",
+    "revoked B replay denied",
+    "new record tag reused",
+    "renewal ended",
+    "fresh analysis completed",
+    "fresh stays isolated",
+    "model 1000 MAU base matches Python",
+    "low conversion negative matches Python",
+    "mobile no overflow",
+    "no uncaught JS errors"
+  ],
+  "count": 20,
+  "browser": "local Chromium, desktop and mobile viewport; not iPhone Safari",
+  "room": {
+    "frames": 39,
+    "accepted": {
+      "1": 1,
+      "2": 18
+    },
+    "highlights": [
+      "2"
+    ],
+    "seconds": "11.42"
+  },
+  "fresh": {
+    "frames": 19,
+    "accepted": {
+      "1": 12,
+      "2": 10
+    },
+    "highlights": [
+      "2"
+    ],
+    "seconds": "2.84"
+  },
+  "page_errors": []
+}

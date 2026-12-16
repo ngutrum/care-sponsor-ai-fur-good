@@ -1,0 +1,6044 @@
+[
+  {
+    "tiles": 2,
+    "frame": 0,
+    "source_a_s": 3.0,
+    "source_b_s": 3.0,
+    "animal_candidates": 2,
+    "detected_source_tiles_proxy": 2,
+    "accepted": 0,
+    "held": 2,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 0,
+    "detect_ms": 60.009,
+    "detect_guard_ms": 69.867,
+    "status_counts": {
+      "another detected subject intersects crop": 2
+    },
+    "detections": [
+      {
+        "box": [
+          145,
+          136,
+          334,
+          397
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0736,
+        "margin": 0.3998,
+        "status": "another detected subject intersects crop",
+        "score": 0.4561,
+        "class": "dog"
+      },
+      {
+        "box": [
+          509,
+          134,
+          948,
+          402
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.055,
+        "margin": 0.3625,
+        "status": "another detected subject intersects crop",
+        "score": 0.4236,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "tiles": 2,
+    "frame": 1,
+    "source_a_s": 3.25,
+    "source_b_s": 3.25,
+    "animal_candidates": 3,
+    "detected_source_tiles_proxy": 2,
+    "accepted": 0,
+    "held": 3,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 2,
+    "detect_ms": 66.878,
+    "detect_guard_ms": 75.192,
+    "status_counts": {
+      "another detected subject intersects crop": 1,
+      "duplicate identity candidate": 2
+    },
+    "detections": [
+      {
+        "box": [
+          509,
+          136,
+          944,
+          403
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.2036,
+        "margin": 0.2054,
+        "status": "another detected subject intersects crop",
+        "score": 0.6658,
+        "class": "cat"
+      },
+      {
+        "box": [
+          139,
+          142,
+          377,
+          400
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1325,
+        "margin": 0.3472,
+        "status": "duplicate identity candidate",
+        "score": 0.5755,
+        "class": "dog"
+      },
+      {
+        "box": [
+          131,
+          133,
+          637,
+          403
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.2358,
+        "margin": 0.2541,
+        "status": "duplicate identity candidate",
+        "score": 0.1823,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 2,
+    "frame": 2,
+    "source_a_s": 3.5,
+    "source_b_s": 3.5,
+    "animal_candidates": 2,
+    "detected_source_tiles_proxy": 2,
+    "accepted": 1,
+    "held": 1,
+    "accepted_source_id_correct": 1,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 0,
+    "detect_ms": 59.657,
+    "detect_guard_ms": 70.338,
+    "status_counts": {
+      "species mismatch or unknown": 1,
+      "accepted": 1
+    },
+    "detections": [
+      {
+        "box": [
+          108,
+          132,
+          439,
+          406
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1158,
+        "margin": 0.3525,
+        "status": "species mismatch or unknown",
+        "score": 0.5422,
+        "class": "dog"
+      },
+      {
+        "box": [
+          535,
+          131,
+          906,
+          398
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1344,
+        "margin": 0.3424,
+        "status": "accepted",
+        "score": 0.5029,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "tiles": 2,
+    "frame": 3,
+    "source_a_s": 3.75,
+    "source_b_s": 3.75,
+    "animal_candidates": 1,
+    "detected_source_tiles_proxy": 1,
+    "accepted": 1,
+    "held": 0,
+    "accepted_source_id_correct": 1,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 0,
+    "detect_ms": 58.457,
+    "detect_guard_ms": 66.478,
+    "status_counts": {
+      "accepted": 1
+    },
+    "detections": [
+      {
+        "box": [
+          543,
+          149,
+          906,
+          399
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0878,
+        "margin": 0.3927,
+        "status": "accepted",
+        "score": 0.446,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "tiles": 2,
+    "frame": 4,
+    "source_a_s": 4.0,
+    "source_b_s": 4.0,
+    "animal_candidates": 2,
+    "detected_source_tiles_proxy": 2,
+    "accepted": 0,
+    "held": 2,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 0,
+    "detect_ms": 59.736,
+    "detect_guard_ms": 66.725,
+    "status_counts": {
+      "species mismatch or unknown": 2
+    },
+    "detections": [
+      {
+        "box": [
+          35,
+          130,
+          345,
+          404
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0444,
+        "margin": 0.4215,
+        "status": "species mismatch or unknown",
+        "score": 0.5541,
+        "class": "dog"
+      },
+      {
+        "box": [
+          510,
+          141,
+          909,
+          399
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0645,
+        "margin": 0.4217,
+        "status": "species mismatch or unknown",
+        "score": 0.5527,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 2,
+    "frame": 5,
+    "source_a_s": 4.25,
+    "source_b_s": 4.25,
+    "animal_candidates": 2,
+    "detected_source_tiles_proxy": 2,
+    "accepted": 0,
+    "held": 2,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 0,
+    "detect_ms": 52.812,
+    "detect_guard_ms": 63.714,
+    "status_counts": {
+      "species mismatch or unknown": 2
+    },
+    "detections": [
+      {
+        "box": [
+          27,
+          127,
+          320,
+          402
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0759,
+        "margin": 0.3775,
+        "status": "species mismatch or unknown",
+        "score": 0.5941,
+        "class": "dog"
+      },
+      {
+        "box": [
+          533,
+          170,
+          912,
+          402
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0751,
+        "margin": 0.443,
+        "status": "species mismatch or unknown",
+        "score": 0.5667,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 2,
+    "frame": 6,
+    "source_a_s": 4.5,
+    "source_b_s": 4.5,
+    "animal_candidates": 2,
+    "detected_source_tiles_proxy": 2,
+    "accepted": 0,
+    "held": 2,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 0,
+    "detect_ms": 67.003,
+    "detect_guard_ms": 75.359,
+    "status_counts": {
+      "species mismatch or unknown": 2
+    },
+    "detections": [
+      {
+        "box": [
+          501,
+          138,
+          919,
+          400
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1099,
+        "margin": 0.3887,
+        "status": "species mismatch or unknown",
+        "score": 0.4852,
+        "class": "dog"
+      },
+      {
+        "box": [
+          37,
+          149,
+          301,
+          387
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1019,
+        "margin": 0.3438,
+        "status": "species mismatch or unknown",
+        "score": 0.4667,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 2,
+    "frame": 7,
+    "source_a_s": 4.75,
+    "source_b_s": 4.75,
+    "animal_candidates": 1,
+    "detected_source_tiles_proxy": 1,
+    "accepted": 0,
+    "held": 1,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 0,
+    "detect_ms": 72.641,
+    "detect_guard_ms": 83.362,
+    "status_counts": {
+      "species mismatch or unknown": 1
+    },
+    "detections": [
+      {
+        "box": [
+          37,
+          138,
+          278,
+          362
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0963,
+        "margin": 0.3479,
+        "status": "species mismatch or unknown",
+        "score": 0.5107,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 2,
+    "frame": 8,
+    "source_a_s": 5.0,
+    "source_b_s": 5.0,
+    "animal_candidates": 1,
+    "detected_source_tiles_proxy": 1,
+    "accepted": 0,
+    "held": 1,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 0,
+    "detect_ms": 61.933,
+    "detect_guard_ms": 71.12,
+    "status_counts": {
+      "species mismatch or unknown": 1
+    },
+    "detections": [
+      {
+        "box": [
+          33,
+          135,
+          280,
+          360
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0554,
+        "margin": 0.3944,
+        "status": "species mismatch or unknown",
+        "score": 0.4874,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 2,
+    "frame": 9,
+    "source_a_s": 5.25,
+    "source_b_s": 5.25,
+    "animal_candidates": 1,
+    "detected_source_tiles_proxy": 1,
+    "accepted": 0,
+    "held": 1,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 0,
+    "detect_ms": 70.249,
+    "detect_guard_ms": 80.107,
+    "status_counts": {
+      "species mismatch or unknown": 1
+    },
+    "detections": [
+      {
+        "box": [
+          17,
+          130,
+          280,
+          362
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0777,
+        "margin": 0.3797,
+        "status": "species mismatch or unknown",
+        "score": 0.3578,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 2,
+    "frame": 10,
+    "source_a_s": 5.5,
+    "source_b_s": 5.5,
+    "animal_candidates": 1,
+    "detected_source_tiles_proxy": 1,
+    "accepted": 0,
+    "held": 1,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 0,
+    "detect_ms": 59.485,
+    "detect_guard_ms": 67.59,
+    "status_counts": {
+      "species mismatch or unknown": 1
+    },
+    "detections": [
+      {
+        "box": [
+          60,
+          129,
+          297,
+          374
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1381,
+        "margin": 0.3658,
+        "status": "species mismatch or unknown",
+        "score": 0.4852,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 2,
+    "frame": 11,
+    "source_a_s": 5.75,
+    "source_b_s": 5.75,
+    "animal_candidates": 2,
+    "detected_source_tiles_proxy": 2,
+    "accepted": 0,
+    "held": 2,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 0,
+    "detect_ms": 65.196,
+    "detect_guard_ms": 81.153,
+    "status_counts": {
+      "species mismatch or unknown": 2
+    },
+    "detections": [
+      {
+        "box": [
+          484,
+          135,
+          885,
+          401
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0956,
+        "margin": 0.3874,
+        "status": "species mismatch or unknown",
+        "score": 0.5282,
+        "class": "dog"
+      },
+      {
+        "box": [
+          65,
+          144,
+          312,
+          381
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1416,
+        "margin": 0.3679,
+        "status": "species mismatch or unknown",
+        "score": 0.473,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 4,
+    "frame": 0,
+    "source_a_s": 3.0,
+    "source_b_s": 3.0,
+    "animal_candidates": 4,
+    "detected_source_tiles_proxy": 3,
+    "accepted": 0,
+    "held": 4,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 3,
+    "detect_ms": 58.847,
+    "detect_guard_ms": 76.651,
+    "status_counts": {
+      "species mismatch or unknown": 1,
+      "duplicate identity candidate": 3
+    },
+    "detections": [
+      {
+        "box": [
+          149,
+          264,
+          334,
+          537
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.072,
+        "margin": 0.3991,
+        "status": "species mismatch or unknown",
+        "score": 0.6875,
+        "class": "dog"
+      },
+      {
+        "box": [
+          528,
+          0,
+          942,
+          270
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0424,
+        "margin": 0.392,
+        "status": "duplicate identity candidate",
+        "score": 0.4485,
+        "class": "cat"
+      },
+      {
+        "box": [
+          502,
+          270,
+          945,
+          532
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0722,
+        "margin": 0.3377,
+        "status": "duplicate identity candidate",
+        "score": 0.4444,
+        "class": "cat"
+      },
+      {
+        "box": [
+          665,
+          271,
+          940,
+          429
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.2111,
+        "margin": 0.2471,
+        "status": "duplicate identity candidate",
+        "score": 0.1824,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "tiles": 4,
+    "frame": 1,
+    "source_a_s": 3.25,
+    "source_b_s": 3.25,
+    "animal_candidates": 4,
+    "detected_source_tiles_proxy": 4,
+    "accepted": 0,
+    "held": 4,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 4,
+    "detect_ms": 56.334,
+    "detect_guard_ms": 69.636,
+    "status_counts": {
+      "duplicate identity candidate": 4
+    },
+    "detections": [
+      {
+        "box": [
+          543,
+          0,
+          942,
+          286
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1829,
+        "margin": 0.2344,
+        "status": "duplicate identity candidate",
+        "score": 0.7069,
+        "class": "cat"
+      },
+      {
+        "box": [
+          136,
+          0,
+          381,
+          366
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1121,
+        "margin": 0.3625,
+        "status": "duplicate identity candidate",
+        "score": 0.5917,
+        "class": "dog"
+      },
+      {
+        "box": [
+          142,
+          268,
+          373,
+          536
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1345,
+        "margin": 0.3432,
+        "status": "duplicate identity candidate",
+        "score": 0.5769,
+        "class": "dog"
+      },
+      {
+        "box": [
+          522,
+          266,
+          941,
+          535
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.2067,
+        "margin": 0.2049,
+        "status": "duplicate identity candidate",
+        "score": 0.5651,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "tiles": 4,
+    "frame": 2,
+    "source_a_s": 3.5,
+    "source_b_s": 3.5,
+    "animal_candidates": 4,
+    "detected_source_tiles_proxy": 4,
+    "accepted": 0,
+    "held": 4,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 4,
+    "detect_ms": 59.073,
+    "detect_guard_ms": 73.217,
+    "status_counts": {
+      "duplicate identity candidate": 4
+    },
+    "detections": [
+      {
+        "box": [
+          110,
+          262,
+          435,
+          535
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1218,
+        "margin": 0.354,
+        "status": "duplicate identity candidate",
+        "score": 0.5912,
+        "class": "dog"
+      },
+      {
+        "box": [
+          543,
+          2,
+          889,
+          288
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1279,
+        "margin": 0.3486,
+        "status": "duplicate identity candidate",
+        "score": 0.5902,
+        "class": "cat"
+      },
+      {
+        "box": [
+          109,
+          0,
+          428,
+          271
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1094,
+        "margin": 0.3534,
+        "status": "duplicate identity candidate",
+        "score": 0.4941,
+        "class": "dog"
+      },
+      {
+        "box": [
+          521,
+          264,
+          898,
+          533
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1331,
+        "margin": 0.3407,
+        "status": "duplicate identity candidate",
+        "score": 0.4885,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 4,
+    "frame": 3,
+    "source_a_s": 3.75,
+    "source_b_s": 3.75,
+    "animal_candidates": 4,
+    "detected_source_tiles_proxy": 4,
+    "accepted": 0,
+    "held": 4,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 4,
+    "detect_ms": 62.506,
+    "detect_guard_ms": 76.102,
+    "status_counts": {
+      "duplicate identity candidate": 4
+    },
+    "detections": [
+      {
+        "box": [
+          547,
+          14,
+          899,
+          275
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0804,
+        "margin": 0.4022,
+        "status": "duplicate identity candidate",
+        "score": 0.6292,
+        "class": "cat"
+      },
+      {
+        "box": [
+          58,
+          263,
+          388,
+          536
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0959,
+        "margin": 0.3859,
+        "status": "duplicate identity candidate",
+        "score": 0.511,
+        "class": "dog"
+      },
+      {
+        "box": [
+          525,
+          275,
+          904,
+          534
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0891,
+        "margin": 0.3893,
+        "status": "duplicate identity candidate",
+        "score": 0.4805,
+        "class": "cat"
+      },
+      {
+        "box": [
+          58,
+          0,
+          392,
+          265
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0952,
+        "margin": 0.3865,
+        "status": "duplicate identity candidate",
+        "score": 0.4395,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 4,
+    "frame": 4,
+    "source_a_s": 4.0,
+    "source_b_s": 4.0,
+    "animal_candidates": 4,
+    "detected_source_tiles_proxy": 4,
+    "accepted": 0,
+    "held": 4,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 4,
+    "detect_ms": 65.243,
+    "detect_guard_ms": 78.198,
+    "status_counts": {
+      "duplicate identity candidate": 4
+    },
+    "detections": [
+      {
+        "box": [
+          504,
+          270,
+          907,
+          534
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0815,
+        "margin": 0.4055,
+        "status": "duplicate identity candidate",
+        "score": 0.5829,
+        "class": "dog"
+      },
+      {
+        "box": [
+          36,
+          0,
+          346,
+          270
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.044,
+        "margin": 0.4149,
+        "status": "duplicate identity candidate",
+        "score": 0.5707,
+        "class": "dog"
+      },
+      {
+        "box": [
+          35,
+          267,
+          348,
+          536
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0402,
+        "margin": 0.4168,
+        "status": "duplicate identity candidate",
+        "score": 0.5136,
+        "class": "dog"
+      },
+      {
+        "box": [
+          535,
+          2,
+          902,
+          277
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0446,
+        "margin": 0.4412,
+        "status": "duplicate identity candidate",
+        "score": 0.4952,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "tiles": 4,
+    "frame": 5,
+    "source_a_s": 4.25,
+    "source_b_s": 4.25,
+    "animal_candidates": 4,
+    "detected_source_tiles_proxy": 4,
+    "accepted": 0,
+    "held": 4,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 4,
+    "detect_ms": 56.073,
+    "detect_guard_ms": 69.796,
+    "status_counts": {
+      "duplicate identity candidate": 4
+    },
+    "detections": [
+      {
+        "box": [
+          29,
+          265,
+          331,
+          529
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.077,
+        "margin": 0.3858,
+        "status": "duplicate identity candidate",
+        "score": 0.6117,
+        "class": "dog"
+      },
+      {
+        "box": [
+          26,
+          0,
+          327,
+          270
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.084,
+        "margin": 0.3731,
+        "status": "duplicate identity candidate",
+        "score": 0.6047,
+        "class": "dog"
+      },
+      {
+        "box": [
+          508,
+          312,
+          925,
+          537
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0808,
+        "margin": 0.4313,
+        "status": "duplicate identity candidate",
+        "score": 0.5092,
+        "class": "dog"
+      },
+      {
+        "box": [
+          532,
+          44,
+          907,
+          284
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0925,
+        "margin": 0.43,
+        "status": "duplicate identity candidate",
+        "score": 0.4871,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "tiles": 4,
+    "frame": 6,
+    "source_a_s": 4.5,
+    "source_b_s": 4.5,
+    "animal_candidates": 3,
+    "detected_source_tiles_proxy": 3,
+    "accepted": 0,
+    "held": 3,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 2,
+    "detect_ms": 56.171,
+    "detect_guard_ms": 70.646,
+    "status_counts": {
+      "duplicate identity candidate": 2,
+      "species mismatch or unknown": 1
+    },
+    "detections": [
+      {
+        "box": [
+          38,
+          3,
+          296,
+          252
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1005,
+        "margin": 0.3404,
+        "status": "duplicate identity candidate",
+        "score": 0.5237,
+        "class": "dog"
+      },
+      {
+        "box": [
+          509,
+          6,
+          932,
+          287
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0997,
+        "margin": 0.3932,
+        "status": "species mismatch or unknown",
+        "score": 0.4532,
+        "class": "dog"
+      },
+      {
+        "box": [
+          34,
+          262,
+          304,
+          525
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1039,
+        "margin": 0.3488,
+        "status": "duplicate identity candidate",
+        "score": 0.4531,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 4,
+    "frame": 7,
+    "source_a_s": 4.75,
+    "source_b_s": 4.75,
+    "animal_candidates": 1,
+    "detected_source_tiles_proxy": 1,
+    "accepted": 0,
+    "held": 1,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 0,
+    "detect_ms": 57.543,
+    "detect_guard_ms": 74.138,
+    "status_counts": {
+      "species mismatch or unknown": 1
+    },
+    "detections": [
+      {
+        "box": [
+          35,
+          268,
+          278,
+          497
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0952,
+        "margin": 0.3473,
+        "status": "species mismatch or unknown",
+        "score": 0.5795,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 4,
+    "frame": 8,
+    "source_a_s": 5.0,
+    "source_b_s": 5.0,
+    "animal_candidates": 1,
+    "detected_source_tiles_proxy": 1,
+    "accepted": 0,
+    "held": 1,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 0,
+    "detect_ms": 54.87,
+    "detect_guard_ms": 70.24,
+    "status_counts": {
+      "species mismatch or unknown": 1
+    },
+    "detections": [
+      {
+        "box": [
+          24,
+          252,
+          280,
+          494
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0658,
+        "margin": 0.3906,
+        "status": "species mismatch or unknown",
+        "score": 0.5185,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 4,
+    "frame": 9,
+    "source_a_s": 5.25,
+    "source_b_s": 5.25,
+    "animal_candidates": 2,
+    "detected_source_tiles_proxy": 2,
+    "accepted": 0,
+    "held": 2,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 2,
+    "detect_ms": 57.151,
+    "detect_guard_ms": 71.917,
+    "status_counts": {
+      "duplicate identity candidate": 2
+    },
+    "detections": [
+      {
+        "box": [
+          22,
+          249,
+          286,
+          510
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.111,
+        "margin": 0.3591,
+        "status": "duplicate identity candidate",
+        "score": 0.4952,
+        "class": "dog"
+      },
+      {
+        "box": [
+          29,
+          23,
+          281,
+          231
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0566,
+        "margin": 0.3822,
+        "status": "duplicate identity candidate",
+        "score": 0.3614,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 4,
+    "frame": 10,
+    "source_a_s": 5.5,
+    "source_b_s": 5.5,
+    "animal_candidates": 4,
+    "detected_source_tiles_proxy": 4,
+    "accepted": 0,
+    "held": 4,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 4,
+    "detect_ms": 67.617,
+    "detect_guard_ms": 84.528,
+    "status_counts": {
+      "duplicate identity candidate": 4
+    },
+    "detections": [
+      {
+        "box": [
+          484,
+          258,
+          896,
+          537
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.101,
+        "margin": 0.3769,
+        "status": "duplicate identity candidate",
+        "score": 0.6842,
+        "class": "dog"
+      },
+      {
+        "box": [
+          61,
+          255,
+          297,
+          509
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1558,
+        "margin": 0.3545,
+        "status": "duplicate identity candidate",
+        "score": 0.679,
+        "class": "dog"
+      },
+      {
+        "box": [
+          59,
+          0,
+          295,
+          247
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1172,
+        "margin": 0.3748,
+        "status": "duplicate identity candidate",
+        "score": 0.5983,
+        "class": "dog"
+      },
+      {
+        "box": [
+          483,
+          0,
+          898,
+          278
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0928,
+        "margin": 0.3857,
+        "status": "duplicate identity candidate",
+        "score": 0.5491,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 4,
+    "frame": 11,
+    "source_a_s": 5.75,
+    "source_b_s": 5.75,
+    "animal_candidates": 2,
+    "detected_source_tiles_proxy": 2,
+    "accepted": 0,
+    "held": 2,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 2,
+    "detect_ms": 59.935,
+    "detect_guard_ms": 77.857,
+    "status_counts": {
+      "duplicate identity candidate": 2
+    },
+    "detections": [
+      {
+        "box": [
+          68,
+          11,
+          316,
+          249
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1374,
+        "margin": 0.3697,
+        "status": "duplicate identity candidate",
+        "score": 0.614,
+        "class": "dog"
+      },
+      {
+        "box": [
+          62,
+          286,
+          313,
+          513
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1283,
+        "margin": 0.3751,
+        "status": "duplicate identity candidate",
+        "score": 0.6103,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 6,
+    "frame": 0,
+    "source_a_s": 3.0,
+    "source_b_s": 3.0,
+    "animal_candidates": 3,
+    "detected_source_tiles_proxy": 3,
+    "accepted": 0,
+    "held": 3,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 3,
+    "detect_ms": 55.742,
+    "detect_guard_ms": 67.638,
+    "status_counts": {
+      "duplicate identity candidate": 3
+    },
+    "detections": [
+      {
+        "box": [
+          683,
+          317,
+          951,
+          494
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0337,
+        "margin": 0.4075,
+        "status": "duplicate identity candidate",
+        "score": 0.4484,
+        "class": "cat"
+      },
+      {
+        "box": [
+          42,
+          323,
+          278,
+          494
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0743,
+        "margin": 0.3866,
+        "status": "duplicate identity candidate",
+        "score": 0.4351,
+        "class": "dog"
+      },
+      {
+        "box": [
+          362,
+          57,
+          612,
+          226
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0539,
+        "margin": 0.4005,
+        "status": "duplicate identity candidate",
+        "score": 0.2034,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 6,
+    "frame": 1,
+    "source_a_s": 3.25,
+    "source_b_s": 3.25,
+    "animal_candidates": 6,
+    "detected_source_tiles_proxy": 6,
+    "accepted": 0,
+    "held": 6,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 6,
+    "detect_ms": 56.312,
+    "detect_guard_ms": 71.406,
+    "status_counts": {
+      "duplicate identity candidate": 6
+    },
+    "detections": [
+      {
+        "box": [
+          671,
+          314,
+          951,
+          497
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1977,
+        "margin": 0.2142,
+        "status": "duplicate identity candidate",
+        "score": 0.6124,
+        "class": "cat"
+      },
+      {
+        "box": [
+          41,
+          316,
+          309,
+          495
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1949,
+        "margin": 0.2169,
+        "status": "duplicate identity candidate",
+        "score": 0.6101,
+        "class": "cat"
+      },
+      {
+        "box": [
+          416,
+          323,
+          571,
+          492
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1312,
+        "margin": 0.3502,
+        "status": "duplicate identity candidate",
+        "score": 0.5758,
+        "class": "dog"
+      },
+      {
+        "box": [
+          732,
+          46,
+          896,
+          224
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1288,
+        "margin": 0.3538,
+        "status": "duplicate identity candidate",
+        "score": 0.5445,
+        "class": "dog"
+      },
+      {
+        "box": [
+          359,
+          45,
+          628,
+          224
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.2009,
+        "margin": 0.2129,
+        "status": "duplicate identity candidate",
+        "score": 0.5335,
+        "class": "dog"
+      },
+      {
+        "box": [
+          92,
+          48,
+          257,
+          224
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1321,
+        "margin": 0.355,
+        "status": "duplicate identity candidate",
+        "score": 0.3943,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "tiles": 6,
+    "frame": 2,
+    "source_a_s": 3.5,
+    "source_b_s": 3.5,
+    "animal_candidates": 7,
+    "detected_source_tiles_proxy": 5,
+    "accepted": 0,
+    "held": 7,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 7,
+    "detect_ms": 57.823,
+    "detect_guard_ms": 70.336,
+    "status_counts": {
+      "duplicate identity candidate": 7
+    },
+    "detections": [
+      {
+        "box": [
+          393,
+          324,
+          601,
+          492
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1319,
+        "margin": 0.3286,
+        "status": "duplicate identity candidate",
+        "score": 0.5856,
+        "class": "dog"
+      },
+      {
+        "box": [
+          683,
+          314,
+          941,
+          495
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1374,
+        "margin": 0.3315,
+        "status": "duplicate identity candidate",
+        "score": 0.5463,
+        "class": "cat"
+      },
+      {
+        "box": [
+          362,
+          47,
+          602,
+          222
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1305,
+        "margin": 0.3458,
+        "status": "duplicate identity candidate",
+        "score": 0.4957,
+        "class": "dog"
+      },
+      {
+        "box": [
+          44,
+          317,
+          278,
+          495
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1304,
+        "margin": 0.3475,
+        "status": "duplicate identity candidate",
+        "score": 0.4462,
+        "class": "cat"
+      },
+      {
+        "box": [
+          72,
+          45,
+          276,
+          224
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1246,
+        "margin": 0.3362,
+        "status": "duplicate identity candidate",
+        "score": 0.33,
+        "class": "dog"
+      },
+      {
+        "box": [
+          377,
+          311,
+          932,
+          499
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.2879,
+        "margin": 0.0816,
+        "status": "duplicate identity candidate",
+        "score": 0.2228,
+        "class": "dog"
+      },
+      {
+        "box": [
+          311,
+          318,
+          433,
+          494
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.3764,
+        "margin": 0.2183,
+        "status": "duplicate identity candidate",
+        "score": 0.1851,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "tiles": 6,
+    "frame": 3,
+    "source_a_s": 3.75,
+    "source_b_s": 3.75,
+    "animal_candidates": 6,
+    "detected_source_tiles_proxy": 6,
+    "accepted": 0,
+    "held": 6,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 6,
+    "detect_ms": 49.613,
+    "detect_guard_ms": 67.284,
+    "status_counts": {
+      "duplicate identity candidate": 6
+    },
+    "detections": [
+      {
+        "box": [
+          686,
+          323,
+          931,
+          495
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0894,
+        "margin": 0.3926,
+        "status": "duplicate identity candidate",
+        "score": 0.5818,
+        "class": "cat"
+      },
+      {
+        "box": [
+          361,
+          53,
+          595,
+          222
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.087,
+        "margin": 0.3979,
+        "status": "duplicate identity candidate",
+        "score": 0.5332,
+        "class": "cat"
+      },
+      {
+        "box": [
+          49,
+          325,
+          288,
+          495
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0878,
+        "margin": 0.4007,
+        "status": "duplicate identity candidate",
+        "score": 0.5265,
+        "class": "cat"
+      },
+      {
+        "box": [
+          361,
+          322,
+          571,
+          492
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0877,
+        "margin": 0.3863,
+        "status": "duplicate identity candidate",
+        "score": 0.4671,
+        "class": "dog"
+      },
+      {
+        "box": [
+          675,
+          46,
+          903,
+          222
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0935,
+        "margin": 0.3872,
+        "status": "duplicate identity candidate",
+        "score": 0.3741,
+        "class": "cat"
+      },
+      {
+        "box": [
+          36,
+          52,
+          256,
+          222
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0939,
+        "margin": 0.3818,
+        "status": "duplicate identity candidate",
+        "score": 0.3247,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 6,
+    "frame": 4,
+    "source_a_s": 4.0,
+    "source_b_s": 4.0,
+    "animal_candidates": 8,
+    "detected_source_tiles_proxy": 5,
+    "accepted": 0,
+    "held": 8,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 5,
+    "detect_ms": 55.978,
+    "detect_guard_ms": 69.776,
+    "status_counts": {
+      "duplicate identity candidate": 5,
+      "another detected subject intersects crop": 3
+    },
+    "detections": [
+      {
+        "box": [
+          655,
+          45,
+          877,
+          222
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.034,
+        "margin": 0.4254,
+        "status": "duplicate identity candidate",
+        "score": 0.5866,
+        "class": "dog"
+      },
+      {
+        "box": [
+          320,
+          325,
+          558,
+          495
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0584,
+        "margin": 0.3883,
+        "status": "duplicate identity candidate",
+        "score": 0.5551,
+        "class": "dog"
+      },
+      {
+        "box": [
+          47,
+          316,
+          286,
+          494
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0469,
+        "margin": 0.4466,
+        "status": "duplicate identity candidate",
+        "score": 0.505,
+        "class": "cat"
+      },
+      {
+        "box": [
+          677,
+          315,
+          933,
+          494
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0416,
+        "margin": 0.4432,
+        "status": "duplicate identity candidate",
+        "score": 0.4596,
+        "class": "dog"
+      },
+      {
+        "box": [
+          356,
+          49,
+          605,
+          222
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.046,
+        "margin": 0.4453,
+        "status": "duplicate identity candidate",
+        "score": 0.4587,
+        "class": "dog"
+      },
+      {
+        "box": [
+          36,
+          314,
+          553,
+          507
+        ],
+        "id": null,
+        "baseline": null,
+        "distance": 0.2751,
+        "margin": 0.0144,
+        "status": "another detected subject intersects crop",
+        "score": 0.4198,
+        "class": "dog"
+      },
+      {
+        "box": [
+          336,
+          40,
+          889,
+          241
+        ],
+        "id": null,
+        "baseline": null,
+        "distance": 0.2679,
+        "margin": 0.0221,
+        "status": "another detected subject intersects crop",
+        "score": 0.3919,
+        "class": "dog"
+      },
+      {
+        "box": [
+          330,
+          47,
+          923,
+          495
+        ],
+        "id": null,
+        "baseline": null,
+        "distance": 0.3163,
+        "margin": 0.0223,
+        "status": "another detected subject intersects crop",
+        "score": 0.2988,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 6,
+    "frame": 5,
+    "source_a_s": 4.25,
+    "source_b_s": 4.25,
+    "animal_candidates": 11,
+    "detected_source_tiles_proxy": 6,
+    "accepted": 0,
+    "held": 11,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 8,
+    "detect_ms": 54.503,
+    "detect_guard_ms": 71.615,
+    "status_counts": {
+      "duplicate identity candidate": 8,
+      "another detected subject intersects crop": 2,
+      "low detector confidence": 1
+    },
+    "detections": [
+      {
+        "box": [
+          330,
+          322,
+          539,
+          493
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0861,
+        "margin": 0.3592,
+        "status": "duplicate identity candidate",
+        "score": 0.5859,
+        "class": "dog"
+      },
+      {
+        "box": [
+          19,
+          44,
+          218,
+          222
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0839,
+        "margin": 0.3729,
+        "status": "duplicate identity candidate",
+        "score": 0.5068,
+        "class": "dog"
+      },
+      {
+        "box": [
+          355,
+          72,
+          593,
+          220
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0953,
+        "margin": 0.4377,
+        "status": "duplicate identity candidate",
+        "score": 0.4851,
+        "class": "cat"
+      },
+      {
+        "box": [
+          657,
+          50,
+          858,
+          224
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0838,
+        "margin": 0.3665,
+        "status": "duplicate identity candidate",
+        "score": 0.4561,
+        "class": "dog"
+      },
+      {
+        "box": [
+          676,
+          339,
+          951,
+          496
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0829,
+        "margin": 0.4302,
+        "status": "duplicate identity candidate",
+        "score": 0.4199,
+        "class": "cat"
+      },
+      {
+        "box": [
+          44,
+          339,
+          308,
+          494
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.086,
+        "margin": 0.4322,
+        "status": "duplicate identity candidate",
+        "score": 0.3588,
+        "class": "dog"
+      },
+      {
+        "box": [
+          337,
+          36,
+          868,
+          232
+        ],
+        "id": null,
+        "baseline": null,
+        "distance": 0.27,
+        "margin": 0.0305,
+        "status": "another detected subject intersects crop",
+        "score": 0.3256,
+        "class": "dog"
+      },
+      {
+        "box": [
+          334,
+          45,
+          906,
+          493
+        ],
+        "id": null,
+        "baseline": null,
+        "distance": 0.3129,
+        "margin": 0.022,
+        "status": "another detected subject intersects crop",
+        "score": 0.2769,
+        "class": "dog"
+      },
+      {
+        "box": [
+          15,
+          32,
+          425,
+          237
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.2515,
+        "margin": 0.2803,
+        "status": "duplicate identity candidate",
+        "score": 0.1995,
+        "class": "cat"
+      },
+      {
+        "box": [
+          9,
+          33,
+          375,
+          494
+        ],
+        "id": null,
+        "baseline": null,
+        "distance": 0.314,
+        "margin": 0.0246,
+        "status": "low detector confidence",
+        "score": 0.1976,
+        "class": "dog"
+      },
+      {
+        "box": [
+          312,
+          245,
+          723,
+          497
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.2422,
+        "margin": 0.2481,
+        "status": "duplicate identity candidate",
+        "score": 0.1946,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 6,
+    "frame": 6,
+    "source_a_s": 4.5,
+    "source_b_s": 4.5,
+    "animal_candidates": 6,
+    "detected_source_tiles_proxy": 6,
+    "accepted": 0,
+    "held": 6,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 6,
+    "detect_ms": 57.268,
+    "detect_guard_ms": 70.626,
+    "status_counts": {
+      "duplicate identity candidate": 6
+    },
+    "detections": [
+      {
+        "box": [
+          17,
+          48,
+          201,
+          214
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0924,
+        "margin": 0.3463,
+        "status": "duplicate identity candidate",
+        "score": 0.5516,
+        "class": "dog"
+      },
+      {
+        "box": [
+          22,
+          315,
+          299,
+          496
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1016,
+        "margin": 0.3917,
+        "status": "duplicate identity candidate",
+        "score": 0.5228,
+        "class": "dog"
+      },
+      {
+        "box": [
+          660,
+          316,
+          940,
+          494
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1021,
+        "margin": 0.3902,
+        "status": "duplicate identity candidate",
+        "score": 0.5227,
+        "class": "dog"
+      },
+      {
+        "box": [
+          340,
+          319,
+          520,
+          488
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0907,
+        "margin": 0.352,
+        "status": "duplicate identity candidate",
+        "score": 0.5129,
+        "class": "cat"
+      },
+      {
+        "box": [
+          345,
+          47,
+          605,
+          223
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1053,
+        "margin": 0.3992,
+        "status": "duplicate identity candidate",
+        "score": 0.5056,
+        "class": "cat"
+      },
+      {
+        "box": [
+          664,
+          49,
+          841,
+          216
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0983,
+        "margin": 0.3455,
+        "status": "duplicate identity candidate",
+        "score": 0.4678,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "tiles": 6,
+    "frame": 7,
+    "source_a_s": 4.75,
+    "source_b_s": 4.75,
+    "animal_candidates": 6,
+    "detected_source_tiles_proxy": 6,
+    "accepted": 0,
+    "held": 6,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 6,
+    "detect_ms": 54.647,
+    "detect_guard_ms": 66.306,
+    "status_counts": {
+      "duplicate identity candidate": 6
+    },
+    "detections": [
+      {
+        "box": [
+          20,
+          48,
+          187,
+          202
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0881,
+        "margin": 0.3561,
+        "status": "duplicate identity candidate",
+        "score": 0.4923,
+        "class": "cat"
+      },
+      {
+        "box": [
+          659,
+          46,
+          829,
+          206
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0746,
+        "margin": 0.3624,
+        "status": "duplicate identity candidate",
+        "score": 0.4783,
+        "class": "cat"
+      },
+      {
+        "box": [
+          17,
+          332,
+          293,
+          495
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0579,
+        "margin": 0.4467,
+        "status": "duplicate identity candidate",
+        "score": 0.4772,
+        "class": "dog"
+      },
+      {
+        "box": [
+          334,
+          323,
+          507,
+          471
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0898,
+        "margin": 0.3467,
+        "status": "duplicate identity candidate",
+        "score": 0.4612,
+        "class": "cat"
+      },
+      {
+        "box": [
+          647,
+          332,
+          925,
+          494
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.061,
+        "margin": 0.4376,
+        "status": "duplicate identity candidate",
+        "score": 0.4296,
+        "class": "dog"
+      },
+      {
+        "box": [
+          324,
+          61,
+          601,
+          223
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0644,
+        "margin": 0.4369,
+        "status": "duplicate identity candidate",
+        "score": 0.397,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "tiles": 6,
+    "frame": 8,
+    "source_a_s": 5.0,
+    "source_b_s": 5.0,
+    "animal_candidates": 8,
+    "detected_source_tiles_proxy": 6,
+    "accepted": 0,
+    "held": 8,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 7,
+    "detect_ms": 57.452,
+    "detect_guard_ms": 70.246,
+    "status_counts": {
+      "duplicate identity candidate": 7,
+      "low detector confidence": 1
+    },
+    "detections": [
+      {
+        "box": [
+          0,
+          317,
+          273,
+          496
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0426,
+        "margin": 0.4486,
+        "status": "duplicate identity candidate",
+        "score": 0.5362,
+        "class": "dog"
+      },
+      {
+        "box": [
+          329,
+          324,
+          510,
+          469
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0583,
+        "margin": 0.3886,
+        "status": "duplicate identity candidate",
+        "score": 0.5039,
+        "class": "cat"
+      },
+      {
+        "box": [
+          14,
+          48,
+          188,
+          194
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0547,
+        "margin": 0.3923,
+        "status": "duplicate identity candidate",
+        "score": 0.4896,
+        "class": "dog"
+      },
+      {
+        "box": [
+          642,
+          43,
+          827,
+          198
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0539,
+        "margin": 0.393,
+        "status": "duplicate identity candidate",
+        "score": 0.4871,
+        "class": "cat"
+      },
+      {
+        "box": [
+          645,
+          318,
+          913,
+          497
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0439,
+        "margin": 0.4526,
+        "status": "duplicate identity candidate",
+        "score": 0.4635,
+        "class": "dog"
+      },
+      {
+        "box": [
+          319,
+          47,
+          589,
+          227
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.048,
+        "margin": 0.4473,
+        "status": "duplicate identity candidate",
+        "score": 0.4374,
+        "class": "dog"
+      },
+      {
+        "box": [
+          412,
+          341,
+          512,
+          460
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1212,
+        "margin": 0.3626,
+        "status": "duplicate identity candidate",
+        "score": 0.2292,
+        "class": "dog"
+      },
+      {
+        "box": [
+          9,
+          318,
+          556,
+          509
+        ],
+        "id": null,
+        "baseline": null,
+        "distance": 0.2635,
+        "margin": 0.038,
+        "status": "low detector confidence",
+        "score": 0.1915,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 6,
+    "frame": 9,
+    "source_a_s": 5.25,
+    "source_b_s": 5.25,
+    "animal_candidates": 7,
+    "detected_source_tiles_proxy": 6,
+    "accepted": 0,
+    "held": 7,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 7,
+    "detect_ms": 56.538,
+    "detect_guard_ms": 71.677,
+    "status_counts": {
+      "duplicate identity candidate": 7
+    },
+    "detections": [
+      {
+        "box": [
+          0,
+          316,
+          280,
+          492
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.101,
+        "margin": 0.3753,
+        "status": "duplicate identity candidate",
+        "score": 0.5438,
+        "class": "dog"
+      },
+      {
+        "box": [
+          11,
+          43,
+          186,
+          201
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0788,
+        "margin": 0.3795,
+        "status": "duplicate identity candidate",
+        "score": 0.5153,
+        "class": "dog"
+      },
+      {
+        "box": [
+          326,
+          322,
+          512,
+          470
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0656,
+        "margin": 0.387,
+        "status": "duplicate identity candidate",
+        "score": 0.4912,
+        "class": "cat"
+      },
+      {
+        "box": [
+          650,
+          41,
+          829,
+          200
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0883,
+        "margin": 0.374,
+        "status": "duplicate identity candidate",
+        "score": 0.4455,
+        "class": "cat"
+      },
+      {
+        "box": [
+          644,
+          317,
+          917,
+          494
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1006,
+        "margin": 0.3776,
+        "status": "duplicate identity candidate",
+        "score": 0.4292,
+        "class": "dog"
+      },
+      {
+        "box": [
+          316,
+          45,
+          600,
+          224
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0968,
+        "margin": 0.3776,
+        "status": "duplicate identity candidate",
+        "score": 0.391,
+        "class": "dog"
+      },
+      {
+        "box": [
+          409,
+          347,
+          513,
+          462
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1188,
+        "margin": 0.3573,
+        "status": "duplicate identity candidate",
+        "score": 0.1825,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 6,
+    "frame": 10,
+    "source_a_s": 5.5,
+    "source_b_s": 5.5,
+    "animal_candidates": 5,
+    "detected_source_tiles_proxy": 5,
+    "accepted": 0,
+    "held": 5,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 5,
+    "detect_ms": 53.511,
+    "detect_guard_ms": 68.294,
+    "status_counts": {
+      "duplicate identity candidate": 5
+    },
+    "detections": [
+      {
+        "box": [
+          643,
+          313,
+          911,
+          496
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0883,
+        "margin": 0.3896,
+        "status": "duplicate identity candidate",
+        "score": 0.623,
+        "class": "dog"
+      },
+      {
+        "box": [
+          0,
+          313,
+          268,
+          495
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0902,
+        "margin": 0.3921,
+        "status": "duplicate identity candidate",
+        "score": 0.5635,
+        "class": "dog"
+      },
+      {
+        "box": [
+          680,
+          48,
+          833,
+          205
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1172,
+        "margin": 0.3748,
+        "status": "duplicate identity candidate",
+        "score": 0.5201,
+        "class": "cat"
+      },
+      {
+        "box": [
+          362,
+          326,
+          520,
+          478
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1062,
+        "margin": 0.378,
+        "status": "duplicate identity candidate",
+        "score": 0.4814,
+        "class": "cat"
+      },
+      {
+        "box": [
+          320,
+          44,
+          606,
+          226
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0931,
+        "margin": 0.3881,
+        "status": "duplicate identity candidate",
+        "score": 0.4756,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 6,
+    "frame": 11,
+    "source_a_s": 5.75,
+    "source_b_s": 5.75,
+    "animal_candidates": 2,
+    "detected_source_tiles_proxy": 2,
+    "accepted": 0,
+    "held": 2,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 2,
+    "detect_ms": 53.584,
+    "detect_guard_ms": 66.021,
+    "status_counts": {
+      "duplicate identity candidate": 2
+    },
+    "detections": [
+      {
+        "box": [
+          2,
+          314,
+          243,
+          495
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0899,
+        "margin": 0.4018,
+        "status": "duplicate identity candidate",
+        "score": 0.5709,
+        "class": "dog"
+      },
+      {
+        "box": [
+          642,
+          314,
+          892,
+          495
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0919,
+        "margin": 0.4004,
+        "status": "duplicate identity candidate",
+        "score": 0.5306,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 10,
+    "frame": 0,
+    "source_a_s": 3.0,
+    "source_b_s": 3.0,
+    "animal_candidates": 7,
+    "detected_source_tiles_proxy": 4,
+    "accepted": 0,
+    "held": 7,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 7,
+    "detect_ms": 61.1,
+    "detect_guard_ms": 72.01,
+    "status_counts": {
+      "duplicate identity candidate": 7
+    },
+    "detections": [
+      {
+        "box": [
+          635,
+          357,
+          709,
+          458
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0898,
+        "margin": 0.3847,
+        "status": "duplicate identity candidate",
+        "score": 0.4449,
+        "class": "dog"
+      },
+      {
+        "box": [
+          250,
+          358,
+          323,
+          459
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1041,
+        "margin": 0.3709,
+        "status": "duplicate identity candidate",
+        "score": 0.4369,
+        "class": "dog"
+      },
+      {
+        "box": [
+          66,
+          358,
+          188,
+          457
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0815,
+        "margin": 0.3798,
+        "status": "duplicate identity candidate",
+        "score": 0.3786,
+        "class": "dog"
+      },
+      {
+        "box": [
+          782,
+          353,
+          954,
+          457
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0464,
+        "margin": 0.3804,
+        "status": "duplicate identity candidate",
+        "score": 0.3673,
+        "class": "dog"
+      },
+      {
+        "box": [
+          110,
+          402,
+          192,
+          455
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.3515,
+        "margin": 0.2218,
+        "status": "duplicate identity candidate",
+        "score": 0.2914,
+        "class": "dog"
+      },
+      {
+        "box": [
+          870,
+          382,
+          957,
+          455
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.2129,
+        "margin": 0.3153,
+        "status": "duplicate identity candidate",
+        "score": 0.2303,
+        "class": "dog"
+      },
+      {
+        "box": [
+          645,
+          406,
+          710,
+          458
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.29,
+        "margin": 0.2363,
+        "status": "duplicate identity candidate",
+        "score": 0.1946,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 10,
+    "frame": 1,
+    "source_a_s": 3.25,
+    "source_b_s": 3.25,
+    "animal_candidates": 5,
+    "detected_source_tiles_proxy": 5,
+    "accepted": 0,
+    "held": 5,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 5,
+    "detect_ms": 59.058,
+    "detect_guard_ms": 69.077,
+    "status_counts": {
+      "duplicate identity candidate": 5
+    },
+    "detections": [
+      {
+        "box": [
+          633,
+          356,
+          725,
+          459
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1239,
+        "margin": 0.354,
+        "status": "duplicate identity candidate",
+        "score": 0.4172,
+        "class": "dog"
+      },
+      {
+        "box": [
+          248,
+          359,
+          340,
+          459
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1236,
+        "margin": 0.3576,
+        "status": "duplicate identity candidate",
+        "score": 0.4144,
+        "class": "dog"
+      },
+      {
+        "box": [
+          83,
+          349,
+          185,
+          416
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1615,
+        "margin": 0.308,
+        "status": "duplicate identity candidate",
+        "score": 0.2436,
+        "class": "dog"
+      },
+      {
+        "box": [
+          250,
+          78,
+          378,
+          139
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.2022,
+        "margin": 0.2454,
+        "status": "duplicate identity candidate",
+        "score": 0.2311,
+        "class": "cat"
+      },
+      {
+        "box": [
+          468,
+          350,
+          574,
+          409
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.149,
+        "margin": 0.314,
+        "status": "duplicate identity candidate",
+        "score": 0.2038,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 10,
+    "frame": 2,
+    "source_a_s": 3.5,
+    "source_b_s": 3.5,
+    "animal_candidates": 5,
+    "detected_source_tiles_proxy": 3,
+    "accepted": 0,
+    "held": 5,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 5,
+    "detect_ms": 61.439,
+    "detect_guard_ms": 70.73,
+    "status_counts": {
+      "duplicate identity candidate": 5
+    },
+    "detections": [
+      {
+        "box": [
+          617,
+          354,
+          748,
+          459
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1327,
+        "margin": 0.3282,
+        "status": "duplicate identity candidate",
+        "score": 0.3829,
+        "class": "dog"
+      },
+      {
+        "box": [
+          237,
+          351,
+          360,
+          457
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1329,
+        "margin": 0.3326,
+        "status": "duplicate identity candidate",
+        "score": 0.3697,
+        "class": "dog"
+      },
+      {
+        "box": [
+          413,
+          355,
+          556,
+          457
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1358,
+        "margin": 0.3474,
+        "status": "duplicate identity candidate",
+        "score": 0.3095,
+        "class": "dog"
+      },
+      {
+        "box": [
+          255,
+          403,
+          354,
+          459
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.3046,
+        "margin": 0.2174,
+        "status": "duplicate identity candidate",
+        "score": 0.192,
+        "class": "dog"
+      },
+      {
+        "box": [
+          482,
+          351,
+          571,
+          442
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.2165,
+        "margin": 0.2848,
+        "status": "duplicate identity candidate",
+        "score": 0.1824,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 10,
+    "frame": 3,
+    "source_a_s": 3.75,
+    "source_b_s": 3.75,
+    "animal_candidates": 2,
+    "detected_source_tiles_proxy": 2,
+    "accepted": 0,
+    "held": 2,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 2,
+    "detect_ms": 57.901,
+    "detect_guard_ms": 69.579,
+    "status_counts": {
+      "duplicate identity candidate": 2
+    },
+    "detections": [
+      {
+        "box": [
+          413,
+          363,
+          539,
+          457
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1143,
+        "margin": 0.3991,
+        "status": "duplicate identity candidate",
+        "score": 0.2175,
+        "class": "dog"
+      },
+      {
+        "box": [
+          26,
+          365,
+          135,
+          458
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1171,
+        "margin": 0.3866,
+        "status": "duplicate identity candidate",
+        "score": 0.208,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 10,
+    "frame": 4,
+    "source_a_s": 4.0,
+    "source_b_s": 4.0,
+    "animal_candidates": 4,
+    "detected_source_tiles_proxy": 3,
+    "accepted": 0,
+    "held": 4,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 3,
+    "detect_ms": 57.763,
+    "detect_guard_ms": 67.941,
+    "status_counts": {
+      "another detected subject intersects crop": 1,
+      "duplicate identity candidate": 3
+    },
+    "detections": [
+      {
+        "box": [
+          204,
+          360,
+          332,
+          457
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0718,
+        "margin": 0.3807,
+        "status": "another detected subject intersects crop",
+        "score": 0.3426,
+        "class": "dog"
+      },
+      {
+        "box": [
+          407,
+          360,
+          549,
+          459
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0519,
+        "margin": 0.4429,
+        "status": "duplicate identity candidate",
+        "score": 0.3049,
+        "class": "dog"
+      },
+      {
+        "box": [
+          26,
+          354,
+          168,
+          459
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.047,
+        "margin": 0.4477,
+        "status": "duplicate identity candidate",
+        "score": 0.2928,
+        "class": "dog"
+      },
+      {
+        "box": [
+          101,
+          350,
+          182,
+          441
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1818,
+        "margin": 0.3651,
+        "status": "duplicate identity candidate",
+        "score": 0.1941,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 10,
+    "frame": 5,
+    "source_a_s": 4.25,
+    "source_b_s": 4.25,
+    "animal_candidates": 2,
+    "detected_source_tiles_proxy": 1,
+    "accepted": 0,
+    "held": 2,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 2,
+    "detect_ms": 57.223,
+    "detect_guard_ms": 66.538,
+    "status_counts": {
+      "duplicate identity candidate": 2
+    },
+    "detections": [
+      {
+        "box": [
+          586,
+          362,
+          705,
+          458
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1156,
+        "margin": 0.3212,
+        "status": "duplicate identity candidate",
+        "score": 0.4321,
+        "class": "dog"
+      },
+      {
+        "box": [
+          631,
+          392,
+          709,
+          453
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.2732,
+        "margin": 0.2035,
+        "status": "duplicate identity candidate",
+        "score": 0.2064,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 10,
+    "frame": 6,
+    "source_a_s": 4.5,
+    "source_b_s": 4.5,
+    "animal_candidates": 7,
+    "detected_source_tiles_proxy": 4,
+    "accepted": 0,
+    "held": 7,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 7,
+    "detect_ms": 58.208,
+    "detect_guard_ms": 69.382,
+    "status_counts": {
+      "duplicate identity candidate": 7
+    },
+    "detections": [
+      {
+        "box": [
+          208,
+          359,
+          311,
+          454
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0938,
+        "margin": 0.3396,
+        "status": "duplicate identity candidate",
+        "score": 0.5032,
+        "class": "dog"
+      },
+      {
+        "box": [
+          578,
+          356,
+          698,
+          455
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0834,
+        "margin": 0.3471,
+        "status": "duplicate identity candidate",
+        "score": 0.4964,
+        "class": "dog"
+      },
+      {
+        "box": [
+          97,
+          351,
+          180,
+          417
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.2004,
+        "margin": 0.3229,
+        "status": "duplicate identity candidate",
+        "score": 0.2463,
+        "class": "dog"
+      },
+      {
+        "box": [
+          391,
+          362,
+          536,
+          456
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1124,
+        "margin": 0.4034,
+        "status": "duplicate identity candidate",
+        "score": 0.2269,
+        "class": "dog"
+      },
+      {
+        "box": [
+          644,
+          389,
+          700,
+          451
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1536,
+        "margin": 0.3021,
+        "status": "duplicate identity candidate",
+        "score": 0.2217,
+        "class": "dog"
+      },
+      {
+        "box": [
+          120,
+          350,
+          351,
+          459
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1743,
+        "margin": 0.2374,
+        "status": "duplicate identity candidate",
+        "score": 0.2121,
+        "class": "dog"
+      },
+      {
+        "box": [
+          244,
+          389,
+          321,
+          452
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.168,
+        "margin": 0.2841,
+        "status": "duplicate identity candidate",
+        "score": 0.1925,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 10,
+    "frame": 7,
+    "source_a_s": 4.75,
+    "source_b_s": 4.75,
+    "animal_candidates": 7,
+    "detected_source_tiles_proxy": 6,
+    "accepted": 0,
+    "held": 7,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 7,
+    "detect_ms": 60.129,
+    "detect_guard_ms": 70.285,
+    "status_counts": {
+      "duplicate identity candidate": 7
+    },
+    "detections": [
+      {
+        "box": [
+          202,
+          349,
+          310,
+          446
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0547,
+        "margin": 0.3861,
+        "status": "duplicate identity candidate",
+        "score": 0.46,
+        "class": "dog"
+      },
+      {
+        "box": [
+          392,
+          82,
+          508,
+          176
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.056,
+        "margin": 0.3855,
+        "status": "duplicate identity candidate",
+        "score": 0.4083,
+        "class": "dog"
+      },
+      {
+        "box": [
+          10,
+          82,
+          121,
+          176
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0621,
+        "margin": 0.3805,
+        "status": "duplicate identity candidate",
+        "score": 0.3772,
+        "class": "dog"
+      },
+      {
+        "box": [
+          2,
+          357,
+          171,
+          454
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0906,
+        "margin": 0.4038,
+        "status": "duplicate identity candidate",
+        "score": 0.339,
+        "class": "dog"
+      },
+      {
+        "box": [
+          196,
+          84,
+          381,
+          186
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0947,
+        "margin": 0.3965,
+        "status": "duplicate identity candidate",
+        "score": 0.2987,
+        "class": "dog"
+      },
+      {
+        "box": [
+          189,
+          347,
+          422,
+          453
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.2335,
+        "margin": 0.3111,
+        "status": "duplicate identity candidate",
+        "score": 0.281,
+        "class": "dog"
+      },
+      {
+        "box": [
+          387,
+          360,
+          542,
+          457
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0751,
+        "margin": 0.42,
+        "status": "duplicate identity candidate",
+        "score": 0.2646,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 10,
+    "frame": 8,
+    "source_a_s": 5.0,
+    "source_b_s": 5.0,
+    "animal_candidates": 7,
+    "detected_source_tiles_proxy": 5,
+    "accepted": 0,
+    "held": 7,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 7,
+    "detect_ms": 57.221,
+    "detect_guard_ms": 66.928,
+    "status_counts": {
+      "duplicate identity candidate": 7
+    },
+    "detections": [
+      {
+        "box": [
+          392,
+          85,
+          507,
+          178
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.06,
+        "margin": 0.3877,
+        "status": "duplicate identity candidate",
+        "score": 0.5343,
+        "class": "dog"
+      },
+      {
+        "box": [
+          203,
+          353,
+          307,
+          440
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0554,
+        "margin": 0.3898,
+        "status": "duplicate identity candidate",
+        "score": 0.4588,
+        "class": "dog"
+      },
+      {
+        "box": [
+          192,
+          84,
+          373,
+          186
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0472,
+        "margin": 0.436,
+        "status": "duplicate identity candidate",
+        "score": 0.3689,
+        "class": "dog"
+      },
+      {
+        "box": [
+          387,
+          353,
+          592,
+          460
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0951,
+        "margin": 0.3874,
+        "status": "duplicate identity candidate",
+        "score": 0.3552,
+        "class": "dog"
+      },
+      {
+        "box": [
+          281,
+          84,
+          365,
+          169
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.183,
+        "margin": 0.3222,
+        "status": "duplicate identity candidate",
+        "score": 0.2471,
+        "class": "dog"
+      },
+      {
+        "box": [
+          662,
+          84,
+          742,
+          172
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1984,
+        "margin": 0.3219,
+        "status": "duplicate identity candidate",
+        "score": 0.196,
+        "class": "dog"
+      },
+      {
+        "box": [
+          467,
+          350,
+          558,
+          441
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1579,
+        "margin": 0.3514,
+        "status": "duplicate identity candidate",
+        "score": 0.1823,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 10,
+    "frame": 9,
+    "source_a_s": 5.25,
+    "source_b_s": 5.25,
+    "animal_candidates": 3,
+    "detected_source_tiles_proxy": 3,
+    "accepted": 0,
+    "held": 3,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 2,
+    "detect_ms": 58.543,
+    "detect_guard_ms": 67.406,
+    "status_counts": {
+      "duplicate identity candidate": 2,
+      "species mismatch or unknown": 1
+    },
+    "detections": [
+      {
+        "box": [
+          388,
+          83,
+          509,
+          177
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0872,
+        "margin": 0.3728,
+        "status": "duplicate identity candidate",
+        "score": 0.4417,
+        "class": "dog"
+      },
+      {
+        "box": [
+          585,
+          349,
+          694,
+          448
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0867,
+        "margin": 0.3724,
+        "status": "duplicate identity candidate",
+        "score": 0.4164,
+        "class": "dog"
+      },
+      {
+        "box": [
+          192,
+          83,
+          372,
+          186
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1022,
+        "margin": 0.3692,
+        "status": "species mismatch or unknown",
+        "score": 0.2723,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 10,
+    "frame": 10,
+    "source_a_s": 5.5,
+    "source_b_s": 5.5,
+    "animal_candidates": 9,
+    "detected_source_tiles_proxy": 7,
+    "accepted": 0,
+    "held": 9,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 9,
+    "detect_ms": 59.754,
+    "detect_guard_ms": 71.409,
+    "status_counts": {
+      "duplicate identity candidate": 9
+    },
+    "detections": [
+      {
+        "box": [
+          222,
+          368,
+          309,
+          452
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1377,
+        "margin": 0.3242,
+        "status": "duplicate identity candidate",
+        "score": 0.5815,
+        "class": "dog"
+      },
+      {
+        "box": [
+          787,
+          83,
+          892,
+          177
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1283,
+        "margin": 0.3667,
+        "status": "duplicate identity candidate",
+        "score": 0.4391,
+        "class": "dog"
+      },
+      {
+        "box": [
+          598,
+          365,
+          696,
+          453
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1152,
+        "margin": 0.3495,
+        "status": "duplicate identity candidate",
+        "score": 0.4108,
+        "class": "dog"
+      },
+      {
+        "box": [
+          404,
+          95,
+          503,
+          181
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1108,
+        "margin": 0.3587,
+        "status": "duplicate identity candidate",
+        "score": 0.4072,
+        "class": "dog"
+      },
+      {
+        "box": [
+          29,
+          100,
+          117,
+          179
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1441,
+        "margin": 0.3225,
+        "status": "duplicate identity candidate",
+        "score": 0.3492,
+        "class": "dog"
+      },
+      {
+        "box": [
+          195,
+          79,
+          365,
+          187
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0973,
+        "margin": 0.384,
+        "status": "duplicate identity candidate",
+        "score": 0.3343,
+        "class": "dog"
+      },
+      {
+        "box": [
+          766,
+          351,
+          891,
+          457
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1081,
+        "margin": 0.3721,
+        "status": "duplicate identity candidate",
+        "score": 0.2704,
+        "class": "dog"
+      },
+      {
+        "box": [
+          572,
+          347,
+          792,
+          456
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.2818,
+        "margin": 0.2913,
+        "status": "duplicate identity candidate",
+        "score": 0.2362,
+        "class": "dog"
+      },
+      {
+        "box": [
+          285,
+          85,
+          365,
+          166
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1465,
+        "margin": 0.3267,
+        "status": "duplicate identity candidate",
+        "score": 0.1851,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 10,
+    "frame": 11,
+    "source_a_s": 5.75,
+    "source_b_s": 5.75,
+    "animal_candidates": 4,
+    "detected_source_tiles_proxy": 3,
+    "accepted": 0,
+    "held": 4,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 4,
+    "detect_ms": 56.456,
+    "detect_guard_ms": 71.246,
+    "status_counts": {
+      "duplicate identity candidate": 4
+    },
+    "detections": [
+      {
+        "box": [
+          604,
+          366,
+          702,
+          454
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1301,
+        "margin": 0.3557,
+        "status": "duplicate identity candidate",
+        "score": 0.4552,
+        "class": "dog"
+      },
+      {
+        "box": [
+          222,
+          369,
+          316,
+          452
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1272,
+        "margin": 0.3531,
+        "status": "duplicate identity candidate",
+        "score": 0.45,
+        "class": "dog"
+      },
+      {
+        "box": [
+          399,
+          95,
+          510,
+          185
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1403,
+        "margin": 0.3511,
+        "status": "duplicate identity candidate",
+        "score": 0.3282,
+        "class": "dog"
+      },
+      {
+        "box": [
+          553,
+          351,
+          774,
+          459
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.2849,
+        "margin": 0.2825,
+        "status": "duplicate identity candidate",
+        "score": 0.1918,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 15,
+    "frame": 0,
+    "source_a_s": 3.0,
+    "source_b_s": 3.0,
+    "animal_candidates": 10,
+    "detected_source_tiles_proxy": 7,
+    "accepted": 0,
+    "held": 10,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 10,
+    "detect_ms": 56.89,
+    "detect_guard_ms": 69.603,
+    "status_counts": {
+      "duplicate identity candidate": 10
+    },
+    "detections": [
+      {
+        "box": [
+          828,
+          402,
+          899,
+          503
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0955,
+        "margin": 0.3796,
+        "status": "duplicate identity candidate",
+        "score": 0.4692,
+        "class": "dog"
+      },
+      {
+        "box": [
+          593,
+          398,
+          767,
+          506
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0371,
+        "margin": 0.4078,
+        "status": "duplicate identity candidate",
+        "score": 0.4645,
+        "class": "dog"
+      },
+      {
+        "box": [
+          210,
+          398,
+          391,
+          508
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0365,
+        "margin": 0.4046,
+        "status": "duplicate identity candidate",
+        "score": 0.4296,
+        "class": "dog"
+      },
+      {
+        "box": [
+          60,
+          401,
+          134,
+          503
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0763,
+        "margin": 0.3926,
+        "status": "duplicate identity candidate",
+        "score": 0.4234,
+        "class": "cat"
+      },
+      {
+        "box": [
+          443,
+          401,
+          515,
+          502
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0847,
+        "margin": 0.3879,
+        "status": "duplicate identity candidate",
+        "score": 0.3344,
+        "class": "dog"
+      },
+      {
+        "box": [
+          212,
+          33,
+          381,
+          142
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0511,
+        "margin": 0.3809,
+        "status": "duplicate identity candidate",
+        "score": 0.3122,
+        "class": "cat"
+      },
+      {
+        "box": [
+          684,
+          427,
+          768,
+          502
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.2322,
+        "margin": 0.2936,
+        "status": "duplicate identity candidate",
+        "score": 0.2733,
+        "class": "dog"
+      },
+      {
+        "box": [
+          294,
+          397,
+          380,
+          467
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1846,
+        "margin": 0.258,
+        "status": "duplicate identity candidate",
+        "score": 0.2062,
+        "class": "cat"
+      },
+      {
+        "box": [
+          101,
+          215,
+          185,
+          269
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1374,
+        "margin": 0.3243,
+        "status": "duplicate identity candidate",
+        "score": 0.2,
+        "class": "dog"
+      },
+      {
+        "box": [
+          676,
+          397,
+          762,
+          468
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1958,
+        "margin": 0.2433,
+        "status": "duplicate identity candidate",
+        "score": 0.1836,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "tiles": 15,
+    "frame": 1,
+    "source_a_s": 3.25,
+    "source_b_s": 3.25,
+    "animal_candidates": 8,
+    "detected_source_tiles_proxy": 8,
+    "accepted": 0,
+    "held": 8,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 8,
+    "detect_ms": 70.283,
+    "detect_guard_ms": 82.6,
+    "status_counts": {
+      "duplicate identity candidate": 8
+    },
+    "detections": [
+      {
+        "box": [
+          55,
+          400,
+          150,
+          502
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1253,
+        "margin": 0.3556,
+        "status": "duplicate identity candidate",
+        "score": 0.425,
+        "class": "dog"
+      },
+      {
+        "box": [
+          593,
+          396,
+          763,
+          507
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1978,
+        "margin": 0.2127,
+        "status": "duplicate identity candidate",
+        "score": 0.4051,
+        "class": "dog"
+      },
+      {
+        "box": [
+          593,
+          34,
+          763,
+          143
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.2063,
+        "margin": 0.2041,
+        "status": "duplicate identity candidate",
+        "score": 0.3692,
+        "class": "cat"
+      },
+      {
+        "box": [
+          820,
+          398,
+          925,
+          503
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1233,
+        "margin": 0.3602,
+        "status": "duplicate identity candidate",
+        "score": 0.3528,
+        "class": "dog"
+      },
+      {
+        "box": [
+          444,
+          399,
+          534,
+          503
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1253,
+        "margin": 0.3564,
+        "status": "duplicate identity candidate",
+        "score": 0.339,
+        "class": "dog"
+      },
+      {
+        "box": [
+          249,
+          219,
+          341,
+          324
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.124,
+        "margin": 0.3511,
+        "status": "duplicate identity candidate",
+        "score": 0.3291,
+        "class": "dog"
+      },
+      {
+        "box": [
+          28,
+          221,
+          176,
+          325
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1907,
+        "margin": 0.2349,
+        "status": "duplicate identity candidate",
+        "score": 0.2704,
+        "class": "dog"
+      },
+      {
+        "box": [
+          220,
+          407,
+          368,
+          503
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1793,
+        "margin": 0.2567,
+        "status": "duplicate identity candidate",
+        "score": 0.2389,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 15,
+    "frame": 2,
+    "source_a_s": 3.5,
+    "source_b_s": 3.5,
+    "animal_candidates": 7,
+    "detected_source_tiles_proxy": 6,
+    "accepted": 0,
+    "held": 7,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 7,
+    "detect_ms": 59.249,
+    "detect_guard_ms": 74.473,
+    "status_counts": {
+      "duplicate identity candidate": 7
+    },
+    "detections": [
+      {
+        "box": [
+          603,
+          398,
+          719,
+          506
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1359,
+        "margin": 0.3572,
+        "status": "duplicate identity candidate",
+        "score": 0.3915,
+        "class": "dog"
+      },
+      {
+        "box": [
+          220,
+          34,
+          337,
+          143
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1397,
+        "margin": 0.3568,
+        "status": "duplicate identity candidate",
+        "score": 0.3762,
+        "class": "cat"
+      },
+      {
+        "box": [
+          432,
+          397,
+          557,
+          502
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1259,
+        "margin": 0.3426,
+        "status": "duplicate identity candidate",
+        "score": 0.3521,
+        "class": "dog"
+      },
+      {
+        "box": [
+          601,
+          36,
+          735,
+          143
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1362,
+        "margin": 0.3546,
+        "status": "duplicate identity candidate",
+        "score": 0.3286,
+        "class": "cat"
+      },
+      {
+        "box": [
+          219,
+          399,
+          331,
+          507
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.135,
+        "margin": 0.3634,
+        "status": "duplicate identity candidate",
+        "score": 0.3077,
+        "class": "dog"
+      },
+      {
+        "box": [
+          683,
+          278,
+          738,
+          326
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.431,
+        "margin": 0.176,
+        "status": "duplicate identity candidate",
+        "score": 0.2532,
+        "class": "dog"
+      },
+      {
+        "box": [
+          264,
+          34,
+          368,
+          129
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1833,
+        "margin": 0.3382,
+        "status": "duplicate identity candidate",
+        "score": 0.2119,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "tiles": 15,
+    "frame": 3,
+    "source_a_s": 3.75,
+    "source_b_s": 3.75,
+    "animal_candidates": 1,
+    "detected_source_tiles_proxy": 1,
+    "accepted": 0,
+    "held": 1,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 0,
+    "detect_ms": 62.535,
+    "detect_guard_ms": 75.018,
+    "status_counts": {
+      "another detected subject intersects crop": 1
+    },
+    "detections": [
+      {
+        "box": [
+          603,
+          41,
+          745,
+          143
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0901,
+        "margin": 0.3977,
+        "status": "another detected subject intersects crop",
+        "score": 0.2765,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "tiles": 15,
+    "frame": 4,
+    "source_a_s": 4.0,
+    "source_b_s": 4.0,
+    "animal_candidates": 1,
+    "detected_source_tiles_proxy": 1,
+    "accepted": 0,
+    "held": 1,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 0,
+    "detect_ms": 65.32,
+    "detect_guard_ms": 76.167,
+    "status_counts": {
+      "another detected subject intersects crop": 1
+    },
+    "detections": [
+      {
+        "box": [
+          401,
+          400,
+          522,
+          502
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0589,
+        "margin": 0.4004,
+        "status": "another detected subject intersects crop",
+        "score": 0.2821,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 15,
+    "frame": 5,
+    "source_a_s": 4.25,
+    "source_b_s": 4.25,
+    "animal_candidates": 6,
+    "detected_source_tiles_proxy": 5,
+    "accepted": 0,
+    "held": 6,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 5,
+    "detect_ms": 61.776,
+    "detect_guard_ms": 75.041,
+    "status_counts": {
+      "duplicate identity candidate": 5,
+      "low detector confidence": 1
+    },
+    "detections": [
+      {
+        "box": [
+          787,
+          74,
+          898,
+          142
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1973,
+        "margin": 0.2294,
+        "status": "duplicate identity candidate",
+        "score": 0.3803,
+        "class": "cat"
+      },
+      {
+        "box": [
+          774,
+          410,
+          900,
+          504
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1128,
+        "margin": 0.3185,
+        "status": "duplicate identity candidate",
+        "score": 0.372,
+        "class": "dog"
+      },
+      {
+        "box": [
+          393,
+          400,
+          513,
+          503
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0873,
+        "margin": 0.3578,
+        "status": "duplicate identity candidate",
+        "score": 0.357,
+        "class": "dog"
+      },
+      {
+        "box": [
+          656,
+          50,
+          768,
+          140
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1523,
+        "margin": 0.3845,
+        "status": "low detector confidence",
+        "score": 0.2654,
+        "class": "cat"
+      },
+      {
+        "box": [
+          823,
+          441,
+          902,
+          503
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.2704,
+        "margin": 0.2101,
+        "status": "duplicate identity candidate",
+        "score": 0.1995,
+        "class": "dog"
+      },
+      {
+        "box": [
+          44,
+          84,
+          133,
+          141
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.2768,
+        "margin": 0.2019,
+        "status": "duplicate identity candidate",
+        "score": 0.18,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "tiles": 15,
+    "frame": 6,
+    "source_a_s": 4.5,
+    "source_b_s": 4.5,
+    "animal_candidates": 9,
+    "detected_source_tiles_proxy": 6,
+    "accepted": 0,
+    "held": 9,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 9,
+    "detect_ms": 59.395,
+    "detect_guard_ms": 73.572,
+    "status_counts": {
+      "duplicate identity candidate": 9
+    },
+    "detections": [
+      {
+        "box": [
+          391,
+          398,
+          508,
+          500
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0921,
+        "margin": 0.3452,
+        "status": "duplicate identity candidate",
+        "score": 0.4989,
+        "class": "dog"
+      },
+      {
+        "box": [
+          772,
+          399,
+          892,
+          501
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0846,
+        "margin": 0.3527,
+        "status": "duplicate identity candidate",
+        "score": 0.4959,
+        "class": "dog"
+      },
+      {
+        "box": [
+          12,
+          398,
+          124,
+          500
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0974,
+        "margin": 0.3402,
+        "status": "duplicate identity candidate",
+        "score": 0.4789,
+        "class": "dog"
+      },
+      {
+        "box": [
+          842,
+          215,
+          946,
+          290
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1577,
+        "margin": 0.3604,
+        "status": "duplicate identity candidate",
+        "score": 0.292,
+        "class": "cat"
+      },
+      {
+        "box": [
+          596,
+          401,
+          745,
+          502
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1062,
+        "margin": 0.4069,
+        "status": "duplicate identity candidate",
+        "score": 0.2623,
+        "class": "dog"
+      },
+      {
+        "box": [
+          290,
+          35,
+          368,
+          96
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.2151,
+        "margin": 0.3062,
+        "status": "duplicate identity candidate",
+        "score": 0.2593,
+        "class": "dog"
+      },
+      {
+        "box": [
+          818,
+          429,
+          895,
+          501
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1636,
+        "margin": 0.2818,
+        "status": "duplicate identity candidate",
+        "score": 0.2194,
+        "class": "dog"
+      },
+      {
+        "box": [
+          4,
+          390,
+          280,
+          507
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.2678,
+        "margin": 0.2228,
+        "status": "duplicate identity candidate",
+        "score": 0.2014,
+        "class": "dog"
+      },
+      {
+        "box": [
+          657,
+          398,
+          750,
+          457
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.182,
+        "margin": 0.3427,
+        "status": "duplicate identity candidate",
+        "score": 0.1938,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 15,
+    "frame": 7,
+    "source_a_s": 4.75,
+    "source_b_s": 4.75,
+    "animal_candidates": 4,
+    "detected_source_tiles_proxy": 4,
+    "accepted": 0,
+    "held": 4,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 3,
+    "detect_ms": 57.278,
+    "detect_guard_ms": 70.619,
+    "status_counts": {
+      "duplicate identity candidate": 3,
+      "low detector confidence": 1
+    },
+    "detections": [
+      {
+        "box": [
+          769,
+          395,
+          883,
+          494
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0594,
+        "margin": 0.3737,
+        "status": "duplicate identity candidate",
+        "score": 0.4841,
+        "class": "dog"
+      },
+      {
+        "box": [
+          14,
+          396,
+          117,
+          494
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0669,
+        "margin": 0.3729,
+        "status": "duplicate identity candidate",
+        "score": 0.4281,
+        "class": "dog"
+      },
+      {
+        "box": [
+          394,
+          400,
+          498,
+          495
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0924,
+        "margin": 0.3445,
+        "status": "duplicate identity candidate",
+        "score": 0.3697,
+        "class": "dog"
+      },
+      {
+        "box": [
+          623,
+          391,
+          892,
+          502
+        ],
+        "id": null,
+        "baseline": null,
+        "distance": 0.2699,
+        "margin": 0.015,
+        "status": "low detector confidence",
+        "score": 0.1888,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 15,
+    "frame": 8,
+    "source_a_s": 5.0,
+    "source_b_s": 5.0,
+    "animal_candidates": 10,
+    "detected_source_tiles_proxy": 6,
+    "accepted": 0,
+    "held": 10,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 10,
+    "detect_ms": 68.332,
+    "detect_guard_ms": 83.742,
+    "status_counts": {
+      "duplicate identity candidate": 10
+    },
+    "detections": [
+      {
+        "box": [
+          12,
+          394,
+          118,
+          488
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0578,
+        "margin": 0.3981,
+        "status": "duplicate identity candidate",
+        "score": 0.4731,
+        "class": "dog"
+      },
+      {
+        "box": [
+          396,
+          404,
+          501,
+          491
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0837,
+        "margin": 0.3657,
+        "status": "duplicate identity candidate",
+        "score": 0.4444,
+        "class": "dog"
+      },
+      {
+        "box": [
+          766,
+          397,
+          883,
+          489
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0733,
+        "margin": 0.3803,
+        "status": "duplicate identity candidate",
+        "score": 0.4126,
+        "class": "dog"
+      },
+      {
+        "box": [
+          193,
+          399,
+          379,
+          505
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0695,
+        "margin": 0.4058,
+        "status": "duplicate identity candidate",
+        "score": 0.3681,
+        "class": "dog"
+      },
+      {
+        "box": [
+          574,
+          398,
+          824,
+          507
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1842,
+        "margin": 0.2186,
+        "status": "duplicate identity candidate",
+        "score": 0.3084,
+        "class": "dog"
+      },
+      {
+        "box": [
+          662,
+          399,
+          736,
+          469
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.2321,
+        "margin": 0.3262,
+        "status": "duplicate identity candidate",
+        "score": 0.2576,
+        "class": "cat"
+      },
+      {
+        "box": [
+          576,
+          400,
+          682,
+          506
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1064,
+        "margin": 0.3853,
+        "status": "duplicate identity candidate",
+        "score": 0.2472,
+        "class": "cat"
+      },
+      {
+        "box": [
+          85,
+          217,
+          160,
+          290
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.2235,
+        "margin": 0.3317,
+        "status": "duplicate identity candidate",
+        "score": 0.2289,
+        "class": "cat"
+      },
+      {
+        "box": [
+          0,
+          387,
+          291,
+          505
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.268,
+        "margin": 0.1998,
+        "status": "duplicate identity candidate",
+        "score": 0.2145,
+        "class": "cat"
+      },
+      {
+        "box": [
+          283,
+          398,
+          359,
+          468
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.2136,
+        "margin": 0.3159,
+        "status": "duplicate identity candidate",
+        "score": 0.206,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "tiles": 15,
+    "frame": 9,
+    "source_a_s": 5.25,
+    "source_b_s": 5.25,
+    "animal_candidates": 7,
+    "detected_source_tiles_proxy": 6,
+    "accepted": 0,
+    "held": 7,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 7,
+    "detect_ms": 58.22,
+    "detect_guard_ms": 74.919,
+    "status_counts": {
+      "duplicate identity candidate": 7
+    },
+    "detections": [
+      {
+        "box": [
+          15,
+          399,
+          117,
+          497
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0725,
+        "margin": 0.3777,
+        "status": "duplicate identity candidate",
+        "score": 0.4473,
+        "class": "dog"
+      },
+      {
+        "box": [
+          393,
+          402,
+          501,
+          498
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0796,
+        "margin": 0.3598,
+        "status": "duplicate identity candidate",
+        "score": 0.4148,
+        "class": "dog"
+      },
+      {
+        "box": [
+          191,
+          398,
+          379,
+          506
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1128,
+        "margin": 0.3626,
+        "status": "duplicate identity candidate",
+        "score": 0.3967,
+        "class": "dog"
+      },
+      {
+        "box": [
+          764,
+          399,
+          883,
+          497
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1172,
+        "margin": 0.3427,
+        "status": "duplicate identity candidate",
+        "score": 0.3914,
+        "class": "dog"
+      },
+      {
+        "box": [
+          573,
+          397,
+          756,
+          507
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0962,
+        "margin": 0.3733,
+        "status": "duplicate identity candidate",
+        "score": 0.3742,
+        "class": "dog"
+      },
+      {
+        "box": [
+          200,
+          226,
+          305,
+          315
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0749,
+        "margin": 0.3693,
+        "status": "duplicate identity candidate",
+        "score": 0.3253,
+        "class": "dog"
+      },
+      {
+        "box": [
+          619,
+          390,
+          895,
+          504
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.2318,
+        "margin": 0.0978,
+        "status": "duplicate identity candidate",
+        "score": 0.2134,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 15,
+    "frame": 10,
+    "source_a_s": 5.5,
+    "source_b_s": 5.5,
+    "animal_candidates": 8,
+    "detected_source_tiles_proxy": 5,
+    "accepted": 0,
+    "held": 8,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 8,
+    "detect_ms": 59.816,
+    "detect_guard_ms": 76.826,
+    "status_counts": {
+      "duplicate identity candidate": 8
+    },
+    "detections": [
+      {
+        "box": [
+          797,
+          409,
+          887,
+          499
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1181,
+        "margin": 0.35,
+        "status": "duplicate identity candidate",
+        "score": 0.5146,
+        "class": "dog"
+      },
+      {
+        "box": [
+          24,
+          406,
+          118,
+          497
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1119,
+        "margin": 0.3615,
+        "status": "duplicate identity candidate",
+        "score": 0.4748,
+        "class": "dog"
+      },
+      {
+        "box": [
+          408,
+          399,
+          503,
+          499
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1126,
+        "margin": 0.3718,
+        "status": "duplicate identity candidate",
+        "score": 0.4557,
+        "class": "dog"
+      },
+      {
+        "box": [
+          571,
+          397,
+          747,
+          507
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0935,
+        "margin": 0.3888,
+        "status": "duplicate identity candidate",
+        "score": 0.4507,
+        "class": "dog"
+      },
+      {
+        "box": [
+          192,
+          398,
+          371,
+          507
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0962,
+        "margin": 0.3799,
+        "status": "duplicate identity candidate",
+        "score": 0.4007,
+        "class": "dog"
+      },
+      {
+        "box": [
+          603,
+          393,
+          906,
+          507
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.2283,
+        "margin": 0.1182,
+        "status": "duplicate identity candidate",
+        "score": 0.2781,
+        "class": "dog"
+      },
+      {
+        "box": [
+          382,
+          395,
+          680,
+          504
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.259,
+        "margin": 0.2156,
+        "status": "duplicate identity candidate",
+        "score": 0.2439,
+        "class": "dog"
+      },
+      {
+        "box": [
+          236,
+          396,
+          555,
+          506
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.2017,
+        "margin": 0.1874,
+        "status": "duplicate identity candidate",
+        "score": 0.2221,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 15,
+    "frame": 11,
+    "source_a_s": 5.75,
+    "source_b_s": 5.75,
+    "animal_candidates": 6,
+    "detected_source_tiles_proxy": 5,
+    "accepted": 0,
+    "held": 6,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 6,
+    "detect_ms": 59.816,
+    "detect_guard_ms": 74.364,
+    "status_counts": {
+      "duplicate identity candidate": 6
+    },
+    "detections": [
+      {
+        "box": [
+          28,
+          404,
+          125,
+          497
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1358,
+        "margin": 0.3677,
+        "status": "duplicate identity candidate",
+        "score": 0.4676,
+        "class": "dog"
+      },
+      {
+        "box": [
+          404,
+          409,
+          509,
+          498
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1234,
+        "margin": 0.3607,
+        "status": "duplicate identity candidate",
+        "score": 0.4553,
+        "class": "dog"
+      },
+      {
+        "box": [
+          795,
+          404,
+          892,
+          497
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1315,
+        "margin": 0.3657,
+        "status": "duplicate identity candidate",
+        "score": 0.3705,
+        "class": "dog"
+      },
+      {
+        "box": [
+          196,
+          398,
+          322,
+          505
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1002,
+        "margin": 0.3903,
+        "status": "duplicate identity candidate",
+        "score": 0.3449,
+        "class": "cat"
+      },
+      {
+        "box": [
+          575,
+          397,
+          770,
+          506
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1177,
+        "margin": 0.3501,
+        "status": "duplicate identity candidate",
+        "score": 0.2981,
+        "class": "dog"
+      },
+      {
+        "box": [
+          252,
+          398,
+          536,
+          508
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.198,
+        "margin": 0.1931,
+        "status": "duplicate identity candidate",
+        "score": 0.2193,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 20,
+    "frame": 0,
+    "source_a_s": 3.0,
+    "source_b_s": 3.0,
+    "animal_candidates": 7,
+    "detected_source_tiles_proxy": 6,
+    "accepted": 0,
+    "held": 7,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 7,
+    "detect_ms": 60.652,
+    "detect_guard_ms": 111.045,
+    "status_counts": {
+      "duplicate identity candidate": 7
+    },
+    "detections": [
+      {
+        "box": [
+          789,
+          406,
+          959,
+          528
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0806,
+        "margin": 0.3452,
+        "status": "duplicate identity candidate",
+        "score": 0.4553,
+        "class": "dog"
+      },
+      {
+        "box": [
+          398,
+          411,
+          573,
+          528
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0631,
+        "margin": 0.3545,
+        "status": "duplicate identity candidate",
+        "score": 0.4121,
+        "class": "dog"
+      },
+      {
+        "box": [
+          15,
+          410,
+          192,
+          527
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.065,
+        "margin": 0.3536,
+        "status": "duplicate identity candidate",
+        "score": 0.3845,
+        "class": "dog"
+      },
+      {
+        "box": [
+          633,
+          422,
+          715,
+          526
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0823,
+        "margin": 0.3897,
+        "status": "duplicate identity candidate",
+        "score": 0.355,
+        "class": "dog"
+      },
+      {
+        "box": [
+          250,
+          417,
+          323,
+          526
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0665,
+        "margin": 0.4019,
+        "status": "duplicate identity candidate",
+        "score": 0.3381,
+        "class": "dog"
+      },
+      {
+        "box": [
+          828,
+          285,
+          900,
+          391
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0698,
+        "margin": 0.3998,
+        "status": "duplicate identity candidate",
+        "score": 0.2885,
+        "class": "dog"
+      },
+      {
+        "box": [
+          550,
+          414,
+          774,
+          527
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.2901,
+        "margin": 0.2665,
+        "status": "duplicate identity candidate",
+        "score": 0.2393,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 20,
+    "frame": 1,
+    "source_a_s": 3.25,
+    "source_b_s": 3.25,
+    "animal_candidates": 4,
+    "detected_source_tiles_proxy": 3,
+    "accepted": 0,
+    "held": 4,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 4,
+    "detect_ms": 68.048,
+    "detect_guard_ms": 92.517,
+    "status_counts": {
+      "duplicate identity candidate": 4
+    },
+    "detections": [
+      {
+        "box": [
+          249,
+          421,
+          343,
+          525
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1285,
+        "margin": 0.3541,
+        "status": "duplicate identity candidate",
+        "score": 0.2902,
+        "class": "dog"
+      },
+      {
+        "box": [
+          399,
+          420,
+          573,
+          528
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1935,
+        "margin": 0.2187,
+        "status": "duplicate identity candidate",
+        "score": 0.2804,
+        "class": "dog"
+      },
+      {
+        "box": [
+          25,
+          414,
+          198,
+          528
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1862,
+        "margin": 0.222,
+        "status": "duplicate identity candidate",
+        "score": 0.2444,
+        "class": "dog"
+      },
+      {
+        "box": [
+          260,
+          473,
+          339,
+          529
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.3552,
+        "margin": 0.216,
+        "status": "duplicate identity candidate",
+        "score": 0.2091,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 20,
+    "frame": 2,
+    "source_a_s": 3.5,
+    "source_b_s": 3.5,
+    "animal_candidates": 0,
+    "detected_source_tiles_proxy": 0,
+    "accepted": 0,
+    "held": 0,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 0,
+    "detect_ms": 81.066,
+    "detect_guard_ms": 99.493,
+    "status_counts": {},
+    "detections": []
+  },
+  {
+    "tiles": 20,
+    "frame": 3,
+    "source_a_s": 3.75,
+    "source_b_s": 3.75,
+    "animal_candidates": 0,
+    "detected_source_tiles_proxy": 0,
+    "accepted": 0,
+    "held": 0,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 0,
+    "detect_ms": 74.134,
+    "detect_guard_ms": 96.596,
+    "status_counts": {},
+    "detections": []
+  },
+  {
+    "tiles": 20,
+    "frame": 4,
+    "source_a_s": 4.0,
+    "source_b_s": 4.0,
+    "animal_candidates": 0,
+    "detected_source_tiles_proxy": 0,
+    "accepted": 0,
+    "held": 0,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 0,
+    "detect_ms": 72.368,
+    "detect_guard_ms": 89.875,
+    "status_counts": {},
+    "detections": []
+  },
+  {
+    "tiles": 20,
+    "frame": 5,
+    "source_a_s": 4.25,
+    "source_b_s": 4.25,
+    "animal_candidates": 0,
+    "detected_source_tiles_proxy": 0,
+    "accepted": 0,
+    "held": 0,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 0,
+    "detect_ms": 73.331,
+    "detect_guard_ms": 92.353,
+    "status_counts": {},
+    "detections": []
+  },
+  {
+    "tiles": 20,
+    "frame": 6,
+    "source_a_s": 4.5,
+    "source_b_s": 4.5,
+    "animal_candidates": 4,
+    "detected_source_tiles_proxy": 4,
+    "accepted": 0,
+    "held": 4,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 4,
+    "detect_ms": 70.556,
+    "detect_guard_ms": 89.754,
+    "status_counts": {
+      "duplicate identity candidate": 4
+    },
+    "detections": [
+      {
+        "box": [
+          204,
+          419,
+          312,
+          519
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.092,
+        "margin": 0.3495,
+        "status": "duplicate identity candidate",
+        "score": 0.3856,
+        "class": "dog"
+      },
+      {
+        "box": [
+          777,
+          413,
+          957,
+          527
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1158,
+        "margin": 0.3685,
+        "status": "duplicate identity candidate",
+        "score": 0.3212,
+        "class": "dog"
+      },
+      {
+        "box": [
+          584,
+          419,
+          704,
+          522
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0965,
+        "margin": 0.3486,
+        "status": "duplicate identity candidate",
+        "score": 0.3121,
+        "class": "dog"
+      },
+      {
+        "box": [
+          13,
+          414,
+          188,
+          526
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1163,
+        "margin": 0.3751,
+        "status": "duplicate identity candidate",
+        "score": 0.2417,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 20,
+    "frame": 7,
+    "source_a_s": 4.75,
+    "source_b_s": 4.75,
+    "animal_candidates": 4,
+    "detected_source_tiles_proxy": 4,
+    "accepted": 0,
+    "held": 4,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 4,
+    "detect_ms": 67.265,
+    "detect_guard_ms": 81.489,
+    "status_counts": {
+      "duplicate identity candidate": 4
+    },
+    "detections": [
+      {
+        "box": [
+          587,
+          419,
+          687,
+          515
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0779,
+        "margin": 0.3533,
+        "status": "duplicate identity candidate",
+        "score": 0.4186,
+        "class": "dog"
+      },
+      {
+        "box": [
+          208,
+          424,
+          305,
+          513
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1009,
+        "margin": 0.3384,
+        "status": "duplicate identity candidate",
+        "score": 0.3859,
+        "class": "dog"
+      },
+      {
+        "box": [
+          767,
+          421,
+          954,
+          529
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.082,
+        "margin": 0.4059,
+        "status": "duplicate identity candidate",
+        "score": 0.3095,
+        "class": "dog"
+      },
+      {
+        "box": [
+          2,
+          420,
+          172,
+          526
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0968,
+        "margin": 0.3976,
+        "status": "duplicate identity candidate",
+        "score": 0.2888,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 20,
+    "frame": 8,
+    "source_a_s": 5.0,
+    "source_b_s": 5.0,
+    "animal_candidates": 7,
+    "detected_source_tiles_proxy": 5,
+    "accepted": 0,
+    "held": 7,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 7,
+    "detect_ms": 61.163,
+    "detect_guard_ms": 81.65,
+    "status_counts": {
+      "duplicate identity candidate": 7
+    },
+    "detections": [
+      {
+        "box": [
+          202,
+          423,
+          309,
+          514
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0621,
+        "margin": 0.3815,
+        "status": "duplicate identity candidate",
+        "score": 0.4024,
+        "class": "dog"
+      },
+      {
+        "box": [
+          2,
+          414,
+          174,
+          527
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0655,
+        "margin": 0.4163,
+        "status": "duplicate identity candidate",
+        "score": 0.3963,
+        "class": "dog"
+      },
+      {
+        "box": [
+          15,
+          287,
+          116,
+          382
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0705,
+        "margin": 0.3733,
+        "status": "duplicate identity candidate",
+        "score": 0.365,
+        "class": "dog"
+      },
+      {
+        "box": [
+          588,
+          421,
+          689,
+          514
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.061,
+        "margin": 0.3798,
+        "status": "duplicate identity candidate",
+        "score": 0.3606,
+        "class": "dog"
+      },
+      {
+        "box": [
+          387,
+          412,
+          566,
+          528
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.0787,
+        "margin": 0.4007,
+        "status": "duplicate identity candidate",
+        "score": 0.3028,
+        "class": "dog"
+      },
+      {
+        "box": [
+          186,
+          415,
+          391,
+          523
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.223,
+        "margin": 0.3115,
+        "status": "duplicate identity candidate",
+        "score": 0.2175,
+        "class": "dog"
+      },
+      {
+        "box": [
+          75,
+          421,
+          163,
+          492
+        ],
+        "id": "2",
+        "baseline": null,
+        "distance": 0.1723,
+        "margin": 0.356,
+        "status": "duplicate identity candidate",
+        "score": 0.2003,
+        "class": "cat"
+      }
+    ]
+  },
+  {
+    "tiles": 20,
+    "frame": 9,
+    "source_a_s": 5.25,
+    "source_b_s": 5.25,
+    "animal_candidates": 1,
+    "detected_source_tiles_proxy": 1,
+    "accepted": 0,
+    "held": 1,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 0,
+    "detect_ms": 66.213,
+    "detect_guard_ms": 87.225,
+    "status_counts": {
+      "species mismatch or unknown": 1
+    },
+    "detections": [
+      {
+        "box": [
+          195,
+          425,
+          305,
+          513
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.0648,
+        "margin": 0.3803,
+        "status": "species mismatch or unknown",
+        "score": 0.3317,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 20,
+    "frame": 10,
+    "source_a_s": 5.5,
+    "source_b_s": 5.5,
+    "animal_candidates": 2,
+    "detected_source_tiles_proxy": 2,
+    "accepted": 0,
+    "held": 2,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 2,
+    "detect_ms": 70.338,
+    "detect_guard_ms": 91.948,
+    "status_counts": {
+      "duplicate identity candidate": 2
+    },
+    "detections": [
+      {
+        "box": [
+          582,
+          421,
+          696,
+          514
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1411,
+        "margin": 0.3565,
+        "status": "duplicate identity candidate",
+        "score": 0.4129,
+        "class": "dog"
+      },
+      {
+        "box": [
+          219,
+          422,
+          309,
+          512
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1221,
+        "margin": 0.372,
+        "status": "duplicate identity candidate",
+        "score": 0.3679,
+        "class": "dog"
+      }
+    ]
+  },
+  {
+    "tiles": 20,
+    "frame": 11,
+    "source_a_s": 5.75,
+    "source_b_s": 5.75,
+    "animal_candidates": 2,
+    "detected_source_tiles_proxy": 2,
+    "accepted": 0,
+    "held": 2,
+    "accepted_source_id_correct": 0,
+    "accepted_source_id_wrong": 0,
+    "accepted_with_duplicated_id_in_scene": 0,
+    "duplicate_holds": 2,
+    "detect_ms": 69.755,
+    "detect_guard_ms": 100.323,
+    "status_counts": {
+      "duplicate identity candidate": 2
+    },
+    "detections": [
+      {
+        "box": [
+          214,
+          425,
+          319,
+          518
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1407,
+        "margin": 0.3594,
+        "status": "duplicate identity candidate",
+        "score": 0.4372,
+        "class": "dog"
+      },
+      {
+        "box": [
+          593,
+          430,
+          703,
+          518
+        ],
+        "id": "1",
+        "baseline": null,
+        "distance": 0.1292,
+        "margin": 0.3632,
+        "status": "duplicate identity candidate",
+        "score": 0.3587,
+        "class": "dog"
+      }
+    ]
+  }
+]

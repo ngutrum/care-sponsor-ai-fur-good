@@ -1,0 +1,525 @@
+{
+  "model": "nano",
+  "policy": "guarded",
+  "frames": 48,
+  "seconds": 3.956,
+  "fps_processed": 12.13,
+  "accepted": {
+    "1": 0,
+    "2": 0
+  },
+  "highlights": {},
+  "events": [
+    {
+      "time": 0.0,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 0.251,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 0.501,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 0.752,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 1.002,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 1.253,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 1.504,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 1.754,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 2.005,
+      "detections": [
+        {
+          "box": [
+            136,
+            1,
+            249,
+            49
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.3353,
+          "margin": 0.1629,
+          "status": "strict open-set hold",
+          "score": 0.2939,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 2.255,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 2.506,
+      "detections": [
+        {
+          "box": [
+            125,
+            11,
+            236,
+            127
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.3136,
+          "margin": 0.1577,
+          "status": "duplicate identity candidate",
+          "score": 0.2197,
+          "class": "cat"
+        },
+        {
+          "box": [
+            10,
+            0,
+            254,
+            205
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.3241,
+          "margin": 0.2245,
+          "status": "duplicate identity candidate",
+          "score": 0.1908,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 2.757,
+      "detections": [],
+      "persons": 2,
+      "tags": []
+    },
+    {
+      "time": 3.007,
+      "detections": [
+        {
+          "box": [
+            49,
+            34,
+            248,
+            235
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.2997,
+          "margin": 0.1881,
+          "status": "strict open-set hold",
+          "score": 0.3184,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 3.258,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 3.508,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 3.759,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 4.01,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 4.26,
+      "detections": [
+        {
+          "box": [
+            23,
+            83,
+            269,
+            356
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.2821,
+          "margin": 0.2201,
+          "status": "low detector confidence",
+          "score": 0.2128,
+          "class": "dog"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 4.511,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 4.761,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 5.012,
+      "detections": [
+        {
+          "box": [
+            48,
+            92,
+            265,
+            310
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.3752,
+          "margin": 0.145,
+          "status": "low detector confidence",
+          "score": 0.2286,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 5.263,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 5.513,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 5.764,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 6.014,
+      "detections": [
+        {
+          "box": [
+            67,
+            139,
+            212,
+            237
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.4593,
+          "margin": 0.1221,
+          "status": "species mismatch or unknown",
+          "score": 0.2708,
+          "class": "dog"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 6.265,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 6.516,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 6.766,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 7.017,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 7.267,
+      "detections": [],
+      "persons": 2,
+      "tags": []
+    },
+    {
+      "time": 7.518,
+      "detections": [],
+      "persons": 4,
+      "tags": []
+    },
+    {
+      "time": 7.769,
+      "detections": [
+        {
+          "box": [
+            49,
+            148,
+            156,
+            234
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.3744,
+          "margin": 0.1466,
+          "status": "low detector confidence",
+          "score": 0.2256,
+          "class": "cat"
+        }
+      ],
+      "persons": 5,
+      "tags": []
+    },
+    {
+      "time": 8.019,
+      "detections": [],
+      "persons": 2,
+      "tags": []
+    },
+    {
+      "time": 8.27,
+      "detections": [],
+      "persons": 2,
+      "tags": []
+    },
+    {
+      "time": 8.52,
+      "detections": [
+        {
+          "box": [
+            74,
+            79,
+            261,
+            247
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.1774,
+          "margin": 0.2916,
+          "status": "low detector confidence",
+          "score": 0.2609,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 8.771,
+      "detections": [
+        {
+          "box": [
+            10,
+            55,
+            243,
+            258
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.2281,
+          "margin": 0.2414,
+          "status": "strict open-set hold",
+          "score": 0.3649,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 9.022,
+      "detections": [
+        {
+          "box": [
+            4,
+            81,
+            249,
+            294
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.2556,
+          "margin": 0.2189,
+          "status": "strict open-set hold",
+          "score": 0.4039,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 9.272,
+      "detections": [
+        {
+          "box": [
+            15,
+            76,
+            234,
+            282
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.2543,
+          "margin": 0.2212,
+          "status": "strict open-set hold",
+          "score": 0.3776,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 9.523,
+      "detections": [
+        {
+          "box": [
+            18,
+            81,
+            247,
+            273
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.2768,
+          "margin": 0.1843,
+          "status": "low detector confidence",
+          "score": 0.2108,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 9.773,
+      "detections": [],
+      "persons": 2,
+      "tags": []
+    },
+    {
+      "time": 10.024,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 10.275,
+      "detections": [],
+      "persons": 3,
+      "tags": []
+    },
+    {
+      "time": 10.525,
+      "detections": [
+        {
+          "box": [
+            70,
+            151,
+            180,
+            263
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.4648,
+          "margin": 0.0978,
+          "status": "low detector confidence",
+          "score": 0.1923,
+          "class": "dog"
+        }
+      ],
+      "persons": 5,
+      "tags": []
+    },
+    {
+      "time": 10.776,
+      "detections": [],
+      "persons": 3,
+      "tags": []
+    },
+    {
+      "time": 11.026,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 11.277,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 11.528,
+      "detections": [],
+      "persons": 3,
+      "tags": []
+    },
+    {
+      "time": 11.778,
+      "detections": [],
+      "persons": 4,
+      "tags": []
+    }
+  ]
+}

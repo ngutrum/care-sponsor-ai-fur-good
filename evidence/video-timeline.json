@@ -1,0 +1,72 @@
+[
+  {
+    "duration": 12,
+    "headline": "A little care. A closer connection.",
+    "caption": "Turn a monthly sponsorship into a personal, staff-approved pet moment.",
+    "screenshot": "01-home.png",
+    "footer": "A real AI prototype. Fictional pets, payments and care records."
+  },
+  {
+    "duration": 15,
+    "headline": "Two features. One monthly gift.",
+    "caption": "Choose a pet. Share its approved moments. Support a daily Treat & Play routine.",
+    "screenshot": "02-pending.png",
+    "footer": "RM20/month is an example; the shelter decides the price."
+  },
+  {
+    "duration": 17,
+    "headline": "One camera, local AI.",
+    "caption": "NanoDet detects animals. Appearance, species and continuity checks refuse uncertain matches.",
+    "screenshot": "07-fresh.png",
+    "footer": "Fresh uploads run locally and never attach to sponsor profiles."
+  },
+  {
+    "duration": 17,
+    "headline": "When uncertain, HOLD.",
+    "caption": "A candidate is NOT a sponsor replay. Staff must confirm identity and that no other pet or person is visible.",
+    "screenshot": "03-review-hold.png",
+    "footer": "A simulated reviewer can also revoke an approved replay."
+  },
+  {
+    "duration": 13,
+    "headline": "A personal moment.",
+    "caption": "Sponsor A and B may share the same pet. Only approved, subscribed demo profiles receive the replay.",
+    "screenshot": "05-approved.png",
+    "footer": "Actual processed motion highlight from the public fixture; no sound."
+  },
+  {
+    "duration": 15,
+    "headline": "The care routine is simple.",
+    "caption": "Two fixed care windows: noon and 5:30 pm Malaysia time. Staff record enrichment or mark it unsuitable.",
+    "screenshot": "04-care.png",
+    "footer": "Every animal receives appropriate basic care, sponsored or not."
+  },
+  {
+    "duration": 13,
+    "headline": "Celebrate an adoption.",
+    "caption": "End the old mock subscription. Reuse the marker for a new waiting pet. Choose again or stop.",
+    "screenshot": "06-adoption.png",
+    "footer": "No silent transfer of subscriptions or clips."
+  },
+  {
+    "duration": 24,
+    "headline": "Measured results, honest trade-off.",
+    "caption": "",
+    "screenshot": null,
+    "footer": "Sampled / correlated observations; no independent identity or privacy guarantee."
+  },
+  {
+    "duration": 19,
+    "headline": "Economics must work at low scale.",
+    "caption": "",
+    "screenshot": null,
+    "footer": "Scenario assumptions, not real deployment, donor conversion or measured electricity."
+  },
+  {
+    "duration": 15,
+    "headline": "Help a shelter care consistently.",
+    "caption": "Start with one controlled pilot after the competition. Verify identity, review time and actual cost before scaling.",
+    "screenshot": "09-mobile.png",
+    "footer": "Two source streams only. No pilot, signed sponsor, real payment or $1 cost guarantee."
+  }
+]

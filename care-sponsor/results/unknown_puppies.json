@@ -1,0 +1,651 @@
+{
+  "model": "nano",
+  "policy": "guarded",
+  "frames": 48,
+  "seconds": 3.053,
+  "fps_processed": 15.72,
+  "accepted": {
+    "1": 0,
+    "2": 0
+  },
+  "highlights": {},
+  "events": [
+    {
+      "time": 0.0,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 0.25,
+      "detections": [
+        {
+          "box": [
+            258,
+            169,
+            392,
+            258
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.6035,
+          "margin": 0.0956,
+          "status": "low detector confidence",
+          "score": 0.2689,
+          "class": "cat"
+        }
+      ],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 0.5,
+      "detections": [
+        {
+          "box": [
+            180,
+            198,
+            396,
+            390
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.6309,
+          "margin": 0.1257,
+          "status": "appearance uncertain",
+          "score": 0.4792,
+          "class": "dog"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 0.75,
+      "detections": [
+        {
+          "box": [
+            190,
+            186,
+            400,
+            388
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.6373,
+          "margin": 0.1294,
+          "status": "appearance uncertain",
+          "score": 0.519,
+          "class": "dog"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 1.0,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 1.25,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 1.5,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 1.75,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 2.0,
+      "detections": [
+        {
+          "box": [
+            202,
+            183,
+            393,
+            392
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.6505,
+          "margin": 0.1161,
+          "status": "another detected subject intersects crop",
+          "score": 0.4501,
+          "class": "dog"
+        }
+      ],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 2.25,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 2.5,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 2.75,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 3.0,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 3.25,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 3.5,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 3.75,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 4.0,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 4.25,
+      "detections": [
+        {
+          "box": [
+            199,
+            149,
+            406,
+            392
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.6429,
+          "margin": 0.126,
+          "status": "appearance uncertain",
+          "score": 0.2891,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 4.5,
+      "detections": [
+        {
+          "box": [
+            201,
+            96,
+            430,
+            394
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.5958,
+          "margin": 0.1342,
+          "status": "low detector confidence",
+          "score": 0.2093,
+          "class": "dog"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 4.75,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 5.0,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 5.25,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 5.5,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 5.75,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 6.0,
+      "detections": [
+        {
+          "box": [
+            301,
+            91,
+            418,
+            244
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.5995,
+          "margin": 0.1159,
+          "status": "appearance uncertain",
+          "score": 0.2809,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 6.25,
+      "detections": [
+        {
+          "box": [
+            202,
+            204,
+            331,
+            361
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.6539,
+          "margin": 0.1502,
+          "status": "another detected subject intersects crop",
+          "score": 0.4137,
+          "class": "cat"
+        },
+        {
+          "box": [
+            305,
+            92,
+            412,
+            243
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.6045,
+          "margin": 0.1171,
+          "status": "low detector confidence",
+          "score": 0.2384,
+          "class": "cat"
+        }
+      ],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 6.5,
+      "detections": [
+        {
+          "box": [
+            198,
+            208,
+            319,
+            360
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.6804,
+          "margin": 0.1314,
+          "status": "another detected subject intersects crop",
+          "score": 0.2917,
+          "class": "cat"
+        }
+      ],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 6.75,
+      "detections": [
+        {
+          "box": [
+            193,
+            204,
+            323,
+            376
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.6653,
+          "margin": 0.1357,
+          "status": "another detected subject intersects crop",
+          "score": 0.2705,
+          "class": "dog"
+        },
+        {
+          "box": [
+            294,
+            169,
+            366,
+            246
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.6371,
+          "margin": 0.1555,
+          "status": "low detector confidence",
+          "score": 0.2302,
+          "class": "dog"
+        }
+      ],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 7.0,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 7.25,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 7.5,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 7.75,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 8.0,
+      "detections": [
+        {
+          "box": [
+            188,
+            213,
+            338,
+            380
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.693,
+          "margin": 0.1134,
+          "status": "another detected subject intersects crop",
+          "score": 0.3732,
+          "class": "dog"
+        },
+        {
+          "box": [
+            190,
+            137,
+            438,
+            395
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.5476,
+          "margin": 0.1618,
+          "status": "low detector confidence",
+          "score": 0.2051,
+          "class": "dog"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 8.25,
+      "detections": [
+        {
+          "box": [
+            275,
+            135,
+            411,
+            266
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.5928,
+          "margin": 0.1078,
+          "status": "low detector confidence",
+          "score": 0.1932,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 8.5,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 8.75,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 9.0,
+      "detections": [
+        {
+          "box": [
+            182,
+            125,
+            395,
+            395
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.5565,
+          "margin": 0.1632,
+          "status": "appearance uncertain",
+          "score": 0.3248,
+          "class": "dog"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 9.25,
+      "detections": [
+        {
+          "box": [
+            189,
+            178,
+            396,
+            393
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.6713,
+          "margin": 0.1449,
+          "status": "another detected subject intersects crop",
+          "score": 0.384,
+          "class": "dog"
+        }
+      ],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 9.5,
+      "detections": [
+        {
+          "box": [
+            189,
+            179,
+            408,
+            391
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.6553,
+          "margin": 0.1396,
+          "status": "appearance uncertain",
+          "score": 0.5259,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 9.75,
+      "detections": [
+        {
+          "box": [
+            219,
+            189,
+            421,
+            393
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.6747,
+          "margin": 0.1552,
+          "status": "appearance uncertain",
+          "score": 0.5526,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 10.0,
+      "detections": [
+        {
+          "box": [
+            224,
+            182,
+            446,
+            394
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.5861,
+          "margin": 0.1643,
+          "status": "appearance uncertain",
+          "score": 0.4057,
+          "class": "dog"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 10.25,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 10.5,
+      "detections": [
+        {
+          "box": [
+            241,
+            152,
+            442,
+            395
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.6305,
+          "margin": 0.1399,
+          "status": "appearance uncertain",
+          "score": 0.3624,
+          "class": "dog"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 10.75,
+      "detections": [
+        {
+          "box": [
+            224,
+            180,
+            436,
+            395
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.6674,
+          "margin": 0.1423,
+          "status": "another detected subject intersects crop",
+          "score": 0.4072,
+          "class": "dog"
+        }
+      ],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 11.0,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    },
+    {
+      "time": 11.25,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 11.5,
+      "detections": [],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 11.75,
+      "detections": [],
+      "persons": 1,
+      "tags": []
+    }
+  ]
+}

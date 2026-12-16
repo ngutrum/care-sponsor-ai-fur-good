@@ -1,0 +1,1953 @@
+{
+  "model": "nano",
+  "policy": "guarded",
+  "frames": 52,
+  "seconds": 4.24,
+  "fps_processed": 12.26,
+  "accepted": {
+    "1": 0,
+    "2": 0
+  },
+  "highlights": {},
+  "events": [
+    {
+      "time": 0.0,
+      "detections": [
+        {
+          "box": [
+            83,
+            13,
+            537,
+            348
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.4031,
+          "margin": 0.0575,
+          "status": "another detected subject intersects crop",
+          "score": 0.6995,
+          "class": "cat"
+        },
+        {
+          "box": [
+            455,
+            3,
+            640,
+            325
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.3605,
+          "margin": 0.1155,
+          "status": "another detected subject intersects crop",
+          "score": 0.4247,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 0.234,
+      "detections": [
+        {
+          "box": [
+            92,
+            9,
+            520,
+            345
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3995,
+          "margin": 0.0658,
+          "status": "another detected subject intersects crop",
+          "score": 0.7365,
+          "class": "cat"
+        },
+        {
+          "box": [
+            442,
+            3,
+            640,
+            329
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.3632,
+          "margin": 0.1141,
+          "status": "another detected subject intersects crop",
+          "score": 0.5138,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 0.467,
+      "detections": [
+        {
+          "box": [
+            96,
+            11,
+            493,
+            337
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.4055,
+          "margin": 0.0637,
+          "status": "another detected subject intersects crop",
+          "score": 0.6832,
+          "class": "cat"
+        },
+        {
+          "box": [
+            285,
+            16,
+            551,
+            345
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.4178,
+          "margin": 0.0552,
+          "status": "another detected subject intersects crop",
+          "score": 0.607,
+          "class": "cat"
+        },
+        {
+          "box": [
+            416,
+            4,
+            640,
+            339
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.3662,
+          "margin": 0.1151,
+          "status": "another detected subject intersects crop",
+          "score": 0.4342,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 0.701,
+      "detections": [
+        {
+          "box": [
+            290,
+            15,
+            580,
+            348
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.404,
+          "margin": 0.0684,
+          "status": "another detected subject intersects crop",
+          "score": 0.7121,
+          "class": "cat"
+        },
+        {
+          "box": [
+            93,
+            15,
+            438,
+            333
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.4071,
+          "margin": 0.0747,
+          "status": "another detected subject intersects crop",
+          "score": 0.6249,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 0.934,
+      "detections": [
+        {
+          "box": [
+            92,
+            12,
+            465,
+            334
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.4052,
+          "margin": 0.0723,
+          "status": "another detected subject intersects crop",
+          "score": 0.6424,
+          "class": "cat"
+        },
+        {
+          "box": [
+            279,
+            10,
+            576,
+            349
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.4023,
+          "margin": 0.0665,
+          "status": "another detected subject intersects crop",
+          "score": 0.6181,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 1.168,
+      "detections": [
+        {
+          "box": [
+            89,
+            0,
+            529,
+            348
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.4075,
+          "margin": 0.0577,
+          "status": "another detected subject intersects crop",
+          "score": 0.7413,
+          "class": "cat"
+        },
+        {
+          "box": [
+            358,
+            0,
+            640,
+            332
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.3605,
+          "margin": 0.0902,
+          "status": "another detected subject intersects crop",
+          "score": 0.4081,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 1.401,
+      "detections": [
+        {
+          "box": [
+            91,
+            3,
+            537,
+            349
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.4089,
+          "margin": 0.0521,
+          "status": "another detected subject intersects crop",
+          "score": 0.7422,
+          "class": "cat"
+        },
+        {
+          "box": [
+            428,
+            0,
+            640,
+            322
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.3566,
+          "margin": 0.1112,
+          "status": "another detected subject intersects crop",
+          "score": 0.3392,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 1.635,
+      "detections": [
+        {
+          "box": [
+            85,
+            0,
+            540,
+            349
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.4062,
+          "margin": 0.0413,
+          "status": "another detected subject intersects crop",
+          "score": 0.7153,
+          "class": "cat"
+        },
+        {
+          "box": [
+            450,
+            2,
+            640,
+            324
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.3595,
+          "margin": 0.1148,
+          "status": "another detected subject intersects crop",
+          "score": 0.3709,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 1.869,
+      "detections": [
+        {
+          "box": [
+            80,
+            0,
+            550,
+            349
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3988,
+          "margin": 0.0391,
+          "status": "another detected subject intersects crop",
+          "score": 0.6949,
+          "class": "cat"
+        },
+        {
+          "box": [
+            391,
+            4,
+            640,
+            331
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.3616,
+          "margin": 0.0815,
+          "status": "another detected subject intersects crop",
+          "score": 0.3314,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 2.102,
+      "detections": [
+        {
+          "box": [
+            80,
+            0,
+            550,
+            345
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3957,
+          "margin": 0.0522,
+          "status": "another detected subject intersects crop",
+          "score": 0.7032,
+          "class": "cat"
+        },
+        {
+          "box": [
+            432,
+            4,
+            640,
+            330
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.3588,
+          "margin": 0.1057,
+          "status": "another detected subject intersects crop",
+          "score": 0.4058,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 2.336,
+      "detections": [
+        {
+          "box": [
+            87,
+            2,
+            559,
+            349
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3943,
+          "margin": 0.0434,
+          "status": "another detected subject intersects crop",
+          "score": 0.699,
+          "class": "cat"
+        },
+        {
+          "box": [
+            441,
+            2,
+            640,
+            336
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.354,
+          "margin": 0.0995,
+          "status": "another detected subject intersects crop",
+          "score": 0.275,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 2.569,
+      "detections": [
+        {
+          "box": [
+            86,
+            2,
+            547,
+            348
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3954,
+          "margin": 0.045,
+          "status": "another detected subject intersects crop",
+          "score": 0.6572,
+          "class": "cat"
+        },
+        {
+          "box": [
+            388,
+            3,
+            640,
+            340
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3653,
+          "margin": 0.0667,
+          "status": "another detected subject intersects crop",
+          "score": 0.4252,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 2.803,
+      "detections": [
+        {
+          "box": [
+            83,
+            2,
+            556,
+            345
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3918,
+          "margin": 0.0477,
+          "status": "another detected subject intersects crop",
+          "score": 0.6711,
+          "class": "cat"
+        },
+        {
+          "box": [
+            434,
+            3,
+            640,
+            336
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.3505,
+          "margin": 0.0807,
+          "status": "another detected subject intersects crop",
+          "score": 0.3562,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 3.036,
+      "detections": [
+        {
+          "box": [
+            83,
+            3,
+            560,
+            345
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3823,
+          "margin": 0.0578,
+          "status": "another detected subject intersects crop",
+          "score": 0.6565,
+          "class": "cat"
+        },
+        {
+          "box": [
+            439,
+            3,
+            640,
+            337
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.3475,
+          "margin": 0.0887,
+          "status": "another detected subject intersects crop",
+          "score": 0.3353,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 3.27,
+      "detections": [
+        {
+          "box": [
+            83,
+            5,
+            562,
+            345
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3824,
+          "margin": 0.0616,
+          "status": "another detected subject intersects crop",
+          "score": 0.6681,
+          "class": "cat"
+        },
+        {
+          "box": [
+            350,
+            3,
+            640,
+            349
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3769,
+          "margin": 0.0559,
+          "status": "another detected subject intersects crop",
+          "score": 0.3606,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 3.504,
+      "detections": [
+        {
+          "box": [
+            84,
+            6,
+            560,
+            345
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3825,
+          "margin": 0.0578,
+          "status": "another detected subject intersects crop",
+          "score": 0.6523,
+          "class": "cat"
+        },
+        {
+          "box": [
+            405,
+            4,
+            640,
+            338
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3617,
+          "margin": 0.0679,
+          "status": "another detected subject intersects crop",
+          "score": 0.3759,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 3.737,
+      "detections": [
+        {
+          "box": [
+            85,
+            7,
+            561,
+            344
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3785,
+          "margin": 0.0626,
+          "status": "another detected subject intersects crop",
+          "score": 0.6666,
+          "class": "cat"
+        },
+        {
+          "box": [
+            419,
+            4,
+            640,
+            337
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.357,
+          "margin": 0.0781,
+          "status": "another detected subject intersects crop",
+          "score": 0.4077,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 3.971,
+      "detections": [
+        {
+          "box": [
+            86,
+            8,
+            564,
+            345
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3817,
+          "margin": 0.0612,
+          "status": "another detected subject intersects crop",
+          "score": 0.6743,
+          "class": "cat"
+        },
+        {
+          "box": [
+            427,
+            4,
+            640,
+            333
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.3491,
+          "margin": 0.0887,
+          "status": "another detected subject intersects crop",
+          "score": 0.3107,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 4.204,
+      "detections": [
+        {
+          "box": [
+            82,
+            8,
+            562,
+            345
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3782,
+          "margin": 0.0596,
+          "status": "another detected subject intersects crop",
+          "score": 0.6744,
+          "class": "cat"
+        },
+        {
+          "box": [
+            370,
+            5,
+            640,
+            348
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3731,
+          "margin": 0.0586,
+          "status": "another detected subject intersects crop",
+          "score": 0.3269,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 4.438,
+      "detections": [
+        {
+          "box": [
+            84,
+            10,
+            563,
+            344
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3805,
+          "margin": 0.062,
+          "status": "another detected subject intersects crop",
+          "score": 0.6807,
+          "class": "cat"
+        },
+        {
+          "box": [
+            441,
+            4,
+            640,
+            330
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.348,
+          "margin": 0.0957,
+          "status": "another detected subject intersects crop",
+          "score": 0.2847,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 4.671,
+      "detections": [
+        {
+          "box": [
+            84,
+            12,
+            562,
+            344
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3829,
+          "margin": 0.0595,
+          "status": "another detected subject intersects crop",
+          "score": 0.6684,
+          "class": "cat"
+        },
+        {
+          "box": [
+            377,
+            5,
+            640,
+            346
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3696,
+          "margin": 0.0622,
+          "status": "low detector confidence",
+          "score": 0.2588,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 4.905,
+      "detections": [
+        {
+          "box": [
+            85,
+            13,
+            565,
+            344
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3807,
+          "margin": 0.0569,
+          "status": "another detected subject intersects crop",
+          "score": 0.6466,
+          "class": "cat"
+        },
+        {
+          "box": [
+            386,
+            5,
+            640,
+            342
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3624,
+          "margin": 0.0628,
+          "status": "low detector confidence",
+          "score": 0.235,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 5.138,
+      "detections": [
+        {
+          "box": [
+            80,
+            13,
+            560,
+            344
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3814,
+          "margin": 0.0606,
+          "status": "another detected subject intersects crop",
+          "score": 0.6518,
+          "class": "cat"
+        },
+        {
+          "box": [
+            383,
+            5,
+            640,
+            343
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3707,
+          "margin": 0.0595,
+          "status": "low detector confidence",
+          "score": 0.248,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 5.372,
+      "detections": [
+        {
+          "box": [
+            75,
+            13,
+            557,
+            345
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3876,
+          "margin": 0.0528,
+          "status": "another detected subject intersects crop",
+          "score": 0.6507,
+          "class": "cat"
+        },
+        {
+          "box": [
+            377,
+            6,
+            640,
+            339
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3635,
+          "margin": 0.0647,
+          "status": "another detected subject intersects crop",
+          "score": 0.3023,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 5.606,
+      "detections": [
+        {
+          "box": [
+            60,
+            13,
+            551,
+            345
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3891,
+          "margin": 0.0497,
+          "status": "another detected subject intersects crop",
+          "score": 0.6313,
+          "class": "cat"
+        },
+        {
+          "box": [
+            401,
+            4,
+            640,
+            333
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.3556,
+          "margin": 0.0786,
+          "status": "another detected subject intersects crop",
+          "score": 0.2701,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 5.839,
+      "detections": [
+        {
+          "box": [
+            71,
+            13,
+            555,
+            345
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3817,
+          "margin": 0.0567,
+          "status": "another detected subject intersects crop",
+          "score": 0.6581,
+          "class": "cat"
+        },
+        {
+          "box": [
+            425,
+            4,
+            640,
+            332
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.3508,
+          "margin": 0.0882,
+          "status": "another detected subject intersects crop",
+          "score": 0.3041,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 6.073,
+      "detections": [
+        {
+          "box": [
+            73,
+            12,
+            557,
+            345
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3822,
+          "margin": 0.0567,
+          "status": "another detected subject intersects crop",
+          "score": 0.65,
+          "class": "cat"
+        },
+        {
+          "box": [
+            415,
+            4,
+            640,
+            330
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.3552,
+          "margin": 0.0882,
+          "status": "another detected subject intersects crop",
+          "score": 0.3216,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 6.306,
+      "detections": [
+        {
+          "box": [
+            74,
+            11,
+            555,
+            345
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3845,
+          "margin": 0.0574,
+          "status": "another detected subject intersects crop",
+          "score": 0.6471,
+          "class": "cat"
+        },
+        {
+          "box": [
+            436,
+            5,
+            640,
+            328
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.3511,
+          "margin": 0.0933,
+          "status": "another detected subject intersects crop",
+          "score": 0.3512,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 6.54,
+      "detections": [
+        {
+          "box": [
+            76,
+            10,
+            558,
+            344
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3817,
+          "margin": 0.0594,
+          "status": "another detected subject intersects crop",
+          "score": 0.6378,
+          "class": "cat"
+        },
+        {
+          "box": [
+            393,
+            6,
+            640,
+            337
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.3647,
+          "margin": 0.0737,
+          "status": "another detected subject intersects crop",
+          "score": 0.3591,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 6.773,
+      "detections": [
+        {
+          "box": [
+            79,
+            10,
+            560,
+            344
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3805,
+          "margin": 0.0627,
+          "status": "another detected subject intersects crop",
+          "score": 0.6289,
+          "class": "cat"
+        },
+        {
+          "box": [
+            377,
+            6,
+            640,
+            340
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3685,
+          "margin": 0.0667,
+          "status": "another detected subject intersects crop",
+          "score": 0.3562,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 7.007,
+      "detections": [
+        {
+          "box": [
+            79,
+            12,
+            559,
+            350
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3842,
+          "margin": 0.0515,
+          "status": "another detected subject intersects crop",
+          "score": 0.6337,
+          "class": "cat"
+        },
+        {
+          "box": [
+            408,
+            5,
+            640,
+            337
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3604,
+          "margin": 0.0685,
+          "status": "another detected subject intersects crop",
+          "score": 0.4045,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 7.241,
+      "detections": [
+        {
+          "box": [
+            79,
+            9,
+            561,
+            345
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.38,
+          "margin": 0.0573,
+          "status": "another detected subject intersects crop",
+          "score": 0.636,
+          "class": "cat"
+        },
+        {
+          "box": [
+            358,
+            6,
+            640,
+            346
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.377,
+          "margin": 0.0575,
+          "status": "another detected subject intersects crop",
+          "score": 0.3895,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 7.474,
+      "detections": [
+        {
+          "box": [
+            79,
+            6,
+            560,
+            344
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3807,
+          "margin": 0.0571,
+          "status": "another detected subject intersects crop",
+          "score": 0.6609,
+          "class": "cat"
+        },
+        {
+          "box": [
+            402,
+            4,
+            640,
+            345
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3647,
+          "margin": 0.0651,
+          "status": "another detected subject intersects crop",
+          "score": 0.3317,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 7.708,
+      "detections": [
+        {
+          "box": [
+            78,
+            6,
+            562,
+            344
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3807,
+          "margin": 0.0558,
+          "status": "another detected subject intersects crop",
+          "score": 0.6601,
+          "class": "cat"
+        },
+        {
+          "box": [
+            369,
+            5,
+            640,
+            346
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3726,
+          "margin": 0.0638,
+          "status": "another detected subject intersects crop",
+          "score": 0.3065,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 7.941,
+      "detections": [
+        {
+          "box": [
+            78,
+            6,
+            561,
+            345
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3828,
+          "margin": 0.0538,
+          "status": "another detected subject intersects crop",
+          "score": 0.6535,
+          "class": "cat"
+        },
+        {
+          "box": [
+            396,
+            4,
+            640,
+            346
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3671,
+          "margin": 0.0653,
+          "status": "another detected subject intersects crop",
+          "score": 0.346,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 8.175,
+      "detections": [
+        {
+          "box": [
+            77,
+            5,
+            559,
+            344
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3831,
+          "margin": 0.0571,
+          "status": "another detected subject intersects crop",
+          "score": 0.6664,
+          "class": "cat"
+        },
+        {
+          "box": [
+            423,
+            4,
+            640,
+            341
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3566,
+          "margin": 0.0663,
+          "status": "another detected subject intersects crop",
+          "score": 0.3195,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 8.408,
+      "detections": [
+        {
+          "box": [
+            79,
+            5,
+            561,
+            344
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3843,
+          "margin": 0.0594,
+          "status": "another detected subject intersects crop",
+          "score": 0.6675,
+          "class": "cat"
+        },
+        {
+          "box": [
+            420,
+            3,
+            640,
+            346
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3629,
+          "margin": 0.062,
+          "status": "another detected subject intersects crop",
+          "score": 0.3436,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 8.642,
+      "detections": [
+        {
+          "box": [
+            77,
+            6,
+            561,
+            344
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3845,
+          "margin": 0.0662,
+          "status": "another detected subject intersects crop",
+          "score": 0.6545,
+          "class": "cat"
+        },
+        {
+          "box": [
+            389,
+            4,
+            640,
+            349
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3698,
+          "margin": 0.0582,
+          "status": "another detected subject intersects crop",
+          "score": 0.3606,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 8.876,
+      "detections": [
+        {
+          "box": [
+            76,
+            6,
+            563,
+            343
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3844,
+          "margin": 0.0672,
+          "status": "another detected subject intersects crop",
+          "score": 0.6627,
+          "class": "cat"
+        },
+        {
+          "box": [
+            333,
+            4,
+            640,
+            352
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3759,
+          "margin": 0.0627,
+          "status": "another detected subject intersects crop",
+          "score": 0.3045,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 9.109,
+      "detections": [
+        {
+          "box": [
+            78,
+            6,
+            569,
+            343
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3842,
+          "margin": 0.0638,
+          "status": "another detected subject intersects crop",
+          "score": 0.6296,
+          "class": "cat"
+        },
+        {
+          "box": [
+            371,
+            4,
+            640,
+            338
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3695,
+          "margin": 0.059,
+          "status": "another detected subject intersects crop",
+          "score": 0.2902,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 9.343,
+      "detections": [
+        {
+          "box": [
+            78,
+            4,
+            566,
+            344
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3855,
+          "margin": 0.0601,
+          "status": "another detected subject intersects crop",
+          "score": 0.6378,
+          "class": "cat"
+        },
+        {
+          "box": [
+            387,
+            5,
+            640,
+            336
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3679,
+          "margin": 0.0654,
+          "status": "another detected subject intersects crop",
+          "score": 0.2894,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 9.576,
+      "detections": [
+        {
+          "box": [
+            76,
+            4,
+            560,
+            344
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3867,
+          "margin": 0.0642,
+          "status": "another detected subject intersects crop",
+          "score": 0.6034,
+          "class": "cat"
+        },
+        {
+          "box": [
+            319,
+            4,
+            640,
+            346
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3806,
+          "margin": 0.0593,
+          "status": "another detected subject intersects crop",
+          "score": 0.472,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 9.81,
+      "detections": [
+        {
+          "box": [
+            79,
+            4,
+            564,
+            344
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3866,
+          "margin": 0.0681,
+          "status": "another detected subject intersects crop",
+          "score": 0.5927,
+          "class": "cat"
+        },
+        {
+          "box": [
+            312,
+            6,
+            640,
+            347
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3851,
+          "margin": 0.0504,
+          "status": "another detected subject intersects crop",
+          "score": 0.463,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 10.043,
+      "detections": [
+        {
+          "box": [
+            75,
+            6,
+            554,
+            349
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.388,
+          "margin": 0.0517,
+          "status": "another detected subject intersects crop",
+          "score": 0.5916,
+          "class": "cat"
+        },
+        {
+          "box": [
+            430,
+            4,
+            640,
+            334
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.356,
+          "margin": 0.0635,
+          "status": "another detected subject intersects crop",
+          "score": 0.4974,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 10.277,
+      "detections": [
+        {
+          "box": [
+            77,
+            5,
+            559,
+            344
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.38,
+          "margin": 0.0664,
+          "status": "another detected subject intersects crop",
+          "score": 0.5952,
+          "class": "cat"
+        },
+        {
+          "box": [
+            418,
+            3,
+            640,
+            335
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3609,
+          "margin": 0.0625,
+          "status": "another detected subject intersects crop",
+          "score": 0.4261,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 10.511,
+      "detections": [
+        {
+          "box": [
+            79,
+            6,
+            563,
+            345
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3844,
+          "margin": 0.0649,
+          "status": "another detected subject intersects crop",
+          "score": 0.6138,
+          "class": "cat"
+        },
+        {
+          "box": [
+            372,
+            4,
+            640,
+            342
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3734,
+          "margin": 0.0534,
+          "status": "another detected subject intersects crop",
+          "score": 0.4064,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 10.744,
+      "detections": [
+        {
+          "box": [
+            79,
+            4,
+            564,
+            343
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3832,
+          "margin": 0.0608,
+          "status": "another detected subject intersects crop",
+          "score": 0.6133,
+          "class": "cat"
+        },
+        {
+          "box": [
+            364,
+            5,
+            640,
+            337
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3709,
+          "margin": 0.0575,
+          "status": "another detected subject intersects crop",
+          "score": 0.3862,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 10.978,
+      "detections": [
+        {
+          "box": [
+            81,
+            3,
+            569,
+            344
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3804,
+          "margin": 0.0584,
+          "status": "another detected subject intersects crop",
+          "score": 0.6063,
+          "class": "cat"
+        },
+        {
+          "box": [
+            365,
+            5,
+            640,
+            340
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3739,
+          "margin": 0.0573,
+          "status": "another detected subject intersects crop",
+          "score": 0.3757,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 11.211,
+      "detections": [
+        {
+          "box": [
+            77,
+            1,
+            562,
+            345
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3798,
+          "margin": 0.0569,
+          "status": "another detected subject intersects crop",
+          "score": 0.6698,
+          "class": "cat"
+        },
+        {
+          "box": [
+            416,
+            2,
+            640,
+            336
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3608,
+          "margin": 0.0573,
+          "status": "another detected subject intersects crop",
+          "score": 0.4686,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 11.445,
+      "detections": [
+        {
+          "box": [
+            82,
+            2,
+            571,
+            345
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3809,
+          "margin": 0.0626,
+          "status": "another detected subject intersects crop",
+          "score": 0.6431,
+          "class": "cat"
+        },
+        {
+          "box": [
+            334,
+            4,
+            640,
+            343
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.377,
+          "margin": 0.0603,
+          "status": "another detected subject intersects crop",
+          "score": 0.4104,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 11.678,
+      "detections": [
+        {
+          "box": [
+            81,
+            2,
+            567,
+            344
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3878,
+          "margin": 0.0613,
+          "status": "another detected subject intersects crop",
+          "score": 0.6492,
+          "class": "cat"
+        },
+        {
+          "box": [
+            404,
+            3,
+            640,
+            339
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3669,
+          "margin": 0.0651,
+          "status": "another detected subject intersects crop",
+          "score": 0.4042,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    },
+    {
+      "time": 11.912,
+      "detections": [
+        {
+          "box": [
+            78,
+            2,
+            562,
+            344
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3816,
+          "margin": 0.0639,
+          "status": "another detected subject intersects crop",
+          "score": 0.673,
+          "class": "cat"
+        },
+        {
+          "box": [
+            412,
+            3,
+            640,
+            340
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3606,
+          "margin": 0.0626,
+          "status": "another detected subject intersects crop",
+          "score": 0.4384,
+          "class": "cat"
+        }
+      ],
+      "persons": 0,
+      "tags": []
+    }
+  ]
+}

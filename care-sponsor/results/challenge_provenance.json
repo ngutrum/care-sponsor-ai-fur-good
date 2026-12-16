@@ -1,0 +1,62 @@
+[
+  {
+    "key": "tuxedo",
+    "title": "Black_and_white_cat_growl_and_hiss.webm",
+    "author": "Abujoy",
+    "page": "https://commons.wikimedia.org/wiki/File:Black_and_white_cat_growl_and_hiss.webm",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/transcoded/3/3c/Black_and_white_cat_growl_and_hiss.webm/Black_and_white_cat_growl_and_hiss.webm.480p.vp9.webm",
+    "sha256": "3ac113cde0413f7ff8ea7edba8c7c0ce5511be430a47befa874f83de327c9ea7",
+    "bytes": 2492552,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_page_sha256": "a8e99ab9e218074aa9c1e150b798e4473a3c2dc318bc0bcf6a1d1ba201cb5cbc",
+    "derived": "assets/challenges/tuxedo.mp4",
+    "derived_sha256": "4c124c6ef0c0bdfaf2db04e4de096beb70b50a64d6fc0387bb7cf7f82cc5022d",
+    "modifications": "Wikimedia 480p transcode; first up to 12 seconds, silent, metadata stripped, downscaled at most 640 px width, MP4 H.264; diagnostic use only."
+  },
+  {
+    "key": "larry",
+    "title": "Larry_the_cat_getting_his_nails_trimmed_(VID_20210408_123153).webm",
+    "author": "Trougnouf",
+    "page": "https://commons.wikimedia.org/wiki/File:Larry_the_cat_getting_his_nails_trimmed_%28VID_20210408_123153%29.webm",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/transcoded/5/53/Larry_the_cat_getting_his_nails_trimmed_%28VID_20210408_123153%29.webm/Larry_the_cat_getting_his_nails_trimmed_%28VID_20210408_123153%29.webm.480p.vp9.webm",
+    "sha256": "1e728d4e6fcd5a355564933d7f07e121b9d919aba88423c0260a88b64d859f5c",
+    "bytes": 3725733,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_page_sha256": "2eb8e1be5877e28ba2d0dcdc12f72b88c76054d50c507bdc18be06c5b388e18f",
+    "derived": "assets/challenges/larry.mp4",
+    "derived_sha256": "b03b2b31715ac568c1a1bfc450ed4837641dfac79d4de96b75af549a792b5a9c",
+    "modifications": "Wikimedia 480p transcode; first up to 12 seconds, silent, metadata stripped, downscaled at most 640 px width, MP4 H.264; diagnostic use only."
+  },
+  {
+    "key": "batumi",
+    "title": "Batumi2025dog-laying-relax.webm",
+    "author": "Vitaly Zdanevich",
+    "page": "https://commons.wikimedia.org/wiki/File:Batumi2025dog-laying-relax.webm",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/transcoded/f/f7/Batumi2025dog-laying-relax.webm/Batumi2025dog-laying-relax.webm.480p.vp9.webm",
+    "sha256": "e8a5a007a4ba6fb6881bcd0e99b6a3e01148939299d3e0507243171fad7516e8",
+    "bytes": 1839387,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_page_sha256": "b23c44a7c27a9ebe97915a6d5effd41446319fab520385543cbb60f65be2832f",
+    "derived": "assets/challenges/batumi.mp4",
+    "derived_sha256": "69280620cd11d665647b6707a155466c1240c4ab05dab1ef11cd3f1df0c6eb82",
+    "modifications": "Wikimedia 480p transcode; first up to 12 seconds, silent, metadata stripped, downscaled at most 640 px width, MP4 H.264; diagnostic use only."
+  },
+  {
+    "key": "tonkinese",
+    "title": "Tonkinese_cat_rolling_around_-_Japan_-_2025_mar_22.webm",
+    "author": "Nesnad",
+    "page": "https://commons.wikimedia.org/wiki/File:Tonkinese_cat_rolling_around_-_Japan_-_2025_mar_22.webm",
+    "download": "https://upload.wikimedia.org/wikipedia/commons/transcoded/c/cf/Tonkinese_cat_rolling_around_-_Japan_-_2025_mar_22.webm/Tonkinese_cat_rolling_around_-_Japan_-_2025_mar_22.webm.480p.vp9.webm",
+    "sha256": "21bdd1f343dc89aa25870422d9225ba1a3816069a508f633896c590eec71f109",
+    "bytes": 3058377,
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0/",
+    "source_page_sha256": "43ff812a66c4c02fc8a4ce1907b29ef0849bd6dd67a4673cf3e33542f4fb51c2",
+    "derived": "assets/challenges/tonkinese.mp4",
+    "derived_sha256": "89d1061c578f2ca5fd73fe9299c4efc1a6f1778220610ad29adda8ba5af12d12",
+    "modifications": "Wikimedia 480p transcode; first up to 12 seconds, silent, metadata stripped, downscaled at most 640 px width, MP4 H.264; diagnostic use only."
+  }
+]

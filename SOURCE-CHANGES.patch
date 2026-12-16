@@ -1,0 +1,1009 @@
+--- a/care-sponsor/MEDIA.md
++++ b/care-sponsor/MEDIA.md
+@@ -20,3 +20,15 @@
+ - Nesnad, [Tonkinese_cat_rolling_around_-_Japan_-_2025_mar_22.webm](https://commons.wikimedia.org/wiki/File:Tonkinese_cat_rolling_around_-_Japan_-_2025_mar_22.webm), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) selected. Wikimedia 480p transcode; first up to 12 seconds, silent, metadata stripped, downscaled at most 640 px width, MP4 H.264; diagnostic use only. Derived file: `assets/challenges/tonkinese.mp4`. See results/challenge_provenance.json for both SHA-256 values.
+ 
+ Derived stress-grid images contain copies from the original Black Cat walking (CC0) and Cat behaviour – self-grooming (CC BY 4.0) clips, credited above; no new identities. Additional sources are not shelter footage. Diagnostic highlights from unfamiliar source clips are not exported. Media rights do not imply permission to publish identifiable bystanders; do not repurpose these clips as donor-facing footage.
++
++## V2 frozen external photo challenge (16 Dec 2026)
++- Firefly528, [Ginger_Cat.jpg](https://commons.wikimedia.org/wiki/File:Ginger_Cat.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Resize max 960 px; strip metadata; JPEG re-encode; no content alteration. Derived file: `assets/fresh/ginger.jpg`.
++- SWT666, [Black_cat_with_white_whiskers.jpg](https://commons.wikimedia.org/wiki/File:Black_cat_with_white_whiskers.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Resize max 960 px; strip metadata; JPEG re-encode; no content alteration. Derived file: `assets/fresh/whiskers.jpg`.
++- RoztomilouckaSpitz, [Mittelspitzblack.jpg](https://commons.wikimedia.org/wiki/File:Mittelspitzblack.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Resize max 960 px; strip metadata; JPEG re-encode; no content alteration. Derived file: `assets/fresh/spitz.jpg`.
++- MatMathew, [Random_Cat.jpg](https://commons.wikimedia.org/wiki/File:Random_Cat.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Resize max 960 px; strip metadata; JPEG re-encode; no content alteration. Derived file: `assets/fresh/black_outside.jpg`.
++- Anish Anilkumar, [Domestic_Cat_Black.jpg](https://commons.wikimedia.org/wiki/File:Domestic_Cat_Black.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Resize max 960 px; strip metadata; JPEG re-encode; no content alteration. Derived file: `assets/fresh/domestic_black.jpg`.
++- Adamshlossman, [AdultBrownNewfoundlandDog.jpg](https://commons.wikimedia.org/wiki/File:AdultBrownNewfoundlandDog.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Resize max 960 px; strip metadata; JPEG re-encode; no content alteration. Derived file: `assets/fresh/newfoundland.jpg`.
++- Maryam AlAkini, [A_white_cat_facing.jpg](https://commons.wikimedia.org/wiki/File:A_white_cat_facing.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Resize max 960 px; strip metadata; JPEG re-encode; no content alteration. Derived file: `assets/fresh/white_facing.jpg`.
++- JBequio, [Sleeping_Cat_Image.jpg](https://commons.wikimedia.org/wiki/File:Sleeping_Cat_Image.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Resize max 960 px; strip metadata; JPEG re-encode; no content alteration. Derived file: `assets/fresh/sleeping.jpg`.
++- Fiantantya235, [Bengal_cat_sleeping.jpg](https://commons.wikimedia.org/wiki/File:Bengal_cat_sleeping.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Resize max 960 px; strip metadata; JPEG re-encode; no content alteration. Derived file: `assets/fresh/bengal.jpg`.
++- Ridha Amanta, [Cat_at_the_park.jpg](https://commons.wikimedia.org/wiki/File:Cat_at_the_park.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Resize max 960 px; strip metadata; JPEG re-encode; no content alteration. Derived file: `assets/fresh/park.jpg`.
+--- a/care-sponsor/README.md
++++ b/care-sponsor/README.md
+@@ -1,45 +1,39 @@
+-# Care Sponsor — runnable local competition candidate
++# Care Sponsor — v0.2 local competition candidate
+ 
+-**Status — internal G0/G1 candidate, not submitted or published.** Owner confirmed joining and accepting Kaggle rules. The prior v0.1 public GitHub Pages demo and successful public Kaggle CPU notebook exist; this revised candidate has not been deployed or run on Kaggle. No real payments, partner agreement or hardware purchase. Do not submit or publish without explicit Owner approval.
++**HOLD — internal G2–G4 candidate, not submitted or published.** The Owner joined and accepted the competition rules. The public v0.1 Pages, Kaggle notebook, draft and 92-second video are unchanged. This version is a working prototype, not production software, and is not affiliated with PetFinder.my or any shelter.
+ 
+-## Run it
+-Requires Python 3.10–3.12, FFmpeg on PATH, ~100 MB free disk plus Python packages. Install dependencies in a fresh virtual environment. The model and short compressed licensed videos are included; no API keys, GPU or external model downloads.
+-    python -m venv .venv
+-    # macOS/Linux
+-    source .venv/bin/activate
+-    python -m pip install -r requirements.txt
+-    python -m uvicorn app:app --host 127.0.0.1 --port 7860
+-Open http://127.0.0.1:7860 on the same machine. On Windows activate .venv\Scripts\activate and install FFmpeg separately. Do not expose this process to the internet without the public deployment work below. A sample source is a recorded simulation, never a live feed.
++## Run and reproduce
++Python 3.10–3.12 and FFmpeg on PATH. From this directory:
++```sh
++python -m venv .venv
++source .venv/bin/activate
++python -m pip install -r requirements.txt
++python -m uvicorn app:app --host 127.0.0.1 --port 7860
++```
++Open http://127.0.0.1:7860. Windows: activate .venv\Scripts\activate. The included ONNX model and licensed inputs require no GPU or paid API.
++```sh
++python benchmark.py
++PYTHONPATH=. python tests/test_app.py
++python benchmark_density.py
++python benchmark_sources.py
++python benchmark_fresh.py
++python economics.py
++python make_notebook.py
++```
++Each command writes machine-readable results. The notebook reuses the same code, executes locally, and is supplied with outputs; attach this source/asset folder when publishing to Kaggle. See MEDIA.md, results, and WELFARE-AND-STAFF.md. For the separate static WASM implementation see ../browser/README.md in the audit bundle.
+ 
+-## Judge walk
+-1. Sponsor Noor (RM20 simulated), add Luna for RM36 if desired.
+-2. In the lab select the two-pet composite and click Run AI analysis. Wait for actual CPU execution. The result includes two silent cropped candidate clips if enough frames pass checks.
+-3. View the selected pet's clip; switch to Sponsor B and confirm access is denied until B supports that same pet.
+-4. Test adoption in Staff controls; both mock renewals stop, subsequent clip requests fail, and the reusable marker becomes linked to a third waiting pet. An existing discounted pet remains at its approved rate.
+-5. Change 12:00/17:30 to simulate the care windows; the schedule is a UI simulation, not an all-day recorder.
+-6. For fresh data, upload a video up to 30 MB starting with a visible animal, inspect the detected first frame and choose up to two candidates. The pipeline processes at most 30 seconds, with independently rechecked sampled output frames. Fresh diagnostic results never attach to the fictional sponsored pet profiles. If no confident subject is found, the system refuses.
+-7. In Funding calculator adjust 3–4 sponsors per pet and target cost USD1, with shelter-defined price. RM20 is an illustration only. No conversions or actual donations measured.
++## Acceptance walk
++1. Select Sponsor A, choose Luna and simulate monthly payment success (RM20 example); failed payment must not grant access.
++2. Run the two-pet recorded composite through real inference. Luna can obtain a motion-highlight candidate; Noor is held. Sponsor A sees no unapproved replay.
++3. Switch Staff demo role. Review the candidate, inspect the replay, check identity and absence of other pets/people, then approve. Switch back to Sponsor A: Luna can be viewed. Sponsor B has no replay until independently supporting Luna. Staff HOLD/revoke removes both access paths in this sandbox.
++4. Staff records one of the two Malaysia-time (12:00 / 17:30) care windows. Basic care is unconditional, extra enrichment is welfare-approved, with no repeated purchase or voice.
++5. Mark Luna adopted as Staff. Her old subscriptions end, her old replay cannot be requested, and the reusable marker may be associated with a new fictional waiting pet. The sponsor may choose another pet, or stop; no silent transfer. Remaining discounted subscriptions preserve their price.
++6. Upload a short, non-private test file (max 30MB; analyze at most 30 seconds), inspect its first frame and choose detected animals. Fresh results stay isolated from sponsor profiles. Invalid input or no confident subject must not deliver a clip.
++7. Funding scenario: select 100 eligible pets / 1,000 MAU, occupancy, conversion, hours, and review incidence. These are assumptions, not real costs or funds.
+ 
+-## Reproduce
+-Run from the extracted root:
+-    python benchmark.py
+-    python tests/test_app.py
+-    python benchmark_density.py
+-    python benchmark_sources.py
+-The first command produces results/benchmark.json, raw per-frame events, silent selected clips. The second exercises the actual local API with a required successful known-fixture upload and an invalid-video rejection. The third runs a fixed synthetic duplicate-source stress test at 2/4/6/10/15/20 tiles; see results/density.json and the raw per-frame CSV. Tile counts are not counts of distinct animals. The fourth command challenges the existing two enrollment profiles with four separate unfamiliar source clips; it reports unexpected candidate assignments and does not write any clips. Local browser acceptance uses Chromium + Playwright (optional test dependency) and a local server; see tests/browser_walk.py. The notebook imports identical vision and benchmark code, using the included assets/models package. See MEDIA.md for attribution and provenance.
+-
+-## Important limitations
+-- The main and later challenge clips are composites with real open-source footage and synthetic tag positions, not shared shelter footage. The same two pets and backgrounds are present in both. The evaluation is a frame-level proxy, not an independent event or multi-day generalization study. The unfamiliar cats branch had zero detections in v0.1 (a detector miss, not evidence of successful rejection); puppies produced 22 candidates, all held. The revised benchmark reports separate detector coverage and guard outcomes.
+-- Additional unfamiliar-source testing found 26/185 candidates assigned to the existing profiles (two sources), including one selected diagnostic highlight. **Do not automatically send camera-derived footage to sponsors.** The demo only permits sponsor playback of the known pre-arranged sample; fresh uploads are diagnostic only. No claim of effective unknown-pet rejection in general.
+-- The model is an actual neural object detector and an appearance-matching baseline. It uses bounding boxes, not instance masks, and recognizes candidates by appearance and continuity. It can fail on occlusion, similar animals, background changes, undetected people and unseen animals. Motion scoring is a highlight proxy; it does not detect yawns or reliably classify play or emotions. No audio.
+-- Public replay / virtual camera only. No true real-time end-to-end deployment, timestamped care log, automated notification service, multi-camera scheduler, production security, or payment integration. The session switch and controls are deliberately fictional, not authentication. Uploaded personal media is inappropriate here. Model-generated candidate clips are not independently human-verified for a real release. Already delivered video cannot be recalled.
+-- The synthetic tile-density stress is not a real 10–20 distinct animal validation. No all-day energy meter or Malaysian conversion trial. USD1/pet/month and ≥10× gross funding/tech cost are targets. Measured prototype CPU throughput cannot establish device lifetime or production economics.
+-
+-## Release status
+-
+-This repository is an experimental open-source prototype for the PetFinder.my AI Fur Good competition. It is not affiliated with, endorsed by, or operated by PetFinder.my or any real shelter. Do not deploy to the public internet or upload private footage without additional security and privacy engineering. The included model and sample footage are independently licensed. No actual payment or live camera is connected.
++## Evidence and limits
++CPU benchmark: room 20/78 covered, later same-source slice 11/40; all accepted IDs agree with source-slot proxy. Four known development negative sources: 0/185 unexpected accepted candidates under strict vs 26/185 previously. Ten fresh source photos: 0/13 vs 4/13 under legacy; one source had no detection. Unknown cats 0 detections/48 frames (rejection untested); puppies 22/22 detected candidates held. Not independent event estimates, identity registry, or privacy guarantees. Species mismatch held many Noor frames. 10–20 tile stress duplicates only two source identities and releases zero candidates at 4+ tiles; not deployment validation. See raw logs and density metrics.
++No live camera, semantic yawn/laughter detection, guaranteed daily clip, actual staff action or payment, secure authentication, server entitlement, privacy guarantee, production delivery, staff/field/energy/WTP measurements, or legally approved payment rail. Mock role changes are intentional. Do not upload sensitive footage. Staff can still err, and previously viewed or saved footage cannot be recalled. Browser public assets are downloadable; client gating is demonstration only. No real pet welfare, money or adoption claims. No claim that $1/pet/month has been reached in real shelters.
+ 
+ ## Licenses
+-Original project source: Apache-2.0 (see LICENSE). Original project documentation: [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The notebook's original code cells are Apache-2.0; original text is CC BY 4.0. The upstream model, upstream adapter and third-party media retain their existing licenses. See MEDIA.md.
+-
+-The captioned Walkthrough.mp4 combines actual local UI screenshots and actual processed footage; Cover.jpg is the media-gallery cover.
++Original code Apache-2.0, original documentation CC BY 4.0. Model, adapter, runtime and source media retain their original licenses; MEDIA.md and third-party notices identify all sources. The working source is public-ready only after Owner approval and final checks.
+--- /dev/null
++++ b/care-sponsor/WELFARE-AND-STAFF.md
+@@ -0,0 +1,8 @@
++# Care Sponsor — welfare and staff workflow (prototype policy)
++**Decision:** Basic food, medical care, appropriate stimulation and humane housing are never conditional on sponsorship. Owner/shelter decides price, funding allocation and veterinary restrictions. No guilt message, claims of missing essentials, or automatic treats/voice.
++- Cameras: fixed silent observation in permitted pet-only areas; never use camera feeds from private human areas. No voice calls or remote feeders. Avoid disturbance, control cables and mounts, and stop if animal welfare or staff privacy is affected. Hardware not purchased/tested.
++- Staff: choose approved schedule (example 12:00 and 17:30 Malaysia time after meals). Record only suitable extra treat/play; mark unsuitable (allergies, medical diet, rest, illness) without penalty. Fundraiser display counts sponsorship and actual care records separately. No simulated record means unknown, not withheld care.
++- Enrollment: assign an immutable pet record; tag/tray is location aid, not identity; use known examples of visual appearance. Staff checks AI proposal, animal identity, entire clip for other pets/people or sensitive information. Uncertain or missing proposal = HOLD; no release. Only authorized sponsor may view staff-approved current pet-version clip in intended production; demo roles deliberately simulated. Do not put identifiable/private footage into the prototype.
++- Adoption/removal: stop the old subscription in mock ledger, revoke access, mark record adopted, free tag for new pet. Explicit sponsor choice for another pet. No inherited replay. Death/illness/transfer pause real updates and require shelter-led compassionate notice; real implementation not tested.
++- Funding: in production shelter-controlled account would receive recurring net payment; separately disclosed fees, care pool, operating allocation. No platform custody or live integration now. Offer cancellation and switch; no real transaction. No inference of treat from payment.
++- Pilot prerequisites after competition: shelter consent, welfare/privacy review, secure auth and server-side entitlement/review, retention/deletion policy, independent multi-day footage and staff time measurement, payments/legal approval. Cannot recall already seen clips; release decisions must precede exposure.
+--- a/care-sponsor/Writeup-G0G1-CANDIDATE.md
++++ /dev/null
+@@ -1,40 +0,0 @@
+-# Care Sponsor — a personal moment behind every monthly contribution
+-
+-**Subtitle:** AI-selected pet moments and monthly care sponsorship, using one shared camera and low-cost CPU vision.
+-
+-**Status:** internal revised draft, not submitted or published.
+-
+-**Prior v0.1 public artifacts (revised candidate not yet published):** [Care Sponsor](https://ngutrum.github.io/care-sponsor-ai-fur-good/) · [Open-source code](https://github.com/ngutrum/care-sponsor-ai-fur-good) · [Reproducibility bundle](https://github.com/ngutrum/care-sponsor-ai-fur-good/releases/tag/v0.1) · [Kaggle Notebook](https://www.kaggle.com/code/ngutrum/care-sponsor-ai-fur-good-cpu-vision)
+-
+-## The problem
+-Rescuers need predictable funds and little extra administrative work. A person who cannot adopt an animal can still form a connection and contribute monthly to its care. Care Sponsor turns short, personal visual updates into a recurring digital contribution. The shelter chooses the price, care routine and allocation. Everyone receives appropriate care regardless of funding. The demonstration does not sell treats or physical products. No sponsor, shelter or PetFinder.my endorsement is claimed.
+-
+-## The experience
+-Two experiences are enough. A silent personal camera replay gives sponsors a window into their selected animal's day. A Daily Treat & Play page shows two proposed post-meal care windows and AI-selected motion highlights from recorded footage. The interface clearly identifies recorded and simulated inputs. The proposed future camera can cover a shared area, while registered viewers receive only the output associated with their pet. No microphones, voice calls, remote feeders or physical fulfillment are required.
+-
+-A sponsor can support a waiting pet with a single monthly contribution, share a pet with other sponsors, add another pet at an illustrated discount, or cancel. On adoption, the prototype removes the old pet from all simulated subscriptions, revokes new requests for its clip, and transfers the reusable tray identifier to a new record. An old sponsor does not inherit a new pet automatically.
+-
+-## Data science
+-The AI runs on CPU using the 3.8 MB NanoDet ONNX object detector and a compact appearance-based nearest-neighbor classifier. OpenCV reads generated AprilTag 36h11 markers for a baseline candidate. A tray is an anchor for enrollment and position, with no independent authority to identify an animal. For each sampled frame, we infer animal and person proposals, compare normalized color descriptors against enrollment examples, check the distance and margin to the runner-up, reject discontinuous tracks, and hold detections with overlapping subjects or duplicate identities. The system selects a contiguous segment based on within-crop motion and outputs a silent cropped replay at 4 fps. The Python backend and notebook share this implementation. The browser sandbox uses identical NanoDet weights with a separately tested JavaScript port via ONNX Runtime Web; it enrolls known fixture slots rather than decoding tags and replays selected crop frames instead of encoding a video. It does not infer happiness, eating or yawning from motion.
+-
+-Two openly licensed cat streams form a synthetic shared-camera view. Generated tray markers stay fixed while video tiles swap positions. Ground truth is derived from the known source slot at each time. Inference cannot access source labels. Enrollment uses 0–2 seconds; the later five-second challenge shares pets and backgrounds. Two further licensed natural videos (Joaquim Baeta and Nesnad) contain unfamiliar animals and overlap.
+-
+-In the local Python 39-frame composite development query, the nearest-tray baseline assigned 43 of 72 candidate detections to the incorrect source. The guarded approach accepted 65 of 78 expected animal-frames, all attributed to the expected source slot. In the later 20-frame slice, the baseline assigned 11 of 31 candidates incorrectly. The guarded approach accepted 28 of 40 expected animal-frames (70% coverage), all attributed to the expected source slot. It produced two motion highlights in each composite. The unfamiliar-cats slice had 0 animal detections across 48 sampled frames: this is a detector miss, not a rejection success. The puppies slice produced 22 candidates across 48 frames; all 22 were held (7 overlap, 9 uncertain appearance, 6 low detector confidence). These correlated frame counts are not independent events. Four additional licensed unfamiliar clips yielded 185 candidates in 193 sampled frames; 26 matched existing profiles unexpectedly, including one selected diagnostic highlight. A 2–20 tile duplicate-source stress exposed missed detections and ambiguous accepts. Thus human confirmation is required before real release. The public v0.1 Kaggle CPU Notebook reproduced the original two composite and two unfamiliar-source tests from the checksum-pinned release in a successful 402.6-second run (no GPU): 0/65 and 0/28 wrong accepted assignments, with no accepted candidates in either unfamiliar-source slice; only the puppies slice exercised rejection. The additional tests ran locally, not yet on Kaggle.
+-
+-On the public browser demo, a separate run completed 39 frames in 20.64 seconds, accepted 63 of 78 expected animal-frames and produced two replays. Local Chromium testing of the port observed zero wrong assignments among the 63 accepted in the same synthetic fixture; a 19-frame fresh-input diagnostic produced two replays in 8.29 seconds without modifying named-pet records. These are small proxy tests, not independent real-shelter validation.
+-
+-## Product and abuse
+-A judge can run the pipeline on a bundled source or upload a different short video and see new diagnostic results on-device. The Python implementation also supports first-frame subject selection. An uploaded clip never acquires the entitlement of a named demonstration pet. Our local API test verifies duplicate-request suppression, failed-payment handling, multi-pet pricing, sponsor clip denial, cancellation, adoption and tag reuse. Role and payment labels are simulated. The public demo performs inference locally, with bounded processing and no network upload of the selected video. Sponsor A/B switching and adoption are UI simulations, not secure authentication or real access control. The public test confirmed that only the simulated paying viewer receives the replay in the UI.
+-
+-## Who pays and where funds go
+-The payer is the person who wants to follow and support a pet monthly. The receiving shelter sets prices and allocation and would receive money through its own approved payment account. Real payment rails are outside this prototype. Local precedents include [PAWS Malaysia's named-pet sponsorship](https://www.paws.org.my/sponsor/) with pooled funding and [SPCA Selangor's monthly donation program](https://www.spca.org.my/donation-form/). These demonstrate familiarity with recurring support, not actual conversion for Care Sponsor. We assume no signed partner or donor revenue.
+-
+-Our interactive calculator proposes RM20 per share, three to four sponsors per pet and a multi-pet discount selected by the operator. Using a planning ratio RM4.18/USD, a USD1 technology goal equals RM4.18/pet/month. At 3.5 full-price shares the gross illustration is RM70 per pet, or 16.75 times technology cost. With an illustrative single-share recurring fee of 2.3% + RM1.25 per sponsor, fees are about RM5.99 and modeled funds remaining after technology are RM59.83, before care or other expenses. See [Billplz pricing](https://main.billplz.com/pricing); applicability to a specific shelter is unconfirmed.
+-
+-For 1,000 monthly active users, an independent conservative example is 20 paying users, 16 funding one pet at RM20 and four funding two at RM36. Gross RM464, estimated payment fees RM35.68, funds received RM428.32 before operating costs. If 24 paid shares cover 24 of 100 animals, allocating USD1 to every animal costs RM418; only RM10.32 remains before staff or care. Thus coverage must grow with support, and the 3–4 sponsor target is critical. The calculator reports scenarios, not forecasts.
+-
+-## Operating costs
+-The local 4-fps pipeline uses no LLM or paid inference calls. A single 14-hour camera runs about 6.05 million sampled frames per 30-day month. The published v0.1 notebook extrapolates CPU time from measured prototype throughput (local Python development run: 5.84 processed frames/second, on a two-pet synthetic scene). A hypothetical USD50 camera plus USD300 local compute amortized over 36 months, 25W average during 420 operating hours at $0.15/kWh and USD1 shared hosting/storage/network allocation totals $12.30 per camera-month. With 10 pets that is $1.23/pet and with 20 it is $0.62/pet. Synthetic stress cannot validate ten or twenty distinct animals; costs assume occupancy. CPU throughput, staff corrections, connectivity, maintenance and device lifecycle require field measurement. The GitHub Pages browser playground has no API charges or paid hosting. Our target is technology cost no more than 10% of gross funds, subject to actual utilization.
+-
+-## Limitations and deployment
+-No live PetFinder.my data, customer information, physical purchases or real payment processing were used. This is a software-only prototype. The prototype does not yet validate semantic behaviors, all-day multi-camera throughput, true live streaming, operational adoption records or safe deployment in an actual communal shelter. A next pilot needs permissioned multiple-day joint footage, independently recorded ground truth, human review time and a real willingness-to-pay study. A real shelter can pause or withhold a doubtful clip; pet identity and care come first. Original source Apache-2.0; original documentation CC BY 4.0; third-party model/media retain their own licenses. Attribution details are in MEDIA.md. The low-cost CPU design targets the Budget Deployment award while monthly sponsorship and personal updates fit the Premium Feature and Community Engagement themes.
+--- a/care-sponsor/app.py
++++ b/care-sponsor/app.py
+@@ -5,7 +5,7 @@
+ from fastapi import FastAPI,Request,Response,HTTPException,UploadFile,File,Form
+ from fastapi.responses import FileResponse,JSONResponse
+ from fastapi.staticfiles import StaticFiles
+-from vision import Detector,make_ref,analyze,inspect,descriptor,ROOT,MIN_CONF
++from vision import Detector,make_ref,analyze,inspect,descriptor,ROOT,MIN_CONF,ReferenceBank
+ 
+ app=FastAPI(title='Care Sponsor • sandbox')
+ app.mount('/ui',StaticFiles(directory=ROOT/'web'),name='ui')
+@@ -22,16 +22,23 @@
+     if MODEL is None:MODEL=Detector(VARIANT)
+     return MODEL
+ def new_state():
+-    return {'created':time.time(),'actor':'A','pets':{'1':{'name':'Noor','status':'waiting','tag':1,'version':1},'2':{'name':'Luna','status':'waiting','tag':2,'version':1}},'subs':{'A':[],'B':[]},'rates':{'A':20,'B':20},'ledger':[],'seen':{},'price':20,'discount':10,'clock':'12:00','room_result':None,'results':None,'runs':{},'job':None}
++    return {'created':time.time(),'actor':'A','pets':{'1':{'name':'Noor','status':'waiting','tag':1,'version':1},'2':{'name':'Luna','status':'waiting','tag':2,'version':1}},'subs':{'A':[],'B':[]},'rates':{'A':20,'B':20},'ledger':[],'seen':{},'price':20,'discount':10,'clock':'12:00','room_result':None,'results':None,'runs':{},'job':None,'care_log':{},'reviews':{}}
+ def session(req):
+     tok=req.cookies.get('care_session')
+     if tok is None or tok not in SESSIONS:raise HTTPException(401,'Open the home page first')
+     return tok,SESSIONS[tok]
+ def charge(s,actor):
++    if actor=='staff':return 0
+     n=len(s['subs'][actor]);return round(n*s['rates'][actor],2)
+ def view(s):
+     r=s['results']
+-    return {**{k:s[k] for k in ['actor','pets','subs','ledger','price','discount','clock']},'rates':s['rates'],'total':charge(s,s['actor']),'room_result':None if s['room_result'] is None else {k:v for k,v in s['room_result'].items() if k!='events'},'results':None if r is None else {k:v for k,v in r.items() if k not in ('events',)},'sandbox':True}
++    room=s['room_result']
++    room_view=None
++    if room:
++        room_view={k:v for k,v in room.items() if k not in ('events','highlights')}
++        room_view['highlights']={k:v for k,v in room['highlights'].items()
++            if s['actor']=='staff' or (k in s['subs'].get(s['actor'],[]) and s['reviews'].get(room['run']+':'+k)=='approved')}
++    return {**{k:s[k] for k in ['actor','pets','subs','ledger','price','discount','clock','reviews','care_log']},'rates':s['rates'],'total':charge(s,s['actor']),'room_result':room_view,'results':None if r is None else {k:v for k,v in r.items() if k not in ('events',)},'sandbox':True}
+ @app.get('/')
+ def index(req:Request):
+     with LOCK:
+@@ -53,14 +60,16 @@
+         if nonce in s['seen']:return view(s)
+         if len(s['seen'])>=300:raise HTTPException(429,'Session action limit')
+         if kind=='actor':
+-            if v.get('value') not in ('A','B'):raise HTTPException(400,'Unknown sandbox viewer')
++            if v.get('value') not in ('A','B','staff'):raise HTTPException(400,'Unknown sandbox viewer')
+             s['actor']=v['value']
+         elif kind=='price':
++            if actor!='staff':raise HTTPException(403,'Staff mode required')
+             p=float(v.get('price',0));d=float(v.get('discount',0))
+             if not np.isfinite(p) or not (1<=p<=100) or not 0<=d<=50:raise HTTPException(400,'Invalid demo price')
+             if any(s['subs'].values()):raise HTTPException(409,'Cancel test subscriptions before resetting the example price')
+             s['price']=round(p,2);s['discount']=round(d,1)
+         elif kind in ('sponsor','switch'):
++            if actor not in ('A','B'):raise HTTPException(403,'Sponsor mode required')
+             if pet not in s['pets'] or s['pets'][pet]['status']!='waiting':raise HTTPException(409,'Pet unavailable')
+             current=s['subs'][actor][:]
+             old=str(v.get('old',''))
+@@ -75,10 +84,25 @@
+                 s['subs'][actor]=current;s['rates'][actor]=round(quote/n,2)
+                 s['ledger'].append({'id':nonce,'actor':actor,'type':'simulated monthly authorization','rm':quote})
+         elif kind=='cancel':
++            if actor not in ('A','B'):raise HTTPException(403,'Sponsor mode required')
+             if pet in s['subs'][actor]:
+                 s['subs'][actor].remove(pet)
+                 s['ledger'].append({'id':nonce,'actor':actor,'type':'cancel at demo clock','rm':0})
++        elif kind=='review':
++            if actor!='staff':raise HTTPException(403,'Staff mode required')
++            room=s['room_result'];run=str(v.get('run',''));decision=v.get('decision')
++            if not room or room['run']!=run or pet not in room['highlights'] or s['pets'].get(pet,{}).get('status')!='waiting' or room['versions'].get(pet)!=s['pets'][pet]['version']:raise HTTPException(409,'Stale or missing candidate')
++            if decision not in ('approved','held'):raise HTTPException(400,'Invalid decision')
++            if decision=='approved' and (v.get('identity_confirmed') is not True or v.get('privacy_confirmed') is not True):raise HTTPException(409,'Both confirmations required')
++            s['reviews'][run+':'+pet]=decision
++            s['ledger'].append({'id':nonce,'actor':'staff','type':f'clip {decision} for {pet}','rm':0})
++        elif kind=='care':
++            if actor!='staff':raise HTTPException(403,'Staff mode required')
++            if s['pets'].get(pet,{}).get('status')!='waiting':raise HTTPException(409,'Pet unavailable')
++            if v.get('value') not in ('recorded','not_applicable'):raise HTTPException(400,'Invalid care status')
++            s['care_log'][s['clock']+':'+pet]=v['value']
+         elif kind=='adopt':
++            if actor!='staff':raise HTTPException(403,'Staff mode required')
+             if pet not in s['pets'] or s['pets'][pet]['status']!='waiting':raise HTTPException(409,'Pet unavailable')
+             old=s['pets'][pet];old['status']='adopted';old['version']+=1
+             tag=old['tag'];old['tag']=None
+@@ -141,7 +165,7 @@
+                 if source=='room':
+                     # Enrollment: confirmed source positions in first 0–2s of composite fixture.
+                     # No reference from query frames following 2.25s.
+-                    refs={}
++                    refs=ReferenceBank(species={'1':'cat','2':'cat'})
+                     for t in [0,1,2]:
+                         f,d=inspect(path,model(),t)
+                         for z in d:
+@@ -174,7 +198,7 @@
+ def clip(run:str,pet:str,req:Request):
+     with LOCK:
+         sid,s=session(req);r=s['runs'].get(run)
+-        if not r or r.get('source')!='room' or pet not in s['subs'][s['actor']] or s['pets'].get(pet,{}).get('status')!='waiting' or r['versions'].get(pet)!=s['pets'][pet]['version'] or pet not in r['highlights']:raise HTTPException(403,'No current sponsor entitlement for this pet')
++        if not r or r.get('source')!='room' or not s['room_result'] or s['room_result']['run']!=run or s['reviews'].get(run+':'+pet)!='approved' or pet not in s['subs'].get(s['actor'],[]) or s['pets'].get(pet,{}).get('status')!='waiting' or r['versions'].get(pet)!=s['pets'][pet]['version'] or pet not in r['highlights']:raise HTTPException(403,'No current sponsor entitlement for this pet')
+         f=WORK/sid/run/(pet+'.mp4')
+         if time.time()-f.stat().st_mtime>7*86400:raise HTTPException(410,'Expired clip')
+         return FileResponse(f,media_type='video/mp4',headers={'Cache-Control':'no-store','X-Content-Type-Options':'nosniff'})
+@@ -187,3 +211,10 @@
+         if not r or r.get('source')=='room' or pet not in r['highlights']:
+             raise HTTPException(403,'No diagnostic clip')
+         return FileResponse(WORK/sid/run/(pet+'.mp4'),media_type='video/mp4',headers={'Cache-Control':'no-store'})
++
++@app.get('/api/reviewclip/{run}/{pet}')
++def reviewclip(run:str,pet:str,req:Request):
++    with LOCK:
++        sid,s=session(req);r=s['room_result']
++        if s['actor']!='staff' or not r or r['run']!=run or pet not in r['highlights'] or s['pets'].get(pet,{}).get('status')!='waiting' or r['versions'].get(pet)!=s['pets'][pet]['version']:raise HTTPException(403,'No staff candidate')
++        return FileResponse(WORK/sid/run/(pet+'.mp4'),media_type='video/mp4',headers={'Cache-Control':'no-store'})
+--- a/care-sponsor/benchmark.py
++++ b/care-sponsor/benchmark.py
+@@ -3,7 +3,7 @@
+ import json,platform
+ from collections import Counter
+ def enroll(detector):
+-    refs={}
++    refs=ReferenceBank(species={"1":"cat","2":"cat"})
+     for t in [0,1,2]:
+         f,ds=inspect(ROOT/'assets/room.mp4',detector,t)
+         for z in ds:
+@@ -51,7 +51,7 @@
+             'interpretation':'No detected animal candidates; rejection not tested.' if not candidates else
+                              'Guard outcomes conditional on detected candidates; not an independent event estimate.'}
+         (ROOT/'results'/f'unknown_{name}.json').write_text(json.dumps(r,indent=2))
+-    out['environment']={'python':platform.python_version(),'opencv':cv2.__version__,'cpu_threads':2,'numpy':np.__version__,'output_fps':FPS,'thresholds':{'confidence':MIN_CONF,'distance':MAX_DIST,'margin':MIN_MARGIN}}
++    out['environment']={'python':platform.python_version(),'opencv':cv2.__version__,'cpu_threads':2,'numpy':np.__version__,'output_fps':FPS,'thresholds':{'confidence':MIN_CONF,'legacy_distance':MAX_DIST,'legacy_margin':MIN_MARGIN,'strict_distance':STRICT_DIST,'strict_margin':STRICT_MARGIN}}
+     out['limitations']='Position-derived truth on synthetic side-by-side room only. Counts are correlated frame-level proxies, not independent real animal events. Detector misses and background bias remain. No behavioral class labels.'
+     (ROOT/'results/benchmark.json').write_text(json.dumps(out,indent=2));return out
+ if __name__=='__main__':print(json.dumps(evaluate(),indent=2))
+--- a/care-sponsor/benchmark_density.py
++++ b/care-sponsor/benchmark_density.py
+@@ -1,13 +1,13 @@
+ """CPU stress with duplicated fixture tiles, NOT a distinct-animal density validation.
+ Fixed design: 12 correlated source frame pairs, fixed grids, 960x540,
+-unchanged v0.1 detector and guards. No threshold fitting. Ground truth is source tile;
++unchanged v0.1 detector with v2 strict guards. No fitting to this stress set. Ground truth is source tile;
+ a correct apparent ID is NOT proof of unique identity when its duplicates exist.
+ """
+ from collections import Counter
+ from pathlib import Path
+ import csv, json, platform, time
+ import numpy as np
+-from vision import ROOT, Detector, frames, match_frame, center, cv2, MIN_CONF, MAX_DIST, MIN_MARGIN
++from vision import ROOT, Detector, frames, match_frame, center, cv2, MIN_CONF, MAX_DIST, MIN_MARGIN, STRICT_DIST, STRICT_MARGIN
+ from benchmark import enroll
+ 
+ DESIGNS={2:(2,1),4:(2,2),6:(3,2),10:(5,2),15:(5,3),20:(5,4)}
+@@ -89,7 +89,7 @@
+                        'detect_guard_fps':round(N*1000/sum(timing),2),
+                        'p95_detect_guard_ms':round(float(np.percentile(timing,95)),2)})
+     out={'scope':'Synthetic tiled copies of two original source streams, no new unique identities, correlated frames; 2-20 tiles, not 2-20 distinct pets. Detection proxy is tile centers, no independent localization/privacy truth. Time excludes decode, composition, highlight selection/encoding, reviews and network.',
+-         'environment':{'python':platform.python_version(),'opencv':cv2.__version__,'numpy':np.__version__,'cpu_threads':cv2.getNumThreads(),'confidence':MIN_CONF,'distance':MAX_DIST,'margin':MIN_MARGIN,'architecture':platform.machine()},
++         'environment':{'python':platform.python_version(),'opencv':cv2.__version__,'numpy':np.__version__,'cpu_threads':cv2.getNumThreads(),'confidence':MIN_CONF,'legacy_distance':MAX_DIST,'legacy_margin':MIN_MARGIN,'strict_distance':STRICT_DIST,'strict_margin':STRICT_MARGIN,'architecture':platform.machine()},
+          'rows':result}
+     (ROOT/'results/density.json').write_text(json.dumps(out,indent=2))
+     (ROOT/'results/density_events.json').write_text(json.dumps(data,indent=2))
+--- /dev/null
++++ b/care-sponsor/benchmark_fresh.py
+@@ -0,0 +1,29 @@
++"""Frozen external-source photo challenge; explicitly not independent ID registry.
++One image per separately published source, not correlated video frames.
++Thresholds selected on old G0/G1 clips before these images were evaluated.
++No manual labels from competition datasets, no fitting on these images.
++"""
++import hashlib,json
++from collections import Counter
++from benchmark import enroll
++from vision import ROOT, Detector, match_frame, cv2, STRICT_DIST, STRICT_MARGIN
++
++def evaluate_fresh():
++    d=Detector();refs=enroll(d)
++    sources=json.loads((ROOT/'assets/fresh/PROVENANCE.json').read_text())
++    rows=[]
++    for p in sources:
++        if p['status']!='PASS':continue
++        path=ROOT/p['file']
++        assert hashlib.sha256(path.read_bytes()).hexdigest()==p['sha256']
++        im=cv2.imread(str(path));assert im is not None
++        ds=d.detect(im)
++        a=match_frame(im,ds,refs,{},policy='legacy')
++        b=match_frame(im,ds,refs,{},policy='guarded')
++        rows.append({'source':p['key'],'sha256':p['sha256'],'candidates':len(a),'legacy_unexpected_matches':sum(r['status']=='accepted' for r in a),'strict_unexpected_matches':sum(r['status']=='accepted' for r in b),'guard_status':dict(Counter(r['status'] for r in b)),'legacy_rows':a,'strict_rows':b})
++    out={'scope':'Separately published new images presumed unfamiliar to fixture cats; source-level challenge, no identity registry or video temporal test. No post-test threshold change. Detector misses are not successful rejections. All candidate matches are diagnostic, never released.',
++        'strict_distance':STRICT_DIST,'strict_margin':STRICT_MARGIN,'sources':len(rows),'sources_with_candidates':sum(x['candidates']>0 for x in rows),
++        'candidates':sum(x['candidates'] for x in rows),'legacy_unexpected_matches':sum(x['legacy_unexpected_matches'] for x in rows),'strict_unexpected_matches':sum(x['strict_unexpected_matches'] for x in rows),'rows':rows}
++    (ROOT/'results/fresh_sources.json').write_text(json.dumps(out,indent=2))
++    return out
++if __name__=='__main__':print(json.dumps(evaluate_fresh(),indent=2))
+--- a/care-sponsor/benchmark_sources.py
++++ b/care-sponsor/benchmark_sources.py
+@@ -23,7 +23,7 @@
+              'diagnostic_highlights':len(r['highlights']),'processing_fps':r['fps_processed']}
+         records.append(row)
+         (ROOT/'results'/f'source_{name}_events.json').write_text(json.dumps(r,indent=2))
+-    out={'scope':'Four separately published unfamiliar source clips, assumed unrelated to two enrolled fixture identities. Fixed previous thresholds, no tuning. Counts are frame-level diagnostics, not independent identity events. No release or export of generated clips. No manual annotations or independent ground truth.',
++    out={'scope':'Four separately published unfamiliar source clips, assumed unrelated to two enrolled fixture identities. Previously inspected development sources; strict thresholds tuned on G0/G1 diagnostics. Not untouched. Counts are frame-level diagnostics, not independent identity events. No release or export of generated clips. No manual annotations or independent ground truth.',
+          'rows':records}
+     (ROOT/'results/source_challenges.json').write_text(json.dumps(out,indent=2))
+     return out
+--- /dev/null
++++ b/care-sponsor/economics.py
+@@ -0,0 +1,35 @@
++"""Transparent monthly scenarios only; no observed real conversion or staff time."""
++import json,csv,math
++from pathlib import Path
++ROOT=Path(__file__).resolve().parent
++def camera_cost(hours,pets,life=36,watts=25,kwh_price=.15):
++    amort=(50+300)/life
++    power=watts*hours*30/1000*kwh_price
++    hosting_storage=1.0
++    return {'amort_usd':amort,'energy_usd':power,'allocation_usd':hosting_storage,'total_usd':amort+power+hosting_storage,'per_pet_usd':(amort+power+hosting_storage)/pets}
++def scenario(mau,pets,pets_per_camera,conversion,review_fraction,hours=14,review_seconds=45,wage_rm=10,price_rm=20,fx=4.18):
++    sponsors=round(mau*conversion);gross=sponsors*price_rm
++    fees=sponsors*(price_rm*.023+1.25)
++    cams=math.ceil(pets/pets_per_camera);tech=cams*camera_cost(hours,pets_per_camera)['total_usd']*fx
++    reviewed=pets*30*review_fraction
++    review_hours=reviewed*review_seconds/3600
++    review_cost=review_hours*wage_rm
++    return {'mau':mau,'eligible_pets':pets,'assumed_pets_per_camera':pets_per_camera,'camera_count':cams,'hours_per_day':hours,'conversion_assumption':conversion,'sponsors':sponsors,'avg_shares_per_pet':sponsors/pets,'review_fraction':review_fraction,'review_hours':review_hours,'gross_rm':gross,'payment_fee_rm':fees,'technology_rm':tech,'review_labor_rm':review_cost,'remaining_for_care_rm':gross-fees-tech-review_cost,'gross_to_tech':gross/tech,'tech_usd_per_pet':tech/fx/pets,'review_share_of_gross':review_cost/gross if gross else None}
++def evaluate_economics():
++    assumptions={'scope':'Hypothetical deployment; no actual hardware, staff wages, payment approval, conversion or electricity measured. $0 prototype API/hosting cash incurred. No profit or real funds claimed.',
++    'hardware':'USD50 camera + USD300 compute per camera; life 36 months, replace/repair not priced; 25W at $0.15/kWh; $1 shared hosting/storage/network allocation per camera-month; camera & compute assumed same life.',
++    'pricing':'RM20/share, 4.18 RM/USD scenario, payment fee 2.3% + RM1.25 per successful MYR monthly single-share transaction (Billplz public Basic Auto-Deduct list price; separate approval, terms/tax not known). Bundles save fixed fees but discounts reduce revenue.',
++    'review':'One proposed clip/pet/day at most, example 45s per reviewed candidate incl check/action, RM10/hour labor assumption (not salary advice or actual wage); 10/50/100% candidate review incidence. All proposed releases reviewed, not sampling published clips. Feeding/play/care cost excluded.',
++    'coverage':'100 eligible pets and 1,000 MAU, 2/5/10/20 nominal pets per camera. Only two-pet synthetic fixture tested. Density >=10 unvalidated, not capacity guarantee; 2 also not validated at shelter.',
++    'network':'Example retained approved clip 0.5MB, 1 clip/pet/day, 7-day retention -> 350 MB for 100 pets; 5 views/MAU/month -> 2.5GB egress; raw continuous video stays local; assumptions, not provider quote.'}
++    rows=[scenario(1000,100,p,conv,review,h) for p in (2,5,10,20) for conv in (.02,.10,.20,.35) for review in (.1,.5,1) for h in (8,14,24)]
++    costs=[{'pets_per_camera':p,'hours':h,'life_months':life,**camera_cost(h,p,life)} for p in (2,5,10,20) for h in (8,14,24) for life in (24,36,60)]
++    for fn,rs in [('economics-scenarios.csv',rows),('camera-costs.csv',costs)]:
++        with (ROOT/'results'/fn).open('w',newline='') as f:
++            w=csv.DictWriter(f,fieldnames=list(rs[0]));w.writeheader();w.writerows(rs)
++    summary={'assumptions':assumptions,'camera_cost_at_14h':{str(p):camera_cost(14,p) for p in (2,5,10,20)},
++        'examples':[scenario(1000,100,p,c,.5) for p,c in [(2,.02),(2,.35),(10,.02),(10,.20),(20,.35)]],
++        'scenario_count':len(rows),'camera_sensitivity_count':len(costs)}
++    (ROOT/'results/economics.json').write_text(json.dumps(summary,indent=2))
++    return summary
++if __name__=='__main__':print(json.dumps(evaluate_economics(),indent=2))
+--- a/care-sponsor/make_notebook.py
++++ b/care-sponsor/make_notebook.py
+@@ -5,7 +5,7 @@
+ def md(t):cells.append({'cell_type':'markdown','metadata':{},'source':t.splitlines(True)})
+ def code(t):cells.append({'cell_type':'code','metadata':{},'source':t.splitlines(True),'outputs':[],'execution_count':None})
+ md("""# Care Sponsor — personal rescue moments
+-**AI Fur Good | internal G0/G1 candidate, 15 Dec 2026; not submitted or published.** A local proof of a digital monthly sponsorship flow. Real video inference, fictional case/payments; two public source streams composited with generated tray tags. The demonstration uses a single CPU detector for a sampled scene, a visual appearance classifier with rejection and continuity checks, and motion-ranked clips. This notebook reuses the identical implementation shipped with the app. It has no credentials or real donors.""")
++**AI Fur Good | internal v0.2 candidate, 16 Dec 2026; not submitted or published.** A local proof of a digital monthly sponsorship flow. Strict species/appearance gate proposes candidates, staff review is required for any sponsor replay. Fresh uploads stay isolated. Real video inference, fictional case/payments; two public source streams composited with generated tray tags. The demonstration uses a single CPU detector for a sampled scene, a visual appearance classifier with rejection and continuity checks, and motion-ranked clips. This notebook reuses the identical implementation shipped with the app. It has no credentials or real donors.""")
+ code("""# In Kaggle attach the public reproducibility bundle (extracted folder, not a private dataset).
+ # Kaggle input mounts are read-only; copy the required source/assets to a writable directory.
+ from pathlib import Path
+@@ -42,33 +42,28 @@
+ code("""from benchmark_density import evaluate_density
+ density=evaluate_density()
+ print(json.dumps(density,indent=2))""")
+-md("""## Additional unfamiliar-source challenge (no tuning)
+-Four new licensed clips were downloaded and fixed before evaluation. The model remains unchanged. Treat their association with unrelated sources as a diagnostic assumption. Unexpected matches expose unsafe generalization; no diagnostic highlights are exported. No claim of independent events or a production release guarantee.""")
++md("""## Previously inspected unfamiliar-source development challenge
++Four G0/G1 clips produced 26/185 unexpected accepted candidates under the previous policy. They are now development inputs; the v2 threshold was selected on prior results and species consistency added. No claim of untouched generalized performance.""")
+ code("""from benchmark_sources import evaluate_sources
+ sources=evaluate_sources()
+ print(json.dumps(sources,indent=2))""")
+-md("""## Operating cost (scenario, not measured deployment)
+-Owner sets price; RM20/share and 3–4 sponsors per pet are examples. USD1/pet/month technology and gross funds at least 10× technology are targets. Processing throughput above is measured locally, not a 20-pet validation. Over a 14-hour day and 30 days a 4-fps camera generates 6,048,000 frames. Device power and network are assumed. No commercial claims from a sandbox. Reference payment fee: https://main.billplz.com/pricing (Basic Auto-Deduct 2.3% + RM1.25). Hosting price reference: https://developers.cloudflare.com/workers/platform/pricing/ . FX is an assumed RM4.18/USD. Applicability and fee quote require actual provider approval.""")
+-code("""fps=4
+-frames_month=14*3600*30*fps
+-measured=results['room']['processing_fps']
+-print('Monthly frames at 4 fps/camera:',frames_month)
+-print('Equivalent sequential processing hours at this run throughput:',round(frames_month/measured/3600,1))
+-# Hypothetical one computer and camera per stream (not a hardware recommendation).
+-camera=50; compute=300; useful_months=36
+-power=25*14*30/1000*0.15
+-hosting_storage_network=1.0
+-cost=(camera+compute)/useful_months+power+hosting_storage_network
+-for pets in [10,20]:
+-    print('Camera /',pets,'pets: modeled USD',round(cost,2),'per pet USD',round(cost/pets,2))
+-for avg in [0,1,2,3,3.5,4]:
+-    gross=avg*20;fee=avg*(.023*20+1.25);tech=4.18
+-    print(f'{avg:3} shares/pet: gross RM{gross:6.2f}, fees RM{fee:5.2f}, tech RM{tech:.2f}, remainder RM{gross-fee-tech:6.2f}, gross/tech {gross/tech:.2f}x')
++md("""## Fresh independent-source photographs
++Ten separately published CC BY 4.0 source photos, locked before first evaluation, compare legacy and strict policies on identical detector proposals. Presumed unfamiliar sources, not a verified registry or temporal identity test. No post-test tuning. Missing detections do not demonstrate successful rejection.""")
++code("""from benchmark_fresh import evaluate_fresh
++fresh=evaluate_fresh()
++print(json.dumps({k:v for k,v in fresh.items() if k!='rows'},indent=2))
++for row in fresh['rows']:
++    print(row['source'],row['candidates'],row['legacy_unexpected_matches'],row['strict_unexpected_matches'],row['guard_status'])
+ """)
++md("""## Operating costs per 1,000 MAU: scenarios, not forecasts
++All amounts hypothetical except local CPU elapsed times. Real occupancy, conversion, energy, staff pay/time, connectivity and payment approval are unmeasured. A $1 per pet-month technology target may fail at low occupancy. The strict policy trades coverage for fewer false accepts; staff reviews every released candidate.""")
++code("""from economics import evaluate_economics
++economics=evaluate_economics()
++print(json.dumps(economics,indent=2))""")
+ md("""## Limitations and follow-up
+ - No real shelter footage, enrollment from different days, real 10–20 distinct-animal simultaneous load, energy measurement, semantic yawn/play labels, frame-level privacy ground truth or causal funding results. Image background can contribute to matching. Do not claim a safety guarantee from zero observed wrong IDs.
+ - Review real joint footage, collect independently documented labels, test unknown animals and occlusion, then time employee review. Recheck real donor/share economics across all pets, including zero-support pets, cost and allocation.
+-- No real payments, live production feed or actual deployment. Instructions in README.md. Full submission requires a working public demo, public notebook, public repo, media attachments and video <=3 minutes. Owner confirms rules acceptance; formal submission and publication of this revision remain unauthorized.
++- No real payments, live production feed or actual deployment. Sponsor release is a sandbox-only staff-reviewed gate, not a production authentication claim. Instructions in README.md. Full submission requires a working public demo, public notebook, public repo, media attachments and video <=3 minutes. Owner confirms rules acceptance; formal submission and publication of this revision remain unauthorized.
+ """)
+ # Execute same cells using the local environment and capture reproducible outputs.
+ os.chdir(root);env={'__name__':'__notebook__'}
+--- a/care-sponsor/make_walkthrough.py
++++ /dev/null
+@@ -1,62 +0,0 @@
+-"""Create a captioned walkthrough from tested UI screenshots and actual output clips."""
+-from pathlib import Path
+-from PIL import Image,ImageDraw,ImageFont,ImageOps
+-import subprocess as sp, tempfile, textwrap
+-R=Path(__file__).resolve().parent
+-W,H=1280,720; bg='#133a31';cream='#f1f3ec';accent='#f1b875';white='#fffdf7'
+-font='/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf'; bold='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
+-def f(s,b=False):return ImageFont.truetype(bold if b else font,s)
+-def txt(d,xy,text,size,color=white,b=False):d.text(xy,text,font=f(size,b),fill=color)
+-def wrap(d,xy,text,n,size=27,color=white):
+- x,y=xy
+- for t in textwrap.wrap(text,n):
+-  txt(d,(x,y),t,size,color);y+=size+9
+- return y
+-def fit(im,box):
+- return ImageOps.contain(im,box,Image.Resampling.LANCZOS)
+-def frame(title,subtitle,shot=None,body=None):
+- im=Image.new('RGB',(W,H),bg);d=ImageDraw.Draw(im)
+- txt(d,(36,22),'CARE SPONSOR   /   AI FUR GOOD',23,accent,True)
+- txt(d,(36,59),title,40,white,True)
+- if shot:
+-  pic=fit(Image.open(shot).convert('RGB'),(940,535))
+-  im.paste(pic,((W-pic.width)//2,116))
+- else:
+-  if body:
+-   y=145
+-   for line in body:
+-    y=wrap(d,(48,y),line,70,30)+22
+- txt(d,(36,672),subtitle,19,cream)
+- return im
+-def ff(args):sp.run(['ffmpeg','-hide_banner','-loglevel','error','-y',*map(str,args)],check=True)
+-with tempfile.TemporaryDirectory() as tmp:
+- T=Path(tmp);parts=[]
+- def still(im,duration):
+-  p=T/f'{len(parts)}.png';out=T/f'{len(parts)}.mp4';im.save(p)
+-  ff(['-loop','1','-i',p,'-t',duration,'-vf','fps=25','-c:v','libx264','-preset','fast','-crf','22','-pix_fmt','yuv420p','-threads','2',out]);parts.append(out)
+- def footage(src,title,caption,seconds):
+-  im=frame(title,caption);p=T/f'{len(parts)}.png';out=T/f'{len(parts)}.mp4';im.save(p)
+-  ff(['-loop','1','-i',p,'-stream_loop','-1','-i',src,'-filter_complex',"[1:v]scale=1040:500:force_original_aspect_ratio=decrease,fps=25[v];[0:v][v]overlay=(W-w)/2:126+(500-h)/2",'-t',seconds,'-c:v','libx264','-preset','fast','-crf','21','-pix_fmt','yuv420p','-an','-threads','2',out]);parts.append(out)
+- cover=Image.new('RGB',(W,H),bg);d=ImageDraw.Draw(cover)
+- pic=ImageOps.fit(Image.open(R/'assets/black.jpg').convert('RGB'),(580,620))
+- cover.paste(pic,(660,50))
+- txt(d,(48,70),'AI FUR GOOD  /  COMPETITION PROTOTYPE',19,accent,True)
+- txt(d,(48,155),'Care Sponsor',60,white,True)
+- wrap(d,(48,255),'See the pet you help thrive.',21,45)
+- wrap(d,(48,410),'Monthly care. Personal video. Daily treat and play.',31,29,cream)
+- txt(d,(48,640),'Recorded simulation · Real CPU vision',21,accent,True)
+- cover.save(R/'Cover.jpg',quality=94)
+- still(cover,6)
+- S=R/'results/screens'
+- still(frame('Choose a pet, support monthly','Actual tested UI · fictional profiles and prices',S/'01-home.png'),7)
+- footage(R/'assets/room.mp4','One shared camera, two enrolled pets','Actual licensed footage, composited with virtual fixed tray tags; not a live shelter feed',12)
+- still(frame('Run the real AI on a CPU','Actual AI run · visual matching, uncertainty rejection and silent motion clips',S/'03-ai.png'),7)
+- footage(R/'results/room/1.mp4','Noor’s selected motion highlight','Actual AI output · crop held if subject is uncertain · no sound',5)
+- footage(R/'results/room/2.mp4','Luna’s selected motion highlight','Actual AI output · motion is not a semantic behavior or emotion label',5)
+- still(frame('Only the supported pet has a replay','Actual UI snapshot · simulated sponsor entitlement, not production authentication',S/'02-sponsor.png'),6)
+- still(frame('Adoption ends support, not the connection','Actual UI snapshot · old support cancelled; a new record can reuse the tray tag',S/'04-adoption.png'),6)
+- still(frame('The shelter controls monthly pricing','Actual calculator · USD1/pet/month target and 3–4 sponsors are assumptions',S/'05-economics.png'),7)
+- still(frame('Measured results, not a promise','Small correlated frame-level proxy; same two cats and backgrounds',body=['Later five-second synthetic challenge: 28 / 40 expected animal-frames accepted, zero observed wrong among accepted.','Fixed nearest-tray baseline: 11 / 31 wrong assignments.','Two unfamiliar clips, 48 sampled frames each: zero accepted subjects.','No real shelter or 10–20-pet load validation.']),12)
+- still(frame('Prototype, not a deployed shelter system','Source credits and licenses are included in MEDIA.md',body=['No real payments, cameras, microphones or physical fulfillment.','Media: Dzkouslavia (CC0), Learnerktm, Joaquim Baeta and Nesnad (CC BY 4.0). Derived excerpts and crops; some clips composited.','OpenCV Zoo NanoDet — Apache-2.0.','Demo assembled from actual tested UI screenshots and real recorded model outputs.']),9)
+- manifest=T/'list.txt';manifest.write_text(''.join(f"file '{p}'\n" for p in parts))
+- ff(['-f','concat','-safe','0','-i',manifest,'-c','copy','-movflags','+faststart',R/'Walkthrough.mp4'])
+--- a/care-sponsor/tests/browser_walk.py
++++ /dev/null
+@@ -1,35 +0,0 @@
+-"""Local desktop/mobile walkthrough, captured from actual running app."""
+-from playwright.sync_api import sync_playwright
+-from pathlib import Path
+-import json
+-base='http://127.0.0.1:8765'
+-p=Path('results/screens');p.mkdir(parents=True,exist_ok=True)
+-with sync_playwright() as pw:
+-    browser=pw.chromium.launch(executable_path=__import__('os').environ.get('CHROMIUM_PATH','/usr/bin/chromium'),headless=True,args=['--no-sandbox','--disable-dev-shm-usage'])
+-    page=browser.new_page(viewport={'width':1440,'height':950},device_scale_factor=1)
+-    errors=[];page.on('pageerror',lambda e:errors.append(str(e)))
+-    page.goto(base);page.get_by_role('heading',name='Noor').wait_for()
+-    page.screenshot(path=p/'01-home.png')
+-    page.get_by_role('button',name='Sponsor · RM 20.00/mo').first.click()
+-    page.get_by_role('button',name='Simulate success').click()
+-    page.get_by_text('Your monthly total · RM 20.00').wait_for()
+-    page.get_by_role('button',name='Run AI analysis').click()
+-    page.get_by_text('Completed 39 sampled frames.',exact=False).wait_for(timeout=90000)
+-    page.locator('#pets').scroll_into_view_if_needed();page.screenshot(path=p/'02-sponsor.png')
+-    page.locator('#run').scroll_into_view_if_needed();page.screenshot(path=p/'03-ai.png')
+-    page.locator('#actor').select_option('B');page.get_by_text('Your monthly total · RM 0.00').wait_for()
+-    assert page.locator('#pets video').count()==0
+-    page.locator('#actor').select_option('A');page.get_by_text('Your monthly total · RM 20.00').wait_for()
+-    page.get_by_text('Staff controls').click()
+-    page.on('dialog',lambda d:d.accept())
+-    page.get_by_role('button',name='Mark Noor adopted').click()
+-    page.get_by_role('heading',name='New arrival 3').wait_for()
+-    page.locator('#pets').scroll_into_view_if_needed();page.screenshot(path=p/'04-adoption.png')
+-    assert page.locator('#pets video').count()==0
+-    page.locator('#economics').scroll_into_view_if_needed();page.screenshot(path=p/'05-economics.png')
+-    m=browser.new_page(viewport={'width':390,'height':844},device_scale_factor=1,is_mobile=True,has_touch=True)
+-    m.goto(base);m.get_by_role('heading',name='Noor').wait_for();m.screenshot(path=p/'06-mobile.png')
+-    assert m.evaluate('document.documentElement.scrollWidth <= innerWidth+1')
+-    assert not errors,errors
+-    print(json.dumps({'desktop':'PASS','mobile_layout':'PASS','js_errors':errors}))
+-    browser.close()
+--- a/care-sponsor/tests/test_app.py
++++ b/care-sponsor/tests/test_app.py
+@@ -1,62 +1,77 @@
+-"""Local smoke test. Real inference plus sandbox entitlements."""
++"""Run from any directory. Actual CPU inference and sandbox state invariants."""
+ import time,uuid,json,sys
+ from pathlib import Path
+-ROOT=Path(__file__).resolve().parents[1]
+-sys.path.insert(0,str(ROOT))
++ROOT=Path(__file__).resolve().parents[1];sys.path.insert(0,str(ROOT))
+ from fastapi.testclient import TestClient
+ from app import app
+-c=TestClient(app);other=TestClient(app)
++c=TestClient(app);other=TestClient(app);checks=[]
++def check(name,condition):
++    assert condition,name
++    checks.append(name)
+ def act(kind,**kw):
+     return c.post('/api/action',json={'kind':kind,'nonce':kw.pop('nonce',uuid.uuid4().hex),**kw})
+ def wait():
+-    for _ in range(200):
++    for _ in range(300):
+         x=c.get('/api/progress').json()
+         if not x['running']:return x['state']
+-        time.sleep(.3)
++        time.sleep(.2)
+     raise AssertionError('timed out')
+ def main():
+-    assert c.get('/').status_code==200
+-    assert other.get('/').status_code==200
+-    assert act('sponsor',pet='1',confirm=20,fail=True).json()['subs']['A']==[]
++    check('sessions open',c.get('/').status_code==200 and other.get('/').status_code==200)
++    check('failed payment no entitlement',act('sponsor',pet='2',confirm=20,fail=True).json()['subs']['A']==[])
+     n=uuid.uuid4().hex
+-    assert act('sponsor',nonce=n,pet='1',confirm=20).json()['subs']['A']==['1']
+-    assert len(act('sponsor',nonce=n,pet='1',confirm=20).json()['ledger'])==2
+-    assert act('sponsor',pet='2',confirm=36).json()['total']==36
+-    assert c.post('/api/analyze',json={'sample':'room'}).status_code==200
+-    s=wait();r=s['results'];assert r['status']=='complete',r
+-    assert len(r['highlights'])==2,r
+-    u='/api/clip/'+r['run']+'/1'
+-    assert c.get(u).status_code==200
+-    assert other.get(u).status_code==403
+-    assert act('actor',value='B').status_code==200
+-    assert c.get(u).status_code==403
+-    assert act('sponsor',pet='1',confirm=20).status_code==200
+-    assert c.get(u).status_code==200
+-    assert act('actor',value='A').status_code==200
+-    s=act('adopt',pet='1').json()
+-    assert s['total']==18 and s['pets']['1']['status']=='adopted'
+-    assert s['pets']['3']['tag']==1
+-    assert c.get(u).status_code==403
+-    assert act('actor',value='B').json()['total']==0
+-    assert c.get(u).status_code==403
+-    assert act('sponsor',pet='3',confirm=20).status_code==200
+-    assert c.get('/api/clip/'+r['run']+'/3').status_code==403
+-    assert act('cancel',pet='3').json()['total']==0
+-    assert act('reset').status_code==200
+-    # Test fresh uploaded clip. A real source with swapped positions; no fabricated metadata.
++    check('sponsor Luna',act('sponsor',nonce=n,pet='2',confirm=20).json()['subs']['A']==['2'])
++    check('idempotency',len(act('sponsor',nonce=n,pet='2',confirm=20).json()['ledger'])==2)
++    check('multi-pet price',act('sponsor',pet='1',confirm=36).json()['total']==36)
++    check('analysis accepted',c.post('/api/analyze',json={'sample':'room'}).status_code==200)
++    r=wait()['results'];check('real room inference',r['status']=='complete' and r['frames']==39 and '2' in r['highlights'])
++    check('Noor held under species guard','1' not in r['highlights'])
++    run=r['run'];u='/api/clip/'+run+'/2';review='/api/reviewclip/'+run+'/2'
++    check('pending clip denied',c.get(u).status_code==403)
++    check('sponsor cannot review',act('review',run=run,pet='2',decision='approved',identity_confirmed=True,privacy_confirmed=True).status_code==403)
++    check('sponsor cannot access staff candidate',c.get(review).status_code==403)
++    check('sponsor cannot adopt',act('adopt',pet='2').status_code==403)
++    check('staff role',act('actor',value='staff').status_code==200)
++    check('staff preview',c.get(review).status_code==200)
++    check('staff gets no sponsor playback',c.get(u).status_code==403)
++    check('attestation required',act('review',run=run,pet='2',decision='approved',identity_confirmed=True).status_code==409)
++    check('approve candidate',act('review',run=run,pet='2',decision='approved',identity_confirmed=True,privacy_confirmed=True).status_code==200)
++    check('no clip for held pet',act('review',run=run,pet='1',decision='approved',identity_confirmed=True,privacy_confirmed=True).status_code==409)
++    check('staff logs care',act('care',pet='2',value='recorded').json()['care_log']['12:00:2']=='recorded')
++    check('staff unsuitable alternative',act('care',pet='1',value='not_applicable').json()['care_log']['12:00:1']=='not_applicable')
++    act('actor',value='A')
++    check('approved and subscribed',c.get(u).status_code==200)
++    check('other session denied',other.get(u).status_code==403)
++    check('sponsor cannot record care',act('care',pet='2',value='recorded').status_code==403)
++    act('actor',value='B')
++    check('unsubscribed denied',c.get(u).status_code==403)
++    act('sponsor',pet='2',confirm=20)
++    check('same pet shared clip',c.get(u).status_code==200)
++    act('actor',value='staff')
++    check('staff revoke',act('review',run=run,pet='2',decision='held').status_code==200)
++    act('actor',value='B')
++    check('hold revokes both',c.get(u).status_code==403)
++    act('actor',value='staff')
++    act('review',run=run,pet='2',decision='approved',identity_confirmed=True,privacy_confirmed=True)
++    check('staff adopts',act('adopt',pet='2').status_code==200)
++    check('stale approval denied',act('review',run=run,pet='2',decision='approved',identity_confirmed=True,privacy_confirmed=True).status_code==409)
++    act('actor',value='A');s=c.get('/api/state').json()
++    check('remaining price preserved',s['total']==18 and s['pets']['2']['status']=='adopted' and s['pets']['3']['tag']==2)
++    check('old clip revoked',c.get(u).status_code==403)
++    act('actor',value='B');check('all subscriptions ended',c.get('/api/state').json()['total']==0)
++    act('sponsor',pet='3',confirm=20);check('new arrival cannot inherit old clip',c.get('/api/clip/'+run+'/3').status_code==403)
++    check('cancel support',act('cancel',pet='3').json()['total']==0)
++    act('reset')
+     with (ROOT/'assets/holdout.mp4').open('rb') as f:
+         response=c.post('/api/upload',files={'file':('new-room.mp4',f,'video/mp4')})
+-    assert response.status_code==200,response.text
+-    if response.status_code==200:
+-        up=response.json()
+-        assert c.post('/api/analyze',json={'sample':'upload','upload':up['upload'],'indices':list(range(min(2,len(up['pets']))) )}).status_code==200
+-        ss=wait();assert ss['results']['status']=='complete',ss
+-        fresh=ss['results']
+-        assert fresh['source']=='upload' and ss['room_result'] is None
+-        assert c.get('/api/clip/'+fresh['run']+'/1').status_code==403
+-        detail='fresh uploaded clip analyzed '+str(fresh['frames'])+' sampled frames; '+str(len(fresh['highlights']))+' diagnostic outputs'
++    check('valid fresh file inspected',response.status_code==200)
++    up=response.json();check('fresh input analysis starts',c.post('/api/analyze',json={'sample':'upload','upload':up['upload'],'indices':list(range(min(2,len(up['pets']))))}).status_code==200)
++    ss=wait();fresh=ss['results'];check('actual fresh diagnostics',fresh['status']=='complete' and fresh['frames']>0 and fresh['source']=='upload' and ss['room_result'] is None)
++    check('fresh not sponsor playback',c.get('/api/clip/'+fresh['run']+'/1').status_code==403)
++    act('actor',value='staff')
++    check('fresh cannot be approved for sponsor',act('review',run=fresh['run'],pet='1',decision='approved',identity_confirmed=True,privacy_confirmed=True).status_code==409)
+     bad=c.post('/api/upload',files={'file':('invalid.mp4',b'not an mp4','video/mp4')})
+-    assert bad.status_code==422,bad.text
+-    result={'status':'PASS','scope':'local API simulation; not production auth','main_run':r,'fresh':detail,'checks':['failed payment no entitlement','idempotency','multi-pet price','model run','same pet shared clip','separate viewer denied','different session denied','adoption stops all subscriptions and reuses tag','remaining discount preserved','old clips revoked','new arrival cannot inherit old clips','cancel','fresh input isolated','invalid video rejected']}
+-    (ROOT/'results/api_test.json').write_text(json.dumps(result,indent=2));print(json.dumps({k:v for k,v in result.items() if k!='main_run'},indent=2))
++    check('invalid video rejected',bad.status_code==422)
++    result={'status':'PASS','scope':'local sandbox; role simulation, not production auth','checks':checks,'count':len(checks),'room_frames':r['frames'],'room_candidates':list(r['highlights']),'fresh_frames':fresh['frames'],'fresh_diagnostic_highlights':len(fresh['highlights'])}
++    (ROOT/'results/api_test.json').write_text(json.dumps(result,indent=2));print(json.dumps(result,indent=2))
+ if __name__=='__main__':main()
+--- a/care-sponsor/vision.py
++++ b/care-sponsor/vision.py
+@@ -11,6 +11,15 @@
+ MIN_CONF=.27
+ MAX_DIST=.52
+ MIN_MARGIN=.07
++STRICT_DIST=.22
++STRICT_MARGIN=.20
++# Final development threshold after inspecting v0.1/G0G1 development counts.
++# New challenge photos are locked before evaluating this policy.
++class ReferenceBank(dict):
++    def __init__(self,*args, species=None, **kwargs):
++        super().__init__(*args,**kwargs)
++        self.species=species or {}
++
+ MIN_RUN=6  # 1.5 seconds of individually checked output frames
+ 
+ def box_overlap(a,b):
+@@ -106,18 +115,23 @@
+     pets=sorted([a for a in d if a['class']!='person' and a['score']>=MIN_CONF],key=lambda a:a['box'][0])
+     if not pets:raise ValueError('No confident animal in enrollment frame')
+     if indices is None:indices=list(range(min(2,len(pets))))
+-    refs={}
++    refs=ReferenceBank()
+     for i,j in enumerate(indices):
+         if j<0 or j>=len(pets):raise ValueError('Invalid animal selection')
+         refs[str(i+1)]=[descriptor(frame,pets[j]['box'])]
++        refs.species[str(i+1)]=pets[j]['class']
+     return refs,pets,frame
+ 
+-def match_frame(f,det,refs,prev):
++def match_frame(f,det,refs,prev,policy="guarded"):
+     ts=tags(f);rows=[]
+     pets=[a for a in det if a['class']!='person']
+     for a in pets:
+         b=a['box'];q=descriptor(f,b)
+         name,d,gap=nearest(q,refs)
++        # Retain the legacy candidate for audit rather than hiding suppressed rows.
++        # Species comes from the enrolled profile, not the nearest tray.
++        strict = policy=='guarded'
++        species = getattr(refs,'species',{}).get(name)
+         # B0 simply nearest marker (no authority to identify animal)
+         base=str(min(ts,key=lambda n:np.linalg.norm(center(b)-ts[n]))) if ts else None
+         # Reject a low-confidence or overlapping detection; re-detect every output frame.
+@@ -126,8 +140,10 @@
+         if a['score']<MIN_CONF:why='low detector confidence'
+         elif overlap:why='another detected subject intersects crop'
+         elif name is None:why='appearance uncertain'
++        elif strict and (species is None or species!=a['class']):why='species mismatch or unknown'
++        elif strict and (d>STRICT_DIST or gap<STRICT_MARGIN):why='strict open-set hold'
+         elif name in prev and np.linalg.norm(center(b)-center(prev[name]))>max(f.shape[:2])*.24:why='discontinuous track'
+-        rows.append({'box':b,'id':name,'baseline':base,'distance':round(d,4),'margin':round(gap,4),'status':why,'score':a['score']})
++        rows.append({'box':b,'id':name,'baseline':base,'distance':round(d,4),'margin':round(gap,4),'status':why,'score':a['score'],'class':a['class']})
+     for row in rows:
+         if row['id'] is not None and sum(other['id']==row['id'] for other in rows)>1: row['status']='duplicate identity candidate'
+     return rows
+@@ -167,12 +183,12 @@
+     cmd=['ffmpeg','-nostdin','-loglevel','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{SIZE}x{SIZE}','-r',str(fps),'-i','-','-an','-map_metadata','-1','-c:v','libx264','-pix_fmt','yuv420p','-movflags','+faststart',str(output)]
+     subprocess.run(cmd,input=b''.join(f.tobytes() for f in images),check=True,timeout=30)
+ 
+-def analyze(path,detector,refs,outdir,limit=30,skip_before=0,write_clips=True):
++def analyze(path,detector,refs,outdir,limit=30,skip_before=0,write_clips=True,policy='guarded'):
+     t0=time.perf_counter();outdir=Path(outdir);outdir.mkdir(parents=True,exist_ok=True)
+     history={k:[] for k in refs};events=[];prev={};count=0
+     for t,f in frames(path,limit):
+         if t<skip_before:continue
+-        d=detector.detect(f);rows=match_frame(f,d,refs,prev);prev={}
++        d=detector.detect(f);rows=match_frame(f,d,refs,prev,policy=policy);prev={}
+         for row in rows:
+             if row['status']!='accepted':continue
+             ident=row['id'];prev[ident]=row['box']
+@@ -185,4 +201,4 @@
+         if write_clips:encode_clip(outdir/f'{ident}.mp4',[i['img'] for i in seq])
+         highlights[ident]={'start':round(seq[0]['t'],2),'end':round(seq[-1]['t']+1/FPS,2),'frames':len(seq),'motion':round(motion,4),'file':f'{ident}.mp4'}
+     dt=time.perf_counter()-t0
+-    return {'model':detector.variant,'frames':count,'seconds':round(dt,3),'fps_processed':round(count/max(dt,.001),2),'accepted':{k:len(v) for k,v in history.items()},'highlights':highlights,'events':events}
++    return {'model':detector.variant,'policy':policy,'frames':count,'seconds':round(dt,3),'fps_processed':round(count/max(dt,.001),2),'accepted':{k:len(v) for k,v in history.items()},'highlights':highlights,'events':events}
+--- a/care-sponsor/web/index.html
++++ b/care-sponsor/web/index.html
+@@ -1,15 +1,16 @@
+ <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Care Sponsor | A little care every day</title><style>
+ :root{--bg:#f5f6f2;--card:#fff;--ink:#163b30;--muted:#5a7067;--orange:#e8a06a;--line:#dfe5dd;--green:#23664d}*{box-sizing:border-box}body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0;background:var(--bg);color:var(--ink)}header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:2}header section{max-width:1120px;margin:auto;padding:13px 22px;display:flex;justify-content:space-between;align-items:center;gap:12px}button,input,select{font:inherit}button{background:var(--green);color:white;border:none;border-radius:12px;padding:11px 16px;font-size:14px;font-weight:650;cursor:pointer;min-height:42px}button:hover{filter:brightness(.95)}button:disabled{opacity:.45;cursor:wait}.outline{color:var(--ink);background:#fff;border:1px solid var(--line)}.small{padding:7px 10px;min-height:35px;font-size:12px}.brand{font-size:22px;font-weight:800;letter-spacing:-.9px}.brand span{color:#d88653}.shell{max-width:1120px;margin:auto;padding:18px 22px 60px}.hero{background:#193e33;color:#fff;border-radius:24px;padding:30px 34px;display:grid;grid-template-columns:1.2fr .8fr;gap:25px;align-items:center;overflow:hidden}.hero img{width:100%;height:230px;object-fit:cover;border-radius:18px}.hero h1{font-size:clamp(30px,5vw,53px);line-height:1.06;letter-spacing:-1.9px;margin:12px 0}.hero p{max-width:440px;color:#dbe8de;line-height:1.55}.pill{display:inline-block;border-radius:20px;padding:6px 10px;font-size:12px;background:#dce9d9;color:var(--ink);font-weight:650}.notice{font-size:13px;color:var(--muted);line-height:1.55}.sectiontitle{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:25px}h2{margin:6px 0;font-size:23px;letter-spacing:-.6px}h3{margin:3px 0;font-size:20px;letter-spacing:-.4px}p{line-height:1.5}.columns{display:grid;grid-template-columns:1fr 1fr;gap:16px}.card{background:white;border:1px solid var(--line);border-radius:20px;padding:18px}.pet{padding:0;overflow:hidden}.petimage{width:100%;height:180px;object-fit:cover;background:#d5e3d8}.petbody{padding:17px}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}.bar{height:8px;background:#ecf0ea;border-radius:8px;overflow:hidden;margin:12px 0}.bar span{display:block;height:100%;background:#75aa82}.subtle{background:#edf3ea;border-radius:14px;padding:14px;margin:12px 0}.video{width:100%;max-height:310px;object-fit:contain;background:#142a24;border-radius:13px}.money{font-size:26px;font-weight:800}.fine{font-size:12px;color:var(--muted)}.lab{border-top:1px solid var(--line);padding-top:17px;margin-top:24px}.controls{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}.input{border:1px solid #cbd8cc;border-radius:10px;min-height:42px;padding:9px;background:white;color:var(--ink);max-width:100%}.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:13px 0}.kpi{padding:13px;background:#edf3ea;border-radius:12px}.kpi b{display:block;font-size:22px}.warn{padding:12px;background:#fcf2e1;color:#734a21;border-radius:10px;font-size:13px}.status{padding:10px;background:#e9f2e9;border-radius:10px;font-size:14px;min-height:42px}.tabs button[aria-pressed=true]{background:var(--green);color:white}.tabs button[aria-pressed=false]{background:white;color:var(--ink);border:1px solid var(--line)}.meter{display:flex;height:12px;border-radius:8px;overflow:hidden;background:#e0e8e0;margin:12px 0}.meter div{background:#749c81}.meter div:first-child{background:#e2ae76}.meter div:last-child{background:#377a58}details summary{cursor:pointer;font-weight:700;padding:6px 0}.footer{margin:26px 0 0;font-size:12px;color:var(--muted);line-height:1.5}a{color:var(--green)}label{font-size:13px;font-weight:650}dialog{border:1px solid var(--line);border-radius:20px;padding:24px;max-width:400px;width:92%;color:var(--ink)}dialog::backdrop{background:#163b3099}@media(max-width:720px){.hero{grid-template-columns:1fr;padding:23px}.hero img{height:155px}.columns{grid-template-columns:1fr}.shell{padding:12px 14px 40px}header section{padding:10px 14px}.kpis{grid-template-columns:1fr 1fr}.brand{font-size:19px}.petimage{height:180px}}
+-</style></head><body><header><section><div class="brand">care<span>·</span>sponsor</div><div class="row"><span class="pill">SIMULATION</span><select class="input" id="actor" aria-label="Sandbox viewer"><option value="A">Sponsor A</option><option value="B">Sponsor B</option></select></div></section></header><main class="shell">
+-<div class="hero"><div><span class="pill">A little care, every day</span><h1>See the pet you help thrive.</h1><p>Share a monthly care contribution, catch their daily moments and help another animal feel at home.</p><button onclick="document.getElementById('pets-title').scrollIntoView({behavior:'smooth'})" style="background:#f3bc91;color:#263a2d">Meet the pets</button></div><img src="/samples/black.jpg" alt="Black cat walking through grass"></div>
++.replay{margin:12px 0}.replay button{margin-top:8px}.review-panel .subtle{margin:8px 0}.subtle label{margin:8px 0}.subtle button{margin-right:6px;margin-top:5px}#care-records .subtle{flex:1;min-width:180px}#review-panel h3{margin-top:15px}#scenario select{display:block;width:100%;margin:4px 0 8px}#scenario-result p{margin:8px 0}#review-panel .subtle{border:1px solid var(--line)}[hidden]{display:none!important}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #cb8748;outline-offset:3px}@media(max-width:450px){header .pill{display:none}header section{gap:8px}.hero h1{font-size:32px}.hero p{font-size:14px}.card{padding:14px}.pet{padding:0}.input{min-width:0}.kpis{grid-template-columns:1fr 1fr}}
++</style></head><body><header><section><div class="brand">care<span>·</span>sponsor</div><div class="row"><span class="pill">SIMULATION</span><select class="input" id="actor" aria-label="Sandbox viewer"><option value="A">Sponsor A</option><option value="B">Sponsor B</option><option value="staff">Staff (demo)</option></select></div></section></header><main class="shell">
++<div class="hero"><div><span class="pill">A little care, every day</span><h1>A little care. A closer connection.</h1><p>Support a rescue pet monthly. Watch short, staff-approved moments and see its care routine.</p><button onclick="document.getElementById('pets-title').scrollIntoView({behavior:'smooth'})" style="background:#f3bc91;color:#263a2d">Meet the pets</button></div><img src="/samples/black.jpg" alt="Black cat walking through grass"></div>
+ <p class="notice">Competition prototype · Fictional pets and shelter · No payments collected · Sample footage is licensed public media.</p>
+ <div class="sectiontitle" id="pets-title"><h2>Choose your pet</h2><div class="fine" id="monthly"></div></div>
+ <div id="pets" class="columns"></div>
+-<div class="sectiontitle"><h2>Daily Treat &amp; Play</h2><span class="pill">Malaysia time</span></div><div class="card"><div class="row between"><div><h3 id="clock-label">12:00 · Care window</h3><p class="notice">Silent camera replay. Staff decides feeding and play for every pet. No food or service is purchased by a click.</p></div><div class="row tabs" id="clock"><button class="small" data-clock="12:00">12:00</button><button class="small" data-clock="17:30">17:30</button></div></div><div id="progress-summary" class="subtle"></div></div>
++<div class="sectiontitle"><h2>Daily Treat &amp; Play</h2><span class="pill">Malaysia time</span></div><div class="card"><div class="row between"><div><h3 id="clock-label">12:00 · Care window</h3><p class="notice">Silent camera replay. All pets receive appropriate food and care, sponsored or not. Extra treats and play are recorded only when suitable; no care is withheld.</p></div><div class="row tabs" id="clock"><button class="small" data-clock="12:00">12:00</button><button class="small" data-clock="17:30">17:30</button></div></div><div id="progress-summary" class="subtle"></div><div id="care-records" class="row"></div></div>
+ <div class="sectiontitle lab"><div><h2>Camera &amp; AI lab</h2><div class="fine">Judge and staff sandbox · real model on new inputs</div></div><button id="reset" class="outline small">Reset sandbox</button></div>
+ <div class="columns"><div class="card"><h3>Camera input</h3><p class="notice">Public source preview. The shared room is a labeled composite with virtual tray tags, not a live shelter.</p><select id="source" class="input" aria-label="Source"><option value="room">Two-pet composite · swap test</option><option value="cats">Two cats · real overlap challenge</option><option value="puppies">Puppies · real challenge</option><option value="upload">Upload a new clip</option></select><video id="sample" class="video" src="/samples/room.mp4" controls muted playsinline preload="metadata"></video><div id="upload-box" hidden><label>Upload a clip up to 30 MB (first 30 s)</label><input class="input" type="file" id="file" accept="video/*"><button id="upload" class="outline">Inspect first frame</button><img id="preview" style="width:100%;border-radius:10px" hidden><div class="row" id="choices"></div><p class="fine">Select 1 or 2 visible pets in left-to-right order. New clip enrollment reviews only its starting frame. Use media you have permission to process. Local demonstration only.</p></div><button id="run" style="width:100%;margin-top:12px">Run AI analysis</button></div>
+-<div class="card"><h3>Analysis evidence</h3><p class="notice">NanoDet detection, visual nearest-neighbor matching, continuity checks, AprilTag comparison and motion scoring. Clip decisions come from the current video.</p><div class="status" id="status" role="status">Ready to analyze source.</div><div id="evidence"></div><div class="warn">This prototype detects visually distinctive motion. Semantic yawn, smile and play classification, missed subjects and privacy in real shelters require further validation. Uncertain candidates are held.</div><details><summary>Staff controls</summary><p class="notice">Mark adoption, stop renewal and revoke access. The freed tag is reassigned to a new fictional pet.</p><div class="row" id="adopt-buttons"></div></details></div></div>
+-<div class="sectiontitle"><h2>Funding calculator</h2><span class="pill">Owner sets price</span></div><div class="card"><div class="columns"><div><label>Example price per share (RM/month)</label><input type="number" min="1" max="100" id="price" class="input" style="width:100%"><label>Multi-pet discount (%)</label><input type="number" min="0" max="50" id="discount" class="input" style="width:100%"><button id="setprice" class="outline small" style="margin-top:8px">Apply example pricing</button><p class="fine">Cancel current mock subscriptions before changing base price.</p></div><div><label>Average sponsors per pet <b id="avg-label">3.5</b></label><input type="range" min="0" max="6" step=".5" value="3.5" id="avg" style="width:100%"><label>Technology cost (USD/pet/month) <b id="cost-label">1.00</b></label><input type="range" min=".25" max="3" step=".25" value="1" id="cost" style="width:100%"><div id="economics"></div></div></div><p class="fine">Illustrative 4.18 RM/USD, 2.3% + RM1.25 fee per single-share monthly charge, before care and other operating costs. 10× funding target versus technology cost. Discounts and shared billing affect actual fees.</p><details><summary>Mock transaction log</summary><div id="ledger" class="fine"></div></details></div>
++<div class="card"><h3>Analysis evidence</h3><p class="notice">NanoDet detection, species-aware conservative matching, continuity checks, AprilTag comparison and motion scoring. Clip decisions come from the current video.</p><div class="status" id="status" role="status">Ready to analyze source.</div><div id="evidence"></div><div class="warn">This prototype detects visually distinctive motion. Semantic yawn, smile and play classification, missed subjects and privacy in real shelters require further validation. Uncertain candidates are held. AI does not identify an animal perfectly. No sponsor replay until staff confirms identity and privacy.</div><div id="review-panel"></div><details id="staff-operations"><summary>Staff controls</summary><p class="notice">Mark adoption, stop renewal and revoke access. The freed tag is reassigned to a new fictional pet.</p><div class="row" id="adopt-buttons"></div></details></div></div>
++<div class="sectiontitle"><h2>Funding calculator</h2><span class="pill">Owner sets price</span></div><div class="card"><div class="columns"><div><label for="price">Example price per share (RM/month)</label><input type="number" min="1" max="100" id="price" class="input" style="width:100%"><label for="discount">Multi-pet discount (%)</label><input type="number" min="0" max="50" id="discount" class="input" style="width:100%"><button id="setprice" class="outline small" style="margin-top:8px">Apply example pricing</button><p class="fine">Only Staff mode can change example pricing; cancel active subscriptions first.</p></div><div><label>Average sponsors per pet <b id="avg-label">3.5</b></label><input type="range" min="0" max="6" step=".5" value="3.5" id="avg" style="width:100%"><label>Technology cost (USD/pet/month) <b id="cost-label">1.00</b></label><input type="range" min=".25" max="3" step=".25" value="1" id="cost" style="width:100%"><div id="economics"></div></div></div><p class="fine">Illustrative 4.18 RM/USD, 2.3% + RM1.25 fee per single-share monthly charge, before care and other operating costs. 10× funding target versus technology cost. Discounts and shared billing affect actual fees.</p><div class="subtle" id="scenario"><h3>1,000 monthly active users</h3><p class="fine">Scenario only: 100 eligible pets, one RM contribution per converted user. Cameras are hypothetical; 10–20 distinct pets per camera are not validated.</p><div class="columns"><div><label for="occupancy">Assumed pets per camera</label><select id="occupancy" class="input"><option value="2">2</option><option value="5">5</option><option value="10" selected>10</option><option value="20">20</option></select><label for="hours">Camera operating hours/day</label><select id="hours" class="input"><option>8</option><option selected>14</option><option>24</option></select></div><div><label for="conversion">Sponsors as % of MAU</label><select id="conversion" class="input"><option value=".02">2%</option><option value=".10">10%</option><option value=".20" selected>20%</option><option value=".35">35%</option></select><label for="reviewfraction">Proposed clips reviewed/day</label><select id="reviewfraction" class="input"><option value=".1">10%</option><option value=".5" selected>50%</option><option value="1">100%</option></select></div></div><div id="scenario-result" class="notice"></div><p class="fine">Assumptions: $50 camera + $300 compute over 36 months, 25W at $0.15/kWh, $1/camera-month network/hosting allocation, illustrative 45 seconds/review at RM10/hour. Every delivered clip must be reviewed. No actual shelter costs or conversion measured.</p></div><details><summary>Mock transaction log</summary><div id="ledger" class="fine"></div></details></div>
+ <div class="footer">Independent competition prototype • <a href="https://www.kaggle.com/competitions/petfinder-ai-fur-good">AI Fur Good</a>. Sample footage attribution: Dzkouslavia (CC0), Learnerktm, Joaquim Baeta and Nesnad (CC BY 4.0). See the package's MEDIA.md for source links and edits. Never use this sandbox for private or real customer footage.</div>
+ </main><dialog id="confirm"><h3>Confirm monthly support</h3><p id="confirm-msg"></p><p class="fine">This is a simulated transaction. No cards or money are collected.</p><div class="row"><button id="ok-pay">Simulate success</button><button id="fail-pay" class="outline">Simulate failure</button><button class="outline" onclick="document.getElementById('confirm').close()">Back</button></div></dialog>
+ <script>
+@@ -21,16 +22,36 @@
+ function quote(pet,old){let a=state.subs[state.actor].filter(p=>p!==old);if(!a.includes(pet))a.push(pet);return Math.round(a.length*state.price*(a.length>1?1-state.discount/100:1)*100)/100}
+ function confirmSupport(pet,old){pending={kind:old?'switch':'sponsor',pet,old,confirm:quote(pet,old)};$('confirm-msg').textContent='RM'+fmt(pending.confirm)+' per month for your selected pets.';$('confirm').showModal()}
+ $('ok-pay').onclick=()=>{let {kind,...m}=pending;$('confirm').close();action(kind,m)};$('fail-pay').onclick=()=>{let {kind,...m}=pending;$('confirm').close();action(kind,{...m,fail:true})}
+-function render(){if(!state)return;let a=state.actor;$('actor').value=a;$('monthly').textContent='Your monthly total · RM '+fmt(state.total);$('pets').replaceChildren();$('adopt-buttons').replaceChildren();let result=state.results;
++function render(){if(!state)return;let a=state.actor,staff=a==='staff';$('actor').value=a;$('monthly').textContent=staff?'Staff workspace · simulated':'Your monthly total · RM '+fmt(state.total);$('staff-operations').hidden=!staff;$('setprice').disabled=!staff;$('pets').replaceChildren();$('adopt-buttons').replaceChildren();let result=state.results;
+ for(let [id,p] of Object.entries(state.pets)){let card=el('article','card pet');if(id==='1'||id==='2'){let im=el('img','petimage');im.src='/samples/'+(id==='1'?'black':'groom')+'.jpg';im.alt=p.name;card.append(im)}let body=el('div','petbody');card.append(body);let title=el('div','row between');title.append(el('h3','',p.name),el('span','pill',p.status==='adopted'?'Adopted':('Tray '+p.tag)));body.append(title);let sponsors=Object.values(state.subs).filter(x=>x.includes(id)).length;body.append(el('div','fine',sponsors+' sandbox sponsor'+(sponsors===1?'':'s')+' · goal 4'));
+ let bar=el('div','bar'),fill=el('span');fill.style.width=(Math.min(sponsors/4,1)*100)+'%';bar.append(fill);body.append(bar);
+-if(p.status==='waiting'){if(state.subs[a].includes(id)){body.append(el('p','fine','You support '+p.name+'. Your digital updates are unlocked.'));let h=state.room_result?.highlights?.[id];if(h&&state.room_result?.versions?.[id]===p.version){let v=el('video','video');v.src='/api/clip/'+state.room_result.run+'/'+id;v.controls=true;v.muted=true;v.playsInline=true;v.preload='metadata';body.append(v,el('p','fine','AI-selected motion highlight · '+fmt(h.start)+'–'+fmt(h.end)+' s · replay'))}else body.append(el('div','subtle','No verified candidate clip yet. Run the AI lab or wait for a clear moment.'));let row=el('div','row');row.append(btn('Cancel support',()=>action('cancel',{pet:id}),'outline small'));for(let [other,q] of Object.entries(state.pets))if(other!==id&&q.status==='waiting'&&!state.subs[a].includes(other))row.append(btn('Switch to '+q.name,()=>confirmSupport(other,id),'outline small'));body.append(row)}else body.append(btn('Sponsor · RM '+fmt(state.price)+'/mo',()=>confirmSupport(id)));$('adopt-buttons').append(btn('Mark '+p.name+' adopted',()=>{if(confirm('Simulate adoption of '+p.name+' and reassign the tray?'))action('adopt',{pet:id})},'outline small'))}else body.append(el('p','notice','Found a home. Renewal stopped. Choose another waiting pet when you are ready.'));$('pets').append(card)}
++if(p.status==='waiting'){if(staff){body.append(el('p','fine','Manage care and review below.'))}else if(state.subs[a].includes(id)){body.append(el('p','fine','You support '+p.name+'. Staff-approved moments appear here.'));let h=state.room_result?.highlights?.[id];if(h&&state.room_result?.versions?.[id]===p.version){let v=el('video','video');v.src='/api/clip/'+state.room_result.run+'/'+id;v.controls=true;v.muted=true;v.playsInline=true;v.preload='metadata';body.append(v,el('p','fine','Staff-approved AI motion highlight · '+fmt(h.start)+'–'+fmt(h.end)+' s · replay'))}else body.append(el('div','subtle','No approved moment yet. A clip may be held when identity or privacy is uncertain.'));let row=el('div','row');row.append(btn('Cancel support',()=>action('cancel',{pet:id}),'outline small'));for(let [other,q] of Object.entries(state.pets))if(other!==id&&q.status==='waiting'&&!state.subs[a].includes(other))row.append(btn('Switch to '+q.name,()=>confirmSupport(other,id),'outline small'));body.append(row)}else body.append(btn('Sponsor · RM '+fmt(state.price)+'/mo',()=>confirmSupport(id)));if(staff)$('adopt-buttons').append(btn('Mark '+p.name+' adopted',()=>{if(confirm('Simulate adoption of '+p.name+' and reassign the tray?'))action('adopt',{pet:id})},'outline small'))}else body.append(el('p','notice','Found a home. Renewal stopped. Choose another waiting pet when you are ready.'));$('pets').append(card)}
+ let active=Object.entries(state.pets).filter(([k,v])=>v.status==='waiting'),funded=active.filter(([k])=>Object.values(state.subs).some(ar=>ar.includes(k))).length;
+-$('progress-summary').textContent=funded+' of '+active.length+' waiting pets have support in this sandbox. Help more pets enjoy daily treats and play. Staff participation is not inferred from payment.';
+-$('clock-label').textContent=state.clock+' · Care window';document.querySelectorAll('[data-clock]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.clock===state.clock)));
+-$('price').value=state.price;$('discount').value=state.discount;$('evidence').replaceChildren();if(result?.status==='complete'){let div=el('div','kpis');for(let [label,v] of [['Checked frames',result.frames],['CPU time',result.seconds+'s'],['Highlights',Object.keys(result.highlights).length]]){let k=el('div','kpi');k.append(el('b','',v),el('span','fine',label));div.append(k)}$('evidence').append(div);Object.entries(result.accepted).forEach(([id,n])=>$('evidence').append(el('p','fine','Pet '+id+': '+n+' candidate frames passed checks.')));if(result.source!=='room'){for(let [id,h] of Object.entries(result.highlights)){let v=el('video','video');v.src='/api/labclip/'+result.run+'/'+id;v.controls=true;v.muted=true;v.playsInline=true;$('evidence').append(el('p','fine','Diagnostic track '+id+' • fresh input only'),v)}}if(!polling)$('status').textContent='Completed '+result.frames+' sampled frames. '+(result.source==='room'?'Subscribe to view a candidate replay.':'Results stay in the diagnostic lab, separate from sponsorship profiles.')}else if(result?.status==='error')$('status').textContent=result.error;
+-$('ledger').replaceChildren();state.ledger.slice().reverse().forEach(l=>$('ledger').append(el('p','fine',l.actor+' · '+l.type+' · RM '+fmt(l.rm))));economics()}
+-function economics(){let n=Number($('avg').value),c=Number($('cost').value),p=Number($('price').value||20),gross=n*p,tech=c*4.18,fee=n*(p*.023+1.25),net=gross-tech-fee;$('avg-label').textContent=n;$('cost-label').textContent=fmt(c);$('economics').replaceChildren();$('economics').append(el('div','money','RM '+fmt(gross)),el('div','fine','gross per pet · '+(gross/tech).toFixed(1)+'× technology cost'),el('div','notice','Estimated remainder RM '+fmt(net)+' before care and other costs.'));let m=el('div','meter');for(let x of [tech,fee,Math.max(0,net)]){let q=el('div');q.style.width=(x/Math.max(tech+fee,gross)*100)+'%';m.append(q)}$('economics').append(m)}
++$('progress-summary').textContent=funded+' of '+active.length+' waiting pets have support in this sandbox. Help provide consistent rescue care. Support does not determine access to basic care.';
++$('clock-label').textContent=state.clock+' · Care window';
++ $('care-records').replaceChildren();
++ for(let [id,p] of active){let c=el('div','subtle');c.append(el('b','',p.name),el('div','fine',({'recorded':'Extra care recorded (simulated)','not_applicable':'Not suitable today (simulated)'})[state.care_log[state.clock+':'+id]]||'No extra-care record yet'));if(staff){c.append(btn('Record treat / play',()=>action('care',{pet:id,value:'recorded'}),'small'),btn('Not suitable',()=>action('care',{pet:id,value:'not_applicable'}),'outline small'))}$('care-records').append(c)}
++ document.querySelectorAll('[data-clock]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.clock===state.clock)));
++$('price').value=state.price;$('discount').value=state.discount;$('evidence').replaceChildren();if(result?.status==='complete'){let div=el('div','kpis');for(let [label,v] of [['Checked frames',result.frames],['CPU time',result.seconds+'s'],['Highlights',Object.keys(result.highlights).length]]){let k=el('div','kpi');k.append(el('b','',v),el('span','fine',label));div.append(k)}$('evidence').append(div);Object.entries(result.accepted).forEach(([id,n])=>$('evidence').append(el('p','fine','Pet '+id+': '+n+' candidate frames passed checks.')));if(result.source!=='room'){for(let [id,h] of Object.entries(result.highlights)){let v=el('video','video');v.src='/api/labclip/'+result.run+'/'+id;v.controls=true;v.muted=true;v.playsInline=true;$('evidence').append(el('p','fine','Diagnostic track '+id+' • fresh input only'),v)}}if(!polling)$('status').textContent='Completed '+result.frames+' sampled frames. '+(result.source==='room'?'Staff review required; no automatic replay release.':'Results stay in the diagnostic lab, separate from sponsorship profiles.')}else if(result?.status==='error')$('status').textContent=result.error;
++$('review-panel').replaceChildren();
++ if(staff){
++ let host=$('review-panel'),room=state.room_result;host.append(el('h3','','Review queue'));
++ for(let [id,p] of Object.entries(state.pets)){if(p.status!=='waiting')continue;
++ let c=el('div','subtle'),h=room?.highlights?.[id];c.append(el('b','',p.name));
++ if(!h||room.versions[id]!==p.version){c.append(el('p','fine','HOLD · no reliable candidate for this pet'));host.append(c);continue}
++ let status=state.reviews[room.run+':'+id]||'pending';c.append(el('p','fine','Candidate · '+status.toUpperCase()+' · '+fmt(h.start)+'–'+fmt(h.end)+' s'));
++ let v=el('video','video');v.src='/api/reviewclip/'+room.run+'/'+id;v.controls=true;v.muted=true;v.playsInline=true;c.append(v);
++ let l1=el('label','row'),l2=el('label','row'),i1=el('input'),i2=el('input');i1.type=i2.type='checkbox';l1.append(i1,document.createTextNode('Identity checked'));l2.append(i2,document.createTextNode('No other pet or person visible'));
++ let approve=btn('Approve replay',()=>action('review',{run:room.run,pet:id,decision:'approved',identity_confirmed:i1.checked,privacy_confirmed:i2.checked}),'small');approve.disabled=true;
++ i1.onchange=i2.onchange=()=>approve.disabled=!(i1.checked&&i2.checked);
++ c.append(l1,l2,approve,btn('Hold / revoke',()=>action('review',{run:room.run,pet:id,decision:'held'}),'outline small'));host.append(c);
++ }
++ }
++ $('ledger').replaceChildren();state.ledger.slice().reverse().forEach(l=>$('ledger').append(el('p','fine',l.actor+' · '+l.type+' · RM '+fmt(l.rm))));economics()}
++function economics(){let n=Number($('avg').value),c=Number($('cost').value),p=Number($('price').value||20),gross=n*p,tech=c*4.18,fee=n*(p*.023+1.25),net=gross-tech-fee;$('avg-label').textContent=n;$('cost-label').textContent=fmt(c);$('economics').replaceChildren();$('economics').append(el('div','money','RM '+fmt(gross)),el('div','fine','gross per pet · '+(gross/tech).toFixed(1)+'× technology cost'),el('div','notice','Estimated remainder RM '+fmt(net)+' before care and other costs.'));let m=el('div','meter');for(let x of [tech,fee,Math.max(0,net)]){let q=el('div');q.style.width=(x/Math.max(tech+fee,gross)*100)+'%';m.append(q)}$('economics').append(m);scenarioEconomics()}
++function scenarioEconomics(){let occupancy=Number($('occupancy').value),hours=Number($('hours').value),conversion=Number($('conversion').value),fraction=Number($('reviewfraction').value),price=Number($('price').value||20);let sponsors=Math.round(1000*conversion),gross=sponsors*price,fees=sponsors*(price*.023+1.25),camera=Math.ceil(100/occupancy),technology=camera*((50+300)/36+25*hours*30/1000*.15+1),review=100*30*fraction*45/3600*10,net=gross-fees-technology*4.18-review;let out=$('scenario-result');out.replaceChildren(el('p','','Gross RM '+fmt(gross)+' · '+sponsors+' sponsors'),el('p','','Technology USD '+fmt(technology)+' / 1,000 users · '+camera+' cameras · USD '+fmt(technology/100)+'/pet'),el('p','','Payment fees RM '+fmt(fees)+' · review labor RM '+fmt(review)),el('p',net<0?'warn':'','After fees, technology and review: RM '+fmt(net)+' before care.'));} 
++['occupancy','hours','conversion','reviewfraction'].forEach(id=>$(id).onchange=scenarioEconomics);
++
+ $('actor').onchange=e=>action('actor',{value:e.target.value});$('reset').onclick=()=>{if(confirm('Reset the fictional session?'))action('reset')};document.querySelectorAll('[data-clock]').forEach(b=>b.onclick=()=>action('clock',{value:b.dataset.clock}));$('setprice').onclick=()=>action('price',{price:Number($('price').value),discount:Number($('discount').value)});['avg','cost','price','discount'].forEach(id=>$(id).oninput=economics);
+ $('source').onchange=()=>{let v=$('source').value;$('upload-box').hidden=v!=='upload';$('sample').hidden=v==='upload';if(v!=='upload')$('sample').src='/samples/'+v+'.mp4';uploaded=null;selection=[];$('choices').replaceChildren();$('preview').hidden=true};
+ $('upload').onclick=async()=>{let f=$('file').files[0];if(!f){$('status').textContent='Choose a file.';return}try{let fd=new FormData();fd.append('file',f);$('status').textContent='Inspecting first frame…';let r=await json('/api/upload',{method:'POST',body:fd});uploaded=r.upload;$('preview').src=r.preview;$('preview').hidden=false;selection=r.pets.slice(0,2).map((_,i)=>i);$('choices').replaceChildren();r.pets.forEach((p,i)=>{let l=el('label','row');let ch=el('input');ch.type='checkbox';ch.checked=selection.includes(i);ch.onchange=()=>{if(ch.checked){if(selection.length>=2){ch.checked=false;return}selection.push(i)}else selection=selection.filter(x=>x!==i);selection.sort((x,y)=>x-y)};l.append(ch,document.createTextNode('Pet '+(i+1)+' · '+p.class));$('choices').append(l)});$('status').textContent='Select detected pets, then run AI.'}catch(e){$('status').textContent=e.message}};
+--- a/browser/README.md
++++ b/browser/README.md
+@@ -1,9 +1,8 @@
+-# Care Sponsor — browser-only competition sandbox
+-
+-This is an independent experimental prototype for PetFinder.my AI Fur Good, not PetFinder.my's product or a real shelter system. No payment, sign-in, real sponsor/animal records, or server-side entitlement exists. Sponsor A/B and the payment ledger are simulated in memory. Reloading the page resets the demo.
+-
+-The NanoDet model runs on the visitor's device through the pinned ONNX Runtime Web 1.22.0 WASM CPU backend. Uploaded videos stay in a local temporary object URL; no upload or inference API exists. Bounded motion-selected crop sequences are replayed as silent image frames, not encoded downloadable videos. The browser variant uses confirmed initial fixture slots; the original Python benchmark decodes actual synthetic AprilTags. Neither system validates real shelter identity, human privacy or semantic behavior. Browser latency and device compatibility vary. There is no claim of actual live monitoring or all-day multi-pet throughput.
+-
+-Code Apache-2.0; original documentation CC BY 4.0. NanoDet model Apache-2.0 (NANODET-LICENSE); ONNX Runtime Web MIT and accompanying third-party notices unchanged. Licensed video excerpts were re-encoded from the public release to silent VP9 WebM (MEDIA.md). The reproducible Python implementation and complete model/media package are at https://github.com/ngutrum/care-sponsor-ai-fur-good/releases/tag/v0.1. The browser-only implementation is separate from the Python implementation.
+-
+-Local testing: serve this directory using `python -m http.server` and open the URL. On Chrome or a modern compatible browser, run the AI lab, try selecting a short licensed video, and use simulated sponsor controls. No external service/API key is required.
++# Care Sponsor — v0.2 browser-only sandbox (internal HOLD)
++No paid inference, account, real payment or shelter. Serve this directory from a local HTTP server:
++```sh
++python -m http.server 8000
++```
++Open http://127.0.0.1:8000; try the role and fresh-input walk in ../care-sponsor/README.md. The bundled NanoDet + ONNX Runtime Web 1.22.0 WASM CPU backend executes in the browser. Uploads stay in local temporary object URLs. Captures are silent image-frame replays; not a live feed or actual video hosting. Browser selects fixture enrollment slots whereas the Python benchmark decodes synthetic tags. Both share the strict appearance/species guard concept; execution and candidate counts need not match exactly.
++Staff review and Sponsor A/B controls demonstrate the expected policy. They are deliberately simulated and not real authentication, privacy or server authorization; all static assets are publicly downloadable if deployed. Fresh diagnostics cannot be approved into sponsored profiles. Reloading resets state. Only local Chromium desktop and mobile viewport tested; actual Safari/iOS unverified.
++Code Apache-2.0; docs CC BY 4.0; NanoDet Apache-2.0; ONNX Runtime Web MIT with notices; media credits in MEDIA.md. Public v0.1 remains unchanged.
+--- a/browser/browser-api.js
++++ b/browser/browser-api.js
+@@ -2,18 +2,32 @@
+    In-memory demonstration only. No genuine authentication or financial activity. */
+ window.CareSandbox=(()=>{
+ let s,attempts=0,running=false,upload=null;
+-const seed=()=>({actor:'A',pets:{'1':{name:'Noor',status:'waiting',tag:1,version:1},'2':{name:'Luna',status:'waiting',tag:2,version:1}},subs:{A:[],B:[]},rates:{A:20,B:20},ledger:[],seen:new Set(),price:20,discount:10,clock:'12:00',results:null,room_result:null,sandbox:true});
++const seed=()=>({actor:'A',pets:{'1':{name:'Noor',status:'waiting',tag:1,version:1},'2':{name:'Luna',status:'waiting',tag:2,version:1}},subs:{A:[],B:[]},rates:{A:20,B:20},ledger:[],seen:new Set(),price:20,discount:10,clock:'12:00',results:null,room_result:null,reviews:{},care_log:{},sandbox:true});
+ s=seed();
+-function state(){return {...s,total:Math.round(s.subs[s.actor].length*s.rates[s.actor]*100)/100}}
++function state(){
++ const clone=JSON.parse(JSON.stringify(s));
++ // Only the in-memory sandbox has raw frames. Return metadata to the UI, not candidate images.
++ for(const key of ['room_result','results'])if(clone[key]?.highlights)for(const [id,h] of Object.entries(clone[key].highlights))delete h.images;
++ if(clone.room_result&&s.actor!=='staff')for(const id of Object.keys(clone.room_result.highlights))if(!s.subs[s.actor]?.includes(id)||s.reviews[s.room_result.run+':'+id]!=='approved')delete clone.room_result.highlights[id];
++ return {...clone,total:s.actor==='staff'?0:Math.round(s.subs[s.actor].length*s.rates[s.actor]*100)/100}
++}
+ function act(v){
+  let a=s.actor,p=v.pet;
+  if(!v.nonce)throw Error('Missing request ID');if(s.seen.has(v.nonce))return state();if(s.seen.size>=300)throw Error('Session action limit. Reset the demo.');
+- if(v.kind==='actor'){if(!['A','B'].includes(v.value))throw Error('Unknown viewer');s.actor=v.value}
+- else if(v.kind==='price'){if(Object.values(s.subs).some(x=>x.length))throw Error('Cancel subscriptions before changing price');if(!Number.isFinite(v.price)||v.price<1||v.price>100||!Number.isFinite(v.discount)||v.discount<0||v.discount>50)throw Error('Invalid price');s.price=v.price;s.discount=v.discount}
+- else if(['sponsor','switch'].includes(v.kind)){
++ if(v.kind==='actor'){if(!['A','B','staff'].includes(v.value))throw Error('Unknown viewer');s.actor=v.value}
++ else if(v.kind==='price'){if(a!=='staff')throw Error('Staff mode required');if(Object.values(s.subs).some(x=>x.length))throw Error('Cancel subscriptions before changing price');if(!Number.isFinite(v.price)||v.price<1||v.price>100||!Number.isFinite(v.discount)||v.discount<0||v.discount>50)throw Error('Invalid price');s.price=v.price;s.discount=v.discount}
++ else if(['sponsor','switch'].includes(v.kind)){if(a==='staff')throw Error('Sponsor mode required');
+   if(s.pets[p]?.status!=='waiting')throw Error('Pet unavailable');let list=[...s.subs[a]];if(v.kind==='switch')list=list.filter(id=>id!==v.old);if(!list.includes(p))list.push(p);if(list.length>4)throw Error('Demo limit');let n=list.length,total=Math.round(n*s.price*(n>1?1-s.discount/100:1)*100)/100;if(v.confirm!==total)throw Error('Confirm quote');if(v.fail)s.ledger.push({actor:a,type:'simulated failed charge',rm:0});else{s.subs[a]=list;s.rates[a]=Math.round(total/n*100)/100;s.ledger.push({actor:a,type:'simulated monthly authorization',rm:total})}
+- }else if(v.kind==='cancel'){s.subs[a]=s.subs[a].filter(id=>id!==p);s.ledger.push({actor:a,type:'simulated cancellation',rm:0})}
+- else if(v.kind==='adopt'){
++ }else if(v.kind==='cancel'){if(a==='staff')throw Error('Sponsor mode required');s.subs[a]=s.subs[a].filter(id=>id!==p);s.ledger.push({actor:a,type:'simulated cancellation',rm:0})}
++ else if(v.kind==='review'){
++  if(a!=='staff')throw Error('Staff mode required');
++  let r=s.room_result;if(!r||r.run!==v.run||!r.highlights[p]||s.pets[p]?.status!=='waiting'||r.versions[p]!==s.pets[p].version)throw Error('Stale or missing candidate');
++  if(!['approved','held'].includes(v.decision))throw Error('Invalid decision');
++  if(v.decision==='approved'&&(v.identity_confirmed!==true||v.privacy_confirmed!==true))throw Error('Both confirmations required');
++  s.reviews[r.run+':'+p]=v.decision;s.ledger.push({actor:'staff',type:'clip '+v.decision+' for '+p,rm:0});
++ }else if(v.kind==='care'){
++  if(a!=='staff')throw Error('Staff mode required');if(s.pets[p]?.status!=='waiting'||!['recorded','not_applicable'].includes(v.value))throw Error('Invalid care record');s.care_log[s.clock+':'+p]=v.value;
++ }else if(v.kind==='adopt'){if(a!=='staff')throw Error('Staff mode required');
+   let old=s.pets[p];if(!old||old.status!=='waiting')throw Error('Pet unavailable');let tag=old.tag;old.tag=null;old.status='adopted';old.version++;
+   for(let a of ['A','B'])s.subs[a]=s.subs[a].filter(id=>id!==p);
+   if(s.room_result?.highlights)delete s.room_result.highlights[p];
+@@ -53,5 +67,17 @@
+  button.onclick=()=>{if(t){clearInterval(t);t=null;button.textContent='Play silent replay';return;}button.textContent='Pause replay';t=setInterval(()=>{if(!host.isConnected){clearInterval(t);t=null;return;}i=(i+1)%h.images.length;im.src=h.images[i];},250)};
+  host.append(im,button);return host
+ }
+-return {route,replay};
++function authorizedReplay(run,id,mode){
++ let r=mode==='diagnostic'?s.results:s.room_result;
++ if(!r||r.run!==run||!r.highlights[id])throw Error('Candidate no longer available');
++ if(mode==='diagnostic'){if(r.source==='room')throw Error('Not diagnostic');}
++ else {
++  if(s.pets[id]?.status!=='waiting'||r.versions[id]!==s.pets[id].version)throw Error('Stale pet');
++  if(mode==='staff'){if(s.actor!=='staff')throw Error('Staff mode required');}
++  else if(mode==='sponsor'){if(!s.subs[s.actor]?.includes(id)||s.reviews[run+':'+id]!=='approved')throw Error('Clip not approved or entitled');}
++  else throw Error('Unknown replay role');
++ }
++ return replay(r.highlights[id])
++}
++return {route,authorizedReplay};
+ })();
+--- a/browser/browser-vision.js
++++ b/browser/browser-vision.js
+@@ -3,7 +3,7 @@
+    Independently tested client variant; actual AprilTag decoding and Python benchmark remain in the notebook. */
+ window.CareVision=(()=>{
+ 'use strict';
+-const FPS=4,SIZE=416,MAX=15,CONF=.27,DIST=.52,MARGIN=.07;
++const FPS=4,SIZE=416,MAX=15,CONF=.27,DIST=.52,MARGIN=.07,STRICT_DIST=.22,STRICT_MARGIN=.20;
+ const canvas=(w,h)=>Object.assign(document.createElement('canvas'),{width:w,height:h});
+ const clamp=(x,max)=>Math.max(0,Math.min(x,max));
+ let sessionPromise;
+@@ -114,18 +114,18 @@
+  }finally{v.removeAttribute('src');v.load()}
+ }
+ async function analyze(src,kind,indices,progress=()=>{}){
+- let v=await openVideo(src);let t0=performance.now(),refs={},rows={},events=[],prev={},start=kind==='room'?2.25:.25;
++ let v=await openVideo(src);let t0=performance.now(),refs={},species={},rows={},events=[],prev={},start=kind==='room'?2.25:.25;
+  try{
+- if(kind==='room'){for(let t of [0,1,2]){let c=await frame(v,t);for(let z of await detect(c)){if(z.k===0||z.score<CONF)continue;let id=center(z.box)[0]<c.width/2?'1':'2';(refs[id]??=[]).push(desc(c,z.box))}}if(!refs['1']||!refs['2'])throw Error('Cannot enroll both demonstration pets.')}
+- else {let c=await frame(v,0),ds=(await detect(c)).filter(z=>z.k!==0&&z.score>=CONF).sort((a,b)=>a.box[0]-b.box[0]);let ids=indices?.length?indices:ds.slice(0,2).map((_,i)=>i);if(!ids.length||ids.length>2||new Set(ids).size!==ids.length||ids.some(i=>!ds[i]))throw Error('Select one or two confident pets.');ids.forEach((i,j)=>refs[String(j+1)]=[desc(c,ds[i].box)]);}
++ if(kind==='room'){species={'1':'cat','2':'cat'};for(let t of [0,1,2]){let c=await frame(v,t);for(let z of await detect(c)){if(z.k===0||z.score<CONF)continue;let id=center(z.box)[0]<c.width/2?'1':'2';(refs[id]??=[]).push(desc(c,z.box))}}if(!refs['1']||!refs['2'])throw Error('Cannot enroll both demonstration pets.')}
++ else {let c=await frame(v,0),ds=(await detect(c)).filter(z=>z.k!==0&&z.score>=CONF).sort((a,b)=>a.box[0]-b.box[0]);let ids=indices?.length?indices:ds.slice(0,2).map((_,i)=>i);if(!ids.length||ids.length>2||new Set(ids).size!==ids.length||ids.some(i=>!ds[i]))throw Error('Select one or two confident pets.');ids.forEach((i,j)=>{let key=String(j+1);refs[key]=[desc(c,ds[i].box)];species[key]=ds[i].class;});}
+  for(let id of Object.keys(refs))rows[id]=[];
+  let count=0;
+  for(let t=start;t<Math.min(v.duration,MAX)-.001;t+=1/FPS){
+   let c=await frame(v,t),ds=await detect(c),items=[];
+   for(let z of ds){if(z.k===0)continue;
+    let [id,d,gap]=bestId(desc(c,z.box),refs),b=z.box;
+-   let status='accepted';if(z.score<CONF)status='low confidence';else if(ds.some(o=>o!==z&&overlap(o.box,[b[0]-4,b[1]-4,b[2]+4,b[3]+4])>0))status='overlap';else if(!id)status='uncertain';else if(prev[id]&&dxy(center(b),center(prev[id]))>Math.max(c.width,c.height)*.24)status='discontinuity';
+-   items.push({id,distance:d,margin:gap,status,box:b});
++   let status='accepted';if(z.score<CONF)status='low confidence';else if(ds.some(o=>o!==z&&overlap(o.box,[b[0]-4,b[1]-4,b[2]+4,b[3]+4])>0))status='overlap';else if(!id)status='uncertain';else if(!species[id]||species[id]!==z.class)status='species mismatch or unknown';else if(d>STRICT_DIST||gap<STRICT_MARGIN)status='strict open-set hold';else if(prev[id]&&dxy(center(b),center(prev[id]))>Math.max(c.width,c.height)*.24)status='discontinuity';
++   items.push({id,distance:d,margin:gap,status,box:b,class:z.class});
+   }
+   for(let e of items)if(e.id&&items.filter(z=>z.id===e.id).length>1)e.status='duplicate identity';
+   prev={};for(let e of items)if(e.status==='accepted'){prev[e.id]=e.box;rows[e.id].push({idx:count,t,...crop(c,e.box)});}
+--- a/browser/index.html
++++ b/browser/index.html
+@@ -1,15 +1,16 @@
+ <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Care Sponsor | A little care every day</title><style>
+ :root{--bg:#f5f6f2;--card:#fff;--ink:#163b30;--muted:#5a7067;--orange:#e8a06a;--line:#dfe5dd;--green:#23664d}*{box-sizing:border-box}body{font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;margin:0;background:var(--bg);color:var(--ink)}header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:2}header section{max-width:1120px;margin:auto;padding:13px 22px;display:flex;justify-content:space-between;align-items:center;gap:12px}button,input,select{font:inherit}button{background:var(--green);color:white;border:none;border-radius:12px;padding:11px 16px;font-size:14px;font-weight:650;cursor:pointer;min-height:42px}button:hover{filter:brightness(.95)}button:disabled{opacity:.45;cursor:wait}.outline{color:var(--ink);background:#fff;border:1px solid var(--line)}.small{padding:7px 10px;min-height:35px;font-size:12px}.brand{font-size:22px;font-weight:800;letter-spacing:-.9px}.brand span{color:#d88653}.shell{max-width:1120px;margin:auto;padding:18px 22px 60px}.hero{background:#193e33;color:#fff;border-radius:24px;padding:30px 34px;display:grid;grid-template-columns:1.2fr .8fr;gap:25px;align-items:center;overflow:hidden}.hero img{width:100%;height:230px;object-fit:cover;border-radius:18px}.hero h1{font-size:clamp(30px,5vw,53px);line-height:1.06;letter-spacing:-1.9px;margin:12px 0}.hero p{max-width:440px;color:#dbe8de;line-height:1.55}.pill{display:inline-block;border-radius:20px;padding:6px 10px;font-size:12px;background:#dce9d9;color:var(--ink);font-weight:650}.notice{font-size:13px;color:var(--muted);line-height:1.55}.sectiontitle{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:25px}h2{margin:6px 0;font-size:23px;letter-spacing:-.6px}h3{margin:3px 0;font-size:20px;letter-spacing:-.4px}p{line-height:1.5}.columns{display:grid;grid-template-columns:1fr 1fr;gap:16px}.card{background:white;border:1px solid var(--line);border-radius:20px;padding:18px}.pet{padding:0;overflow:hidden}.petimage{width:100%;height:180px;object-fit:cover;background:#d5e3d8}.petbody{padding:17px}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.between{justify-content:space-between}.bar{height:8px;background:#ecf0ea;border-radius:8px;overflow:hidden;margin:12px 0}.bar span{display:block;height:100%;background:#75aa82}.subtle{background:#edf3ea;border-radius:14px;padding:14px;margin:12px 0}.video{width:100%;max-height:310px;object-fit:contain;background:#142a24;border-radius:13px}.money{font-size:26px;font-weight:800}.fine{font-size:12px;color:var(--muted)}.lab{border-top:1px solid var(--line);padding-top:17px;margin-top:24px}.controls{display:flex;gap:10px;flex-wrap:wrap;margin:12px 0}.input{border:1px solid #cbd8cc;border-radius:10px;min-height:42px;padding:9px;background:white;color:var(--ink);max-width:100%}.kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:13px 0}.kpi{padding:13px;background:#edf3ea;border-radius:12px}.kpi b{display:block;font-size:22px}.warn{padding:12px;background:#fcf2e1;color:#734a21;border-radius:10px;font-size:13px}.status{padding:10px;background:#e9f2e9;border-radius:10px;font-size:14px;min-height:42px}.tabs button[aria-pressed=true]{background:var(--green);color:white}.tabs button[aria-pressed=false]{background:white;color:var(--ink);border:1px solid var(--line)}.meter{display:flex;height:12px;border-radius:8px;overflow:hidden;background:#e0e8e0;margin:12px 0}.meter div{background:#749c81}.meter div:first-child{background:#e2ae76}.meter div:last-child{background:#377a58}details summary{cursor:pointer;font-weight:700;padding:6px 0}.footer{margin:26px 0 0;font-size:12px;color:var(--muted);line-height:1.5}a{color:var(--green)}label{font-size:13px;font-weight:650}dialog{border:1px solid var(--line);border-radius:20px;padding:24px;max-width:400px;width:92%;color:var(--ink)}dialog::backdrop{background:#163b3099}@media(max-width:720px){.hero{grid-template-columns:1fr;padding:23px}.hero img{height:155px}.columns{grid-template-columns:1fr}.shell{padding:12px 14px 40px}header section{padding:10px 14px}.kpis{grid-template-columns:1fr 1fr}.brand{font-size:19px}.petimage{height:180px}}
+-</style></head><body><header><section><div class="brand">care<span>·</span>sponsor</div><div class="row"><span class="pill">SIMULATION</span><select class="input" id="actor" aria-label="Sandbox viewer"><option value="A">Sponsor A</option><option value="B">Sponsor B</option></select></div></section></header><main class="shell">
+-<div class="hero"><div><span class="pill">A little care, every day</span><h1>See the pet you help thrive.</h1><p>Share a monthly care contribution, catch their daily moments and help another animal feel at home.</p><button onclick="document.getElementById('pets-title').scrollIntoView({behavior:'smooth'})" style="background:#f3bc91;color:#263a2d">Meet the pets</button></div><img src="media-black.jpg" alt="Black cat walking through grass"></div>
++.replay{margin:12px 0}.replay button{margin-top:8px}.review-panel .subtle{margin:8px 0}.subtle label{margin:8px 0}.subtle button{margin-right:6px;margin-top:5px}#care-records .subtle{flex:1;min-width:180px}#review-panel h3{margin-top:15px}#scenario select{display:block;width:100%;margin:4px 0 8px}#scenario-result p{margin:8px 0}#review-panel .subtle{border:1px solid var(--line)}[hidden]{display:none!important}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #cb8748;outline-offset:3px}@media(max-width:450px){header .pill{display:none}header section{gap:8px}.hero h1{font-size:32px}.hero p{font-size:14px}.card{padding:14px}.pet{padding:0}.input{min-width:0}.kpis{grid-template-columns:1fr 1fr}}
++</style></head><body><header><section><div class="brand">care<span>·</span>sponsor</div><div class="row"><span class="pill">SIMULATION</span><select class="input" id="actor" aria-label="Sandbox viewer"><option value="A">Sponsor A</option><option value="B">Sponsor B</option><option value="staff">Staff (demo)</option></select></div></section></header><main class="shell">
++<div class="hero"><div><span class="pill">A little care, every day</span><h1>A little care. A closer connection.</h1><p>Support a rescue pet monthly. Watch short, staff-approved moments and see its care routine.</p><button onclick="document.getElementById('pets-title').scrollIntoView({behavior:'smooth'})" style="background:#f3bc91;color:#263a2d">Meet the pets</button></div><img src="media-black.jpg" alt="Black cat walking through grass"></div>
+ <p class="notice">Competition prototype · Fictional pets and shelter · No payments collected · All AI inference and demo state stay in this browser. No account login or actual access control. Sample footage is licensed public media.</p>
+ <div class="sectiontitle" id="pets-title"><h2>Choose your pet</h2><div class="fine" id="monthly"></div></div>
+ <div id="pets" class="columns"></div>
+-<div class="sectiontitle"><h2>Daily Treat &amp; Play</h2><span class="pill">Malaysia time</span></div><div class="card"><div class="row between"><div><h3 id="clock-label">12:00 · Care window</h3><p class="notice">Silent camera replay. Staff decides feeding and play for every pet. No food or service is purchased by a click.</p></div><div class="row tabs" id="clock"><button class="small" data-clock="12:00">12:00</button><button class="small" data-clock="17:30">17:30</button></div></div><div id="progress-summary" class="subtle"></div></div>
++<div class="sectiontitle"><h2>Daily Treat &amp; Play</h2><span class="pill">Malaysia time</span></div><div class="card"><div class="row between"><div><h3 id="clock-label">12:00 · Care window</h3><p class="notice">Silent camera replay. All pets receive appropriate food and care, sponsored or not. Extra treats and play are recorded only when suitable; no care is withheld.</p></div><div class="row tabs" id="clock"><button class="small" data-clock="12:00">12:00</button><button class="small" data-clock="17:30">17:30</button></div></div><div id="progress-summary" class="subtle"></div><div id="care-records" class="row"></div></div>
+ <div class="sectiontitle lab"><div><h2>Camera &amp; AI lab</h2><div class="fine">Judge and staff sandbox · real model on new inputs</div></div><button id="reset" class="outline small">Reset sandbox</button></div>
+ <div class="columns"><div class="card"><h3>Camera input</h3><p class="notice">Public source preview. The shared room is a labeled composite with virtual tray tags, not a live shelter.</p><select id="source" class="input" aria-label="Source"><option value="room">Two-pet composite · swap test</option><option value="cats">Two cats · real overlap challenge</option><option value="puppies">Puppies · real challenge</option><option value="upload">Upload a new clip</option></select><video id="sample" class="video" src="media-room.webm" controls muted playsinline preload="metadata"></video><div id="upload-box" hidden><label>Select a short video up to 12 MB (first 15 s, up to 1080p)</label><input class="input" type="file" id="file" accept="video/*"><button id="upload" class="outline">Inspect first frame</button><img id="preview" style="width:100%;border-radius:10px" hidden><div class="row" id="choices"></div><p class="fine">Select 1 or 2 visible pets in left-to-right order. New clip enrollment reviews only its starting frame. Use media you have permission to process. Video remains on your device; only the model and included sample media are downloaded.</p></div><button id="run" style="width:100%;margin-top:12px">Run AI analysis</button></div>
+-<div class="card"><h3>Analysis evidence</h3><p class="notice">NanoDet runs using ONNX Runtime Web on this device. Visual nearest-neighbor matching, continuity checks and motion scoring select the replay. The fixture uses known initial tray slots; real AprilTag decoding is evaluated in the Python notebook. Clip decisions come from the current video.</p><div class="status" id="status" role="status">Ready to analyze source.</div><div id="evidence"></div><div class="warn">This prototype detects visually distinctive motion. Semantic yawn, smile and play classification, missed subjects and privacy in real shelters require further validation. Uncertain candidates are held.</div><details><summary>Staff controls</summary><p class="notice">Mark adoption, stop renewal and revoke access. The freed tag is reassigned to a new fictional pet.</p><div class="row" id="adopt-buttons"></div></details></div></div>
+-<div class="sectiontitle"><h2>Funding calculator</h2><span class="pill">Owner sets price</span></div><div class="card"><div class="columns"><div><label>Example price per share (RM/month)</label><input type="number" min="1" max="100" id="price" class="input" style="width:100%"><label>Multi-pet discount (%)</label><input type="number" min="0" max="50" id="discount" class="input" style="width:100%"><button id="setprice" class="outline small" style="margin-top:8px">Apply example pricing</button><p class="fine">Cancel current mock subscriptions before changing base price.</p></div><div><label>Average sponsors per pet <b id="avg-label">3.5</b></label><input type="range" min="0" max="6" step=".5" value="3.5" id="avg" style="width:100%"><label>Technology cost (USD/pet/month) <b id="cost-label">1.00</b></label><input type="range" min=".25" max="3" step=".25" value="1" id="cost" style="width:100%"><div id="economics"></div></div></div><p class="fine">Illustrative 4.18 RM/USD, 2.3% + RM1.25 fee per single-share monthly charge, before care and other operating costs. 10× funding target versus technology cost. Discounts and shared billing affect actual fees.</p><details><summary>Mock transaction log</summary><div id="ledger" class="fine"></div></details></div>
++<div class="card"><h3>Analysis evidence</h3><p class="notice">NanoDet runs using ONNX Runtime Web on this device. Species-aware conservative matching, continuity checks and motion scoring propose a replay for staff review. The fixture uses known initial tray slots; real AprilTag decoding is evaluated in the Python notebook. Clip decisions come from the current video.</p><div class="status" id="status" role="status">Ready to analyze source.</div><div id="evidence"></div><div class="warn">This prototype detects visually distinctive motion. Semantic yawn, smile and play classification, missed subjects and privacy in real shelters require further validation. Uncertain candidates are held. AI does not identify an animal perfectly. No sponsor replay until staff confirms identity and privacy.</div><div id="review-panel"></div><details id="staff-operations"><summary>Staff controls</summary><p class="notice">Mark adoption, stop renewal and revoke access. The freed tag is reassigned to a new fictional pet.</p><div class="row" id="adopt-buttons"></div></details></div></div>
++<div class="sectiontitle"><h2>Funding calculator</h2><span class="pill">Owner sets price</span></div><div class="card"><div class="columns"><div><label for="price">Example price per share (RM/month)</label><input type="number" min="1" max="100" id="price" class="input" style="width:100%"><label for="discount">Multi-pet discount (%)</label><input type="number" min="0" max="50" id="discount" class="input" style="width:100%"><button id="setprice" class="outline small" style="margin-top:8px">Apply example pricing</button><p class="fine">Only Staff mode can change example pricing; cancel active subscriptions first.</p></div><div><label>Average sponsors per pet <b id="avg-label">3.5</b></label><input type="range" min="0" max="6" step=".5" value="3.5" id="avg" style="width:100%"><label>Technology cost (USD/pet/month) <b id="cost-label">1.00</b></label><input type="range" min=".25" max="3" step=".25" value="1" id="cost" style="width:100%"><div id="economics"></div></div></div><p class="fine">Illustrative 4.18 RM/USD, 2.3% + RM1.25 fee per single-share monthly charge, before care and other operating costs. 10× funding target versus technology cost. Discounts and shared billing affect actual fees.</p><div class="subtle" id="scenario"><h3>1,000 monthly active users</h3><p class="fine">Scenario only: 100 eligible pets, one RM contribution per converted user. Cameras are hypothetical; 10–20 distinct pets per camera are not validated.</p><div class="columns"><div><label for="occupancy">Assumed pets per camera</label><select id="occupancy" class="input"><option value="2">2</option><option value="5">5</option><option value="10" selected>10</option><option value="20">20</option></select><label for="hours">Camera operating hours/day</label><select id="hours" class="input"><option>8</option><option selected>14</option><option>24</option></select></div><div><label for="conversion">Sponsors as % of MAU</label><select id="conversion" class="input"><option value=".02">2%</option><option value=".10">10%</option><option value=".20" selected>20%</option><option value=".35">35%</option></select><label for="reviewfraction">Proposed clips reviewed/day</label><select id="reviewfraction" class="input"><option value=".1">10%</option><option value=".5" selected>50%</option><option value="1">100%</option></select></div></div><div id="scenario-result" class="notice"></div><p class="fine">Assumptions: $50 camera + $300 compute over 36 months, 25W at $0.15/kWh, $1/camera-month network/hosting allocation, illustrative 45 seconds/review at RM10/hour. Every delivered clip must be reviewed. No actual shelter costs or conversion measured.</p></div><details><summary>Mock transaction log</summary><div id="ledger" class="fine"></div></details></div>
+ <div class="footer">Independent competition prototype • <a href="https://www.kaggle.com/competitions/petfinder-ai-fur-good">AI Fur Good</a>. Sample footage attribution: Dzkouslavia (CC0), Learnerktm, Joaquim Baeta and Nesnad (CC BY 4.0). See <a href="https://github.com/ngutrum/care-sponsor-ai-fur-good/blob/main/MEDIA.md">source credits and licenses</a>. Browser sample previews re-encoded as silent VP9 WebM. Do not use this simulation for real shelter identities or payments.</div>
+ </main><dialog id="confirm"><h3>Confirm monthly support</h3><p id="confirm-msg"></p><p class="fine">This is a simulated transaction. No cards or money are collected.</p><div class="row"><button id="ok-pay">Simulate success</button><button id="fail-pay" class="outline">Simulate failure</button><button class="outline" onclick="document.getElementById('confirm').close()">Back</button></div></dialog>
+ <script src="ort.wasm.min.js"></script><script src="browser-vision.js"></script><script src="browser-api.js"></script><script>
+@@ -21,16 +22,36 @@
+ function quote(pet,old){let a=state.subs[state.actor].filter(p=>p!==old);if(!a.includes(pet))a.push(pet);return Math.round(a.length*state.price*(a.length>1?1-state.discount/100:1)*100)/100}
+ function confirmSupport(pet,old){pending={kind:old?'switch':'sponsor',pet,old,confirm:quote(pet,old)};$('confirm-msg').textContent='RM'+fmt(pending.confirm)+' per month for your selected pets.';$('confirm').showModal()}
+ $('ok-pay').onclick=()=>{let {kind,...m}=pending;$('confirm').close();action(kind,m)};$('fail-pay').onclick=()=>{let {kind,...m}=pending;$('confirm').close();action(kind,{...m,fail:true})}
+-function render(){if(!state)return;let a=state.actor;$('actor').value=a;$('monthly').textContent='Your monthly total · RM '+fmt(state.total);$('pets').replaceChildren();$('adopt-buttons').replaceChildren();let result=state.results;
++function render(){if(!state)return;let a=state.actor,staff=a==='staff';$('actor').value=a;$('monthly').textContent=staff?'Staff workspace · simulated':'Your monthly total · RM '+fmt(state.total);$('staff-operations').hidden=!staff;$('setprice').disabled=!staff;$('pets').replaceChildren();$('adopt-buttons').replaceChildren();let result=state.results;
+ for(let [id,p] of Object.entries(state.pets)){let card=el('article','card pet');if(id==='1'||id==='2'){let im=el('img','petimage');im.src='media-'+(id==='1'?'black':'groom')+'.jpg';im.alt=p.name;card.append(im)}let body=el('div','petbody');card.append(body);let title=el('div','row between');title.append(el('h3','',p.name),el('span','pill',p.status==='adopted'?'Adopted':('Tray '+p.tag)));body.append(title);let sponsors=Object.values(state.subs).filter(x=>x.includes(id)).length;body.append(el('div','fine',sponsors+' sandbox sponsor'+(sponsors===1?'':'s')+' · goal 4'));
+ let bar=el('div','bar'),fill=el('span');fill.style.width=(Math.min(sponsors/4,1)*100)+'%';bar.append(fill);body.append(bar);
+-if(p.status==='waiting'){if(state.subs[a].includes(id)){body.append(el('p','fine','You support '+p.name+'. Your digital updates are unlocked.'));let h=state.room_result?.highlights?.[id];if(h&&state.room_result?.versions?.[id]===p.version){let v=CareSandbox.replay(h);body.append(v,el('p','fine','AI-selected motion highlight · '+fmt(h.start)+'–'+fmt(h.end)+' s · replay'))}else body.append(el('div','subtle','No verified candidate clip yet. Run the AI lab or wait for a clear moment.'));let row=el('div','row');row.append(btn('Cancel support',()=>action('cancel',{pet:id}),'outline small'));for(let [other,q] of Object.entries(state.pets))if(other!==id&&q.status==='waiting'&&!state.subs[a].includes(other))row.append(btn('Switch to '+q.name,()=>confirmSupport(other,id),'outline small'));body.append(row)}else body.append(btn('Sponsor · RM '+fmt(state.price)+'/mo',()=>confirmSupport(id)));$('adopt-buttons').append(btn('Mark '+p.name+' adopted',()=>{if(confirm('Simulate adoption of '+p.name+' and reassign the tray?'))action('adopt',{pet:id})},'outline small'))}else body.append(el('p','notice','Found a home. Renewal stopped. Choose another waiting pet when you are ready.'));$('pets').append(card)}
++if(p.status==='waiting'){if(staff){body.append(el('p','fine','Manage care and review below.'))}else if(state.subs[a].includes(id)){body.append(el('p','fine','You support '+p.name+'. Staff-approved moments appear here.'));let h=state.room_result?.highlights?.[id];if(h&&state.room_result?.versions?.[id]===p.version){let v=CareSandbox.authorizedReplay(state.room_result.run,id,'sponsor');body.append(v,el('p','fine','Staff-approved AI motion highlight · '+fmt(h.start)+'–'+fmt(h.end)+' s · replay'))}else body.append(el('div','subtle','No approved moment yet. A clip may be held when identity or privacy is uncertain.'));let row=el('div','row');row.append(btn('Cancel support',()=>action('cancel',{pet:id}),'outline small'));for(let [other,q] of Object.entries(state.pets))if(other!==id&&q.status==='waiting'&&!state.subs[a].includes(other))row.append(btn('Switch to '+q.name,()=>confirmSupport(other,id),'outline small'));body.append(row)}else body.append(btn('Sponsor · RM '+fmt(state.price)+'/mo',()=>confirmSupport(id)));if(staff)$('adopt-buttons').append(btn('Mark '+p.name+' adopted',()=>{if(confirm('Simulate adoption of '+p.name+' and reassign the tray?'))action('adopt',{pet:id})},'outline small'))}else body.append(el('p','notice','Found a home. Renewal stopped. Choose another waiting pet when you are ready.'));$('pets').append(card)}
+ let active=Object.entries(state.pets).filter(([k,v])=>v.status==='waiting'),funded=active.filter(([k])=>Object.values(state.subs).some(ar=>ar.includes(k))).length;
+-$('progress-summary').textContent=funded+' of '+active.length+' waiting pets have support in this sandbox. Help more pets enjoy daily treats and play. Staff participation is not inferred from payment.';
+-$('clock-label').textContent=state.clock+' · Care window';document.querySelectorAll('[data-clock]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.clock===state.clock)));
+-$('price').value=state.price;$('discount').value=state.discount;$('evidence').replaceChildren();if(result?.status==='complete'){let div=el('div','kpis');for(let [label,v] of [['Checked frames',result.frames],['On-device elapsed',result.seconds+'s'],['Highlights',Object.keys(result.highlights).length]]){let k=el('div','kpi');k.append(el('b','',v),el('span','fine',label));div.append(k)}$('evidence').append(div);Object.entries(result.accepted).forEach(([id,n])=>$('evidence').append(el('p','fine','Pet '+id+': '+n+' candidate frames passed checks.')));if(result.source!=='room'){for(let [id,h] of Object.entries(result.highlights)){let v=CareSandbox.replay(h);$('evidence').append(el('p','fine','Diagnostic track '+id+' • fresh input only'),v)}}if(!polling)$('status').textContent='Completed '+result.frames+' sampled frames. '+(result.source==='room'?'Subscribe to view a candidate replay.':'Results stay in the diagnostic lab, separate from sponsorship profiles.')}else if(result?.status==='error')$('status').textContent=result.error;
+-$('ledger').replaceChildren();state.ledger.slice().reverse().forEach(l=>$('ledger').append(el('p','fine',l.actor+' · '+l.type+' · RM '+fmt(l.rm))));economics()}
+-function economics(){let n=Number($('avg').value),c=Number($('cost').value),p=Number($('price').value||20),gross=n*p,tech=c*4.18,fee=n*(p*.023+1.25),net=gross-tech-fee;$('avg-label').textContent=n;$('cost-label').textContent=fmt(c);$('economics').replaceChildren();$('economics').append(el('div','money','RM '+fmt(gross)),el('div','fine','gross per pet · '+(gross/tech).toFixed(1)+'× technology cost'),el('div','notice','Estimated remainder RM '+fmt(net)+' before care and other costs.'));let m=el('div','meter');for(let x of [tech,fee,Math.max(0,net)]){let q=el('div');q.style.width=(x/Math.max(tech+fee,gross)*100)+'%';m.append(q)}$('economics').append(m)}
++$('progress-summary').textContent=funded+' of '+active.length+' waiting pets have support in this sandbox. Help provide consistent rescue care. Support does not determine access to basic care.';
++$('clock-label').textContent=state.clock+' · Care window';
++ $('care-records').replaceChildren();
++ for(let [id,p] of active){let c=el('div','subtle');c.append(el('b','',p.name),el('div','fine',({'recorded':'Extra care recorded (simulated)','not_applicable':'Not suitable today (simulated)'})[state.care_log[state.clock+':'+id]]||'No extra-care record yet'));if(staff){c.append(btn('Record treat / play',()=>action('care',{pet:id,value:'recorded'}),'small'),btn('Not suitable',()=>action('care',{pet:id,value:'not_applicable'}),'outline small'))}$('care-records').append(c)}
++ document.querySelectorAll('[data-clock]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.clock===state.clock)));
++$('price').value=state.price;$('discount').value=state.discount;$('evidence').replaceChildren();if(result?.status==='complete'){let div=el('div','kpis');for(let [label,v] of [['Checked frames',result.frames],['On-device elapsed',result.seconds+'s'],['Highlights',Object.keys(result.highlights).length]]){let k=el('div','kpi');k.append(el('b','',v),el('span','fine',label));div.append(k)}$('evidence').append(div);Object.entries(result.accepted).forEach(([id,n])=>$('evidence').append(el('p','fine','Pet '+id+': '+n+' candidate frames passed checks.')));if(result.source!=='room'){for(let [id,h] of Object.entries(result.highlights)){let v=CareSandbox.authorizedReplay(result.run,id,'diagnostic');$('evidence').append(el('p','fine','Diagnostic track '+id+' • fresh input only'),v)}}if(!polling)$('status').textContent='Completed '+result.frames+' sampled frames. '+(result.source==='room'?'Staff review required; no automatic replay release.':'Results stay in the diagnostic lab, separate from sponsorship profiles.')}else if(result?.status==='error')$('status').textContent=result.error;
++$('review-panel').replaceChildren();
++ if(staff){
++ let host=$('review-panel'),room=state.room_result;host.append(el('h3','','Review queue'));
++ for(let [id,p] of Object.entries(state.pets)){if(p.status!=='waiting')continue;
++ let c=el('div','subtle'),h=room?.highlights?.[id];c.append(el('b','',p.name));
++ if(!h||room.versions[id]!==p.version){c.append(el('p','fine','HOLD · no reliable candidate for this pet'));host.append(c);continue}
++ let status=state.reviews[room.run+':'+id]||'pending';c.append(el('p','fine','Candidate · '+status.toUpperCase()+' · '+fmt(h.start)+'–'+fmt(h.end)+' s'));
++ c.append(CareSandbox.authorizedReplay(room.run,id,'staff'));
++ let l1=el('label','row'),l2=el('label','row'),i1=el('input'),i2=el('input');i1.type=i2.type='checkbox';l1.append(i1,document.createTextNode('Identity checked'));l2.append(i2,document.createTextNode('No other pet or person visible'));
++ let approve=btn('Approve replay',()=>action('review',{run:room.run,pet:id,decision:'approved',identity_confirmed:i1.checked,privacy_confirmed:i2.checked}),'small');approve.disabled=true;
++ i1.onchange=i2.onchange=()=>approve.disabled=!(i1.checked&&i2.checked);
++ c.append(l1,l2,approve,btn('Hold / revoke',()=>action('review',{run:room.run,pet:id,decision:'held'}),'outline small'));host.append(c);
++ }
++ }
++ $('ledger').replaceChildren();state.ledger.slice().reverse().forEach(l=>$('ledger').append(el('p','fine',l.actor+' · '+l.type+' · RM '+fmt(l.rm))));economics()}
++function economics(){let n=Number($('avg').value),c=Number($('cost').value),p=Number($('price').value||20),gross=n*p,tech=c*4.18,fee=n*(p*.023+1.25),net=gross-tech-fee;$('avg-label').textContent=n;$('cost-label').textContent=fmt(c);$('economics').replaceChildren();$('economics').append(el('div','money','RM '+fmt(gross)),el('div','fine','gross per pet · '+(gross/tech).toFixed(1)+'× technology cost'),el('div','notice','Estimated remainder RM '+fmt(net)+' before care and other costs.'));let m=el('div','meter');for(let x of [tech,fee,Math.max(0,net)]){let q=el('div');q.style.width=(x/Math.max(tech+fee,gross)*100)+'%';m.append(q)}$('economics').append(m);scenarioEconomics()}
++function scenarioEconomics(){let occupancy=Number($('occupancy').value),hours=Number($('hours').value),conversion=Number($('conversion').value),fraction=Number($('reviewfraction').value),price=Number($('price').value||20);let sponsors=Math.round(1000*conversion),gross=sponsors*price,fees=sponsors*(price*.023+1.25),camera=Math.ceil(100/occupancy),technology=camera*((50+300)/36+25*hours*30/1000*.15+1),review=100*30*fraction*45/3600*10,net=gross-fees-technology*4.18-review;let out=$('scenario-result');out.replaceChildren(el('p','','Gross RM '+fmt(gross)+' · '+sponsors+' sponsors'),el('p','','Technology USD '+fmt(technology)+' / 1,000 users · '+camera+' cameras · USD '+fmt(technology/100)+'/pet'),el('p','','Payment fees RM '+fmt(fees)+' · review labor RM '+fmt(review)),el('p',net<0?'warn':'','After fees, technology and review: RM '+fmt(net)+' before care.'));} 
++['occupancy','hours','conversion','reviewfraction'].forEach(id=>$(id).onchange=scenarioEconomics);
++
+ $('actor').onchange=e=>action('actor',{value:e.target.value});$('reset').onclick=()=>{if(confirm('Reset the fictional session?'))action('reset')};document.querySelectorAll('[data-clock]').forEach(b=>b.onclick=()=>action('clock',{value:b.dataset.clock}));$('setprice').onclick=()=>action('price',{price:Number($('price').value),discount:Number($('discount').value)});['avg','cost','price','discount'].forEach(id=>$(id).oninput=economics);
+ $('source').onchange=()=>{let v=$('source').value;$('upload-box').hidden=v!=='upload';$('sample').hidden=v==='upload';if(v!=='upload')$('sample').src='media-'+v+'.webm';uploaded=null;selection=[];$('choices').replaceChildren();$('preview').hidden=true};
+ $('upload').onclick=async()=>{let f=$('file').files[0];if(!f){$('status').textContent='Choose a file.';return}try{let fd=new FormData();fd.append('file',f);$('status').textContent='Inspecting first frame…';let r=await json('/api/upload',{method:'POST',body:fd});uploaded=r.upload;$('preview').src=r.preview;$('preview').hidden=false;selection=r.pets.slice(0,2).map((_,i)=>i);$('choices').replaceChildren();r.pets.forEach((p,i)=>{let l=el('label','row');let ch=el('input');ch.type='checkbox';ch.checked=selection.includes(i);ch.onchange=()=>{if(ch.checked){if(selection.length>=2){ch.checked=false;return}selection.push(i)}else selection=selection.filter(x=>x!==i);selection.sort((x,y)=>x-y)};l.append(ch,document.createTextNode('Pet '+(i+1)+' · '+p.class));$('choices').append(l)});$('status').textContent='Select detected pets, then run AI.'}catch(e){$('status').textContent=e.message}};

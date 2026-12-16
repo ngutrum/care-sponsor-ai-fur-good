@@ -1,0 +1,6 @@
+# Test execution notes 
+- Python API: from care-sponsor/ run PYTHONPATH=. python tests/test_app.py (40 checks).
+- Browser actual test: Python Playwright plus Chromium. browser_walk_v2.py serves browser/ on ephemeral localhost; fresh-test.webm is a short licensed derivative of the room fixture. python_ui_smoke.py serves Python app separately. Both scripts initially use /tmp/chromium, which was extracted from free npm @sparticuz/chromium@158.0.1 after ordinary Playwright browser download returned 403. Substitute the path to your installed compatible Chromium if necessary (no paid service). The runtime binary/node_modules are not included. Screens and actual output included. Real iPhone not tested.
+- To re-render the caption video: from root python evidence/build_video.py with Pillow, FFmpeg, DejaVu Sans fonts, actual screenshots and local processed clip. Output file and cover included. No paid narration.
+- SHA256 pretest: run cd care-sponsor; sha256sum -c ../evidence/fresh-lock-before-run.sha256. It verifies the frozen source and inputs, not the chronological no-tuning claim by itself (see run logs).
+- Logs preserve host execution times; user's project date is Arkansas local date 16 Dec 2026. HTTP 200 probes for old assets are not verification of actual rendering/playback and do not represent v0.2.

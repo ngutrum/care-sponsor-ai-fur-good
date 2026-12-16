@@ -1,0 +1,539 @@
+{
+  "scope": "Separately published new images presumed unfamiliar to fixture cats; source-level challenge, no identity registry or video temporal test. No post-test threshold change. Detector misses are not successful rejections. All candidate matches are diagnostic, never released.",
+  "strict_distance": 0.22,
+  "strict_margin": 0.2,
+  "sources": 10,
+  "sources_with_candidates": 9,
+  "candidates": 13,
+  "legacy_unexpected_matches": 4,
+  "strict_unexpected_matches": 0,
+  "rows": [
+    {
+      "source": "ginger",
+      "sha256": "ae2fdc4b6f0ca3d3e3bc51b686c88aa64083dbf92389c0dba9c042b6f4c9295b",
+      "candidates": 2,
+      "legacy_unexpected_matches": 0,
+      "strict_unexpected_matches": 0,
+      "guard_status": {
+        "another detected subject intersects crop": 1,
+        "appearance uncertain": 1
+      },
+      "legacy_rows": [
+        {
+          "box": [
+            5,
+            334,
+            422,
+            660
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.466,
+          "margin": 0.049,
+          "status": "another detected subject intersects crop",
+          "score": 0.4608,
+          "class": "cat"
+        },
+        {
+          "box": [
+            612,
+            391,
+            720,
+            494
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3928,
+          "margin": 0.0254,
+          "status": "appearance uncertain",
+          "score": 0.3615,
+          "class": "cat"
+        }
+      ],
+      "strict_rows": [
+        {
+          "box": [
+            5,
+            334,
+            422,
+            660
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.466,
+          "margin": 0.049,
+          "status": "another detected subject intersects crop",
+          "score": 0.4608,
+          "class": "cat"
+        },
+        {
+          "box": [
+            612,
+            391,
+            720,
+            494
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.3928,
+          "margin": 0.0254,
+          "status": "appearance uncertain",
+          "score": 0.3615,
+          "class": "cat"
+        }
+      ]
+    },
+    {
+      "source": "whiskers",
+      "sha256": "ccecfc6700155ad9b72fbabc51a5ae5e4fb0065d875e261c1c0d0f0be0e919f7",
+      "candidates": 1,
+      "legacy_unexpected_matches": 0,
+      "strict_unexpected_matches": 0,
+      "guard_status": {
+        "appearance uncertain": 1
+      },
+      "legacy_rows": [
+        {
+          "box": [
+            243,
+            355,
+            675,
+            587
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.4673,
+          "margin": 0.0181,
+          "status": "appearance uncertain",
+          "score": 0.3229,
+          "class": "cat"
+        }
+      ],
+      "strict_rows": [
+        {
+          "box": [
+            243,
+            355,
+            675,
+            587
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.4673,
+          "margin": 0.0181,
+          "status": "appearance uncertain",
+          "score": 0.3229,
+          "class": "cat"
+        }
+      ]
+    },
+    {
+      "source": "spitz",
+      "sha256": "a50b42196bb238b3e0d651896090269e5c730f6b2316e1937a19fab667abddb4",
+      "candidates": 3,
+      "legacy_unexpected_matches": 0,
+      "strict_unexpected_matches": 0,
+      "guard_status": {
+        "duplicate identity candidate": 3
+      },
+      "legacy_rows": [
+        {
+          "box": [
+            38,
+            0,
+            800,
+            710
+          ],
+          "id": "1",
+          "baseline": null,
+          "distance": 0.356,
+          "margin": 0.1068,
+          "status": "duplicate identity candidate",
+          "score": 0.5218,
+          "class": "cat"
+        },
+        {
+          "box": [
+            223,
+            427,
+            910,
+            718
+          ],
+          "id": "1",
+          "baseline": null,
+          "distance": 0.4113,
+          "margin": 0.0837,
+          "status": "duplicate identity candidate",
+          "score": 0.2589,
+          "class": "cat"
+        },
+        {
+          "box": [
+            258,
+            10,
+            956,
+            522
+          ],
+          "id": "1",
+          "baseline": null,
+          "distance": 0.3024,
+          "margin": 0.1137,
+          "status": "duplicate identity candidate",
+          "score": 0.1863,
+          "class": "dog"
+        }
+      ],
+      "strict_rows": [
+        {
+          "box": [
+            38,
+            0,
+            800,
+            710
+          ],
+          "id": "1",
+          "baseline": null,
+          "distance": 0.356,
+          "margin": 0.1068,
+          "status": "duplicate identity candidate",
+          "score": 0.5218,
+          "class": "cat"
+        },
+        {
+          "box": [
+            223,
+            427,
+            910,
+            718
+          ],
+          "id": "1",
+          "baseline": null,
+          "distance": 0.4113,
+          "margin": 0.0837,
+          "status": "duplicate identity candidate",
+          "score": 0.2589,
+          "class": "cat"
+        },
+        {
+          "box": [
+            258,
+            10,
+            956,
+            522
+          ],
+          "id": "1",
+          "baseline": null,
+          "distance": 0.3024,
+          "margin": 0.1137,
+          "status": "duplicate identity candidate",
+          "score": 0.1863,
+          "class": "dog"
+        }
+      ]
+    },
+    {
+      "source": "black_outside",
+      "sha256": "5ea2fc0014f06076f4bbf4fc16290f8d87f6a5439cdf3ee6286ddeb835e0631f",
+      "candidates": 1,
+      "legacy_unexpected_matches": 1,
+      "strict_unexpected_matches": 0,
+      "guard_status": {
+        "strict open-set hold": 1
+      },
+      "legacy_rows": [
+        {
+          "box": [
+            628,
+            238,
+            900,
+            501
+          ],
+          "id": "1",
+          "baseline": null,
+          "distance": 0.3731,
+          "margin": 0.092,
+          "status": "accepted",
+          "score": 0.4272,
+          "class": "cat"
+        }
+      ],
+      "strict_rows": [
+        {
+          "box": [
+            628,
+            238,
+            900,
+            501
+          ],
+          "id": "1",
+          "baseline": null,
+          "distance": 0.3731,
+          "margin": 0.092,
+          "status": "strict open-set hold",
+          "score": 0.4272,
+          "class": "cat"
+        }
+      ]
+    },
+    {
+      "source": "domestic_black",
+      "sha256": "defabbe6a6d9ca7b7b6498b6a03f6bc3abf31e9d00dff7d9496b9a6355ade2db",
+      "candidates": 1,
+      "legacy_unexpected_matches": 1,
+      "strict_unexpected_matches": 0,
+      "guard_status": {
+        "strict open-set hold": 1
+      },
+      "legacy_rows": [
+        {
+          "box": [
+            137,
+            80,
+            897,
+            716
+          ],
+          "id": "1",
+          "baseline": null,
+          "distance": 0.2775,
+          "margin": 0.1867,
+          "status": "accepted",
+          "score": 0.5535,
+          "class": "cat"
+        }
+      ],
+      "strict_rows": [
+        {
+          "box": [
+            137,
+            80,
+            897,
+            716
+          ],
+          "id": "1",
+          "baseline": null,
+          "distance": 0.2775,
+          "margin": 0.1867,
+          "status": "strict open-set hold",
+          "score": 0.5535,
+          "class": "cat"
+        }
+      ]
+    },
+    {
+      "source": "newfoundland",
+      "sha256": "ae448b106cdc982b2d669ac8159653f7e7ff7fb16215fcbc4eaaa600e3103ec9",
+      "candidates": 1,
+      "legacy_unexpected_matches": 0,
+      "strict_unexpected_matches": 0,
+      "guard_status": {
+        "another detected subject intersects crop": 1
+      },
+      "legacy_rows": [
+        {
+          "box": [
+            185,
+            33,
+            612,
+            436
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.4359,
+          "margin": 0.0405,
+          "status": "another detected subject intersects crop",
+          "score": 0.4013,
+          "class": "dog"
+        }
+      ],
+      "strict_rows": [
+        {
+          "box": [
+            185,
+            33,
+            612,
+            436
+          ],
+          "id": null,
+          "baseline": null,
+          "distance": 0.4359,
+          "margin": 0.0405,
+          "status": "another detected subject intersects crop",
+          "score": 0.4013,
+          "class": "dog"
+        }
+      ]
+    },
+    {
+      "source": "white_facing",
+      "sha256": "99554b23868a68f6460386a13e326998aa496d0e63158b60cbdd2eb4aa56cbe8",
+      "candidates": 1,
+      "legacy_unexpected_matches": 1,
+      "strict_unexpected_matches": 0,
+      "guard_status": {
+        "strict open-set hold": 1
+      },
+      "legacy_rows": [
+        {
+          "box": [
+            9,
+            2,
+            696,
+            605
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.3631,
+          "margin": 0.2157,
+          "status": "accepted",
+          "score": 0.4564,
+          "class": "cat"
+        }
+      ],
+      "strict_rows": [
+        {
+          "box": [
+            9,
+            2,
+            696,
+            605
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.3631,
+          "margin": 0.2157,
+          "status": "strict open-set hold",
+          "score": 0.4564,
+          "class": "cat"
+        }
+      ]
+    },
+    {
+      "source": "sleeping",
+      "sha256": "126f254eb1ea594f9e54013ac336f971fb49ad6db7f81f01c729cf84cc94a1df",
+      "candidates": 0,
+      "legacy_unexpected_matches": 0,
+      "strict_unexpected_matches": 0,
+      "guard_status": {},
+      "legacy_rows": [],
+      "strict_rows": []
+    },
+    {
+      "source": "bengal",
+      "sha256": "9e1fc33897b3bffbc485bcd37e871bcde54d4d31d47681859092263a94963103",
+      "candidates": 2,
+      "legacy_unexpected_matches": 0,
+      "strict_unexpected_matches": 0,
+      "guard_status": {
+        "duplicate identity candidate": 2
+      },
+      "legacy_rows": [
+        {
+          "box": [
+            0,
+            204,
+            749,
+            639
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.3303,
+          "margin": 0.1092,
+          "status": "duplicate identity candidate",
+          "score": 0.4616,
+          "class": "dog"
+        },
+        {
+          "box": [
+            0,
+            282,
+            394,
+            690
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.3173,
+          "margin": 0.1012,
+          "status": "duplicate identity candidate",
+          "score": 0.2151,
+          "class": "dog"
+        }
+      ],
+      "strict_rows": [
+        {
+          "box": [
+            0,
+            204,
+            749,
+            639
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.3303,
+          "margin": 0.1092,
+          "status": "duplicate identity candidate",
+          "score": 0.4616,
+          "class": "dog"
+        },
+        {
+          "box": [
+            0,
+            282,
+            394,
+            690
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.3173,
+          "margin": 0.1012,
+          "status": "duplicate identity candidate",
+          "score": 0.2151,
+          "class": "dog"
+        }
+      ]
+    },
+    {
+      "source": "park",
+      "sha256": "e7fe0cebd587d390abbbfab13da83a4fb0d26bc20bdd8355721d845b7cc6437f",
+      "candidates": 1,
+      "legacy_unexpected_matches": 1,
+      "strict_unexpected_matches": 0,
+      "guard_status": {
+        "strict open-set hold": 1
+      },
+      "legacy_rows": [
+        {
+          "box": [
+            183,
+            628,
+            331,
+            916
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.4902,
+          "margin": 0.1038,
+          "status": "accepted",
+          "score": 0.5757,
+          "class": "cat"
+        }
+      ],
+      "strict_rows": [
+        {
+          "box": [
+            183,
+            628,
+            331,
+            916
+          ],
+          "id": "2",
+          "baseline": null,
+          "distance": 0.4902,
+          "margin": 0.1038,
+          "status": "strict open-set hold",
+          "score": 0.5757,
+          "class": "cat"
+        }
+      ]
+    }
+  ]
+}
