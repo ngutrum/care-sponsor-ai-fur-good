@@ -1,8 +1,0 @@
-__pycache__/
-*.pyc
-.env*
-.venv/
-.cache/
-*.webm
-*.log
-.DS_Store

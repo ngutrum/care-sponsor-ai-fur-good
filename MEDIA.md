@@ -12,3 +12,5 @@ Checked 2026-12-15. Fictional case names and shelter. No live PetFinder data acc
 - Original project source code is Apache-2.0 and original documentation is CC BY 4.0. Third-party licenses remain unchanged. No attribution implies endorsement or partnership.
 
 The cover uses the CC0 black cat still. Walkthrough.mp4 uses that cover, actual UI screenshots, the room composite and the two actual NanoDet-selected clips; it is captioned, edited and silent, not a continuous screen recording. See the source entries above for author credits, license URLs and modification descriptions.
+
+Browser demo: Source preview and challenge videos are re-encoded as silent VP9/WebM from licensed excerpts in v0.1. Browser candidate sequences are computed at runtime on device. ONNX Runtime Web 1.22.0 is used under MIT; see ORT-LICENSE and ORT-THIRD-PARTY-NOTICES.txt and https://github.com/microsoft/onnxruntime/tree/v1.22.0.

@@ -6,3 +6,5 @@ Source code and documentation are provided as an experimental prototype without 
 Third-party model and source credits: models/LICENSE, models/upstream_nanodet.py, MEDIA.md.
 Third-party media and their derived excerpts retain the licenses and creator attributions identified in MEDIA.md.
 No actual shelter, sponsor, payment transaction or PetFinder.my endorsement is represented.
+
+Browser application: ONNX Runtime Web 1.22.0, Microsoft Corporation, MIT, see ORT-LICENSE and ORT-THIRD-PARTY-NOTICES.txt.
